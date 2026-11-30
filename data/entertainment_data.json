@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-01 01:00:52",
+  "update_time": "2026-12-01 01:05:24",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:01:01"
+      "update_time": "2026-12-01 01:05:26"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -370,11 +370,145 @@
       "category": "抖音",
       "icon": "🎵",
       "color": "#F59E0B",
-      "items": [],
-      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
-      "item_count": 0,
+      "items": [
+        {
+          "rank": 1,
+          "title": "隐秘的危险 #陈翔六点半",
+          "author": "陈翔六点半",
+          "heat": "21540292次播放",
+          "url": "https://www.douyin.com/video/7713166189643500834"
+        },
+        {
+          "rank": 2,
+          "title": "【勾魂】番外篇：全村的美姨，全片由即梦 AI 制作 #即梦AI创作者成长计划 #AI创作浪潮计划",
+          "author": "志怪AI",
+          "heat": "11727382次播放",
+          "url": "https://www.douyin.com/video/7713349627453492490"
+        },
+        {
+          "rank": 3,
+          "title": "真正的大心脏来了 #广西 #大心脏 #万万想不到 #爬山 #救援",
+          "author": "娱朵朵",
+          "heat": "8488288次播放",
+          "url": "https://www.douyin.com/video/7713478703971454271"
+        },
+        {
+          "rank": 4,
+          "title": "求生家族第一集：来的时候好好的，回不去了 #陈翔六点半",
+          "author": "陈翔六点半",
+          "heat": "6921257次播放",
+          "url": "https://www.douyin.com/video/7713505888715214089"
+        },
+        {
+          "rank": 5,
+          "title": "玺子哥完全冷幽默大师#易烊千玺 #易烊千玺把生日单曲mv拍成了喜剧 @DOU+上热门",
+          "author": "橘子娱乐.",
+          "heat": "5806234次播放",
+          "url": "https://www.douyin.com/video/7713220645605623387"
+        },
+        {
+          "rank": 6,
+          "title": "谁说世界上没有真正的感同身受！！ #我恨明月高悬 #拆迁 #万万没想到 #阿yueyue #歌词",
+          "author": "飞天小娱警",
+          "heat": "5039490次播放",
+          "url": "https://www.douyin.com/video/7713183192429251866"
+        },
+        {
+          "rank": 7,
+          "title": "姑姑说她人生最好的时光还没到呢！#李若彤 #年龄 #运动 #肌肉 #期待",
+          "author": "大板凳娱乐",
+          "heat": "4964214次播放",
+          "url": "https://www.douyin.com/video/7713435835672120612"
+        },
+        {
+          "rank": 8,
+          "title": "打工蜂:打工的尽头是摸鱼 #搞笑 #蜜蜂 #万万想不到 #摸鱼",
+          "author": "今时娱乐",
+          "heat": "4951488次播放",
+          "url": "https://www.douyin.com/video/7713240131796258067"
+        },
+        {
+          "rank": 9,
+          "title": "你搁这儿搁这儿搁这儿呢？？？ 废话文学被现发团玩明白了！#现在就出发 #临时抱佛脚 #范丞丞 #黄景瑜 #沈腾",
+          "author": "董润祺",
+          "heat": "4690629次播放",
+          "url": "https://www.douyin.com/video/7712696167921880335"
+        },
+        {
+          "rank": 10,
+          "title": "不开玩笑 这是真正的大心脏#爬山#万万没想到#救援#穿龙岩#神操作",
+          "author": "会火",
+          "heat": "4489052次播放",
+          "url": "https://www.douyin.com/video/7713495710117262257"
+        },
+        {
+          "rank": 11,
+          "title": "人类本质上是个茶包 #脑洞大开 #万万没想到 #娱乐评论大赏 #抽象 #朋友",
+          "author": "小熊叭叭叭",
+          "heat": "4237969次播放",
+          "url": "https://www.douyin.com/video/7713151184319548713"
+        },
+        {
+          "rank": 12,
+          "title": "小时候肯定是个老绷带来的 #花千骨 #白子画 #抽象 #万万没想到 #鹅滴神片",
+          "author": "综艺速报菌",
+          "heat": "4159895次播放",
+          "url": "https://www.douyin.com/video/7712815235211578634"
+        },
+        {
+          "rank": 13,
+          "title": "姐妹别怪我没有拉你一把#非诚勿扰 #大学生",
+          "author": "娱星帧探",
+          "heat": "3833417次播放",
+          "url": "https://www.douyin.com/video/7713208665515281698"
+        },
+        {
+          "rank": 14,
+          "title": "什么叫国考和婚礼是同一天啊，你到底想不想为国家效力！#国考 #婚礼 #考公 #娱乐评论大赏",
+          "author": "毒舌扒姨太",
+          "heat": "3801263次播放",
+          "url": "https://www.douyin.com/video/7713166184350354724"
+        },
+        {
+          "rank": 15,
+          "title": "在这里 滑雪只是入场的由头罢了…… #高雪维尔 #老钱 #欧洲 #滑雪 #阿尔卑斯山",
+          "author": "摸娱少女",
+          "heat": "3571861次播放",
+          "url": "https://www.douyin.com/video/7713305692383235378"
+        },
+        {
+          "rank": 16,
+          "title": "谁的偶练dna又动了#蔡徐坤 #蔡徐坤香港演唱会 #王子异 #偶像练习生 #回忆杀",
+          "author": "芒果妈妈",
+          "heat": "3445146次播放",
+          "url": "https://www.douyin.com/video/7713220475946585329"
+        },
+        {
+          "rank": 17,
+          "title": "别让猜忌毁了你的兄弟情 #陈翔六点半",
+          "author": "陈翔六点半",
+          "heat": "3136922次播放",
+          "url": "https://www.douyin.com/video/7710496177556442410"
+        },
+        {
+          "rank": 18,
+          "title": "不能再电了，再电就糊了 #娱乐#名场面",
+          "author": "帧布拉片",
+          "heat": "3101484次播放",
+          "url": "https://www.douyin.com/video/7713335919377485065"
+        },
+        {
+          "rank": 19,
+          "title": "学我！ #了不起的混剪团 #共鸣叙事家 #影视 #电影 #抖音精选",
+          "author": "新青年Talk",
+          "heat": "3077133次播放",
+          "url": "https://www.douyin.com/video/7713175379623644457"
+        }
+      ],
+      "error": null,
+      "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:01:23"
+      "update_time": "2026-12-01 01:05:28"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -527,7 +661,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:01:27"
+      "update_time": "2026-12-01 01:05:31"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -535,11 +669,82 @@
       "category": "百度",
       "icon": "🎬",
       "color": "#3B82F6",
-      "items": [],
-      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
-      "item_count": 0,
+      "items": [
+        {
+          "rank": 1,
+          "title": "功夫女足",
+          "author": "",
+          "heat": "1.",
+          "url": "https://www.baidu.com/s?wd=%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3"
+        },
+        {
+          "rank": 2,
+          "title": "欢迎来龙餐馆",
+          "author": "",
+          "heat": "2.",
+          "url": "https://www.baidu.com/s?wd=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86"
+        },
+        {
+          "rank": 3,
+          "title": "蜘蛛侠：崭新之日",
+          "author": "",
+          "heat": "3.",
+          "url": "https://www.baidu.com/s?wd=%E8%9C%98%E8%9B%9B%E4%BE%A0%EF%BC%9A%E5%B4%AD%E6%96%B0%E4%B9%8B%E6%97%A5"
+        },
+        {
+          "rank": 4,
+          "title": "奥德赛",
+          "author": "",
+          "heat": "4.",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%A5%E5%BE%B7%E8%B5%9B"
+        },
+        {
+          "rank": 5,
+          "title": "八仙！",
+          "author": "",
+          "heat": "5.",
+          "url": "https://www.baidu.com/s?wd=%E5%85%AB%E4%BB%99%EF%BC%81"
+        },
+        {
+          "rank": 6,
+          "title": "年会不能停2！",
+          "author": "",
+          "heat": "6.",
+          "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E4%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9C2%EF%BC%81"
+        },
+        {
+          "rank": 7,
+          "title": "逃出绝命街",
+          "author": "",
+          "heat": "7.",
+          "url": "https://www.baidu.com/s?wd=%E9%80%83%E5%87%BA%E7%BB%9D%E5%91%BD%E8%A1%97"
+        },
+        {
+          "rank": 8,
+          "title": "大唐妖探",
+          "author": "",
+          "heat": "8.",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%94%90%E5%A6%96%E6%8E%A2"
+        },
+        {
+          "rank": 9,
+          "title": "去你的岛",
+          "author": "",
+          "heat": "9.",
+          "url": "https://www.baidu.com/s?wd=%E5%8E%BB%E4%BD%A0%E7%9A%84%E5%B2%9B"
+        },
+        {
+          "rank": 10,
+          "title": "想你了",
+          "author": "",
+          "heat": "10.",
+          "url": "https://www.baidu.com/s?wd=%E6%83%B3%E4%BD%A0%E4%BA%86"
+        }
+      ],
+      "error": null,
+      "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:01:51"
+      "update_time": "2026-12-01 01:05:33"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -622,7 +827,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:01:55"
+      "update_time": "2026-12-01 01:05:35"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -985,7 +1190,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:01:58"
+      "update_time": "2026-12-01 01:05:37"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1348,7 +1553,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:02:02"
+      "update_time": "2026-12-01 01:05:40"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1431,7 +1636,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:02:05"
+      "update_time": "2026-12-01 01:05:42"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1794,7 +1999,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:02:19"
+      "update_time": "2026-12-01 01:05:44"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2157,7 +2362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 01:02:22"
+      "update_time": "2026-12-01 01:05:46"
     }
   }
 }
