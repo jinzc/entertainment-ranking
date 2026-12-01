@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-02 00:20:28",
+  "update_time": "2026-12-02 00:25:23",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-02 00:20:32"
+      "update_time": "2026-12-02 00:25:25"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-02 00:20:37"
+      "update_time": "2026-12-02 00:25:27"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -668,7 +668,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-02 00:20:39"
+      "update_time": "2026-12-02 00:25:30"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -751,7 +751,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-02 00:20:42"
+      "update_time": "2026-12-02 00:25:32"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -834,7 +834,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-02 00:20:45"
+      "update_time": "2026-12-02 00:25:34"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1197,7 +1197,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-02 00:20:49"
+      "update_time": "2026-12-02 00:25:36"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1560,7 +1560,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-02 00:20:52"
+      "update_time": "2026-12-02 00:25:38"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1571,72 +1571,79 @@
       "items": [
         {
           "rank": 1,
-          "title": "黑球 / 禁恋黑名单(港) / The Black Ball",
+          "title": "可能的爱",
           "author": "",
-          "heat": "8.7",
-          "url": "https://movie.douban.com/subject/37215318/"
+          "heat": "1.",
+          "url": "https://movie.douban.com/subject/36847425/"
         },
         {
           "rank": 2,
-          "title": "一切如你所见 / 袒裎相见(台) / 你能看见一切",
+          "title": "黑球",
           "author": "",
-          "heat": "8.6",
-          "url": "https://movie.douban.com/subject/38643086/"
+          "heat": "2.",
+          "url": "https://movie.douban.com/subject/37215318/"
         },
         {
           "rank": 3,
-          "title": "斗破苍穹剧场版 双帝之战​ / 斗破苍穹·双帝之战 / Battle Through the Heavens Movie：Duel of the Two Dou Emperors",
+          "title": "一切如你所见",
           "author": "",
-          "heat": "",
-          "url": "https://movie.douban.com/subject/37471473/"
+          "heat": "3.",
+          "url": "https://movie.douban.com/subject/38643086/"
         },
         {
           "rank": 4,
-          "title": "另一个妈妈 / 另一个妈咪(台) / 衣柜里的妈咪(港)",
+          "title": "斗破苍穹剧场版 双帝之战​",
           "author": "",
-          "heat": "5.8",
-          "url": "https://movie.douban.com/subject/37317907/"
+          "heat": "4.",
+          "url": "https://movie.douban.com/subject/37471473/"
         },
         {
           "rank": 5,
-          "title": "峡湾 / 谁偷走了我的孩子(港) / 完美家庭风暴(台)",
+          "title": "另一个妈妈",
           "author": "",
-          "heat": "8.0",
-          "url": "https://movie.douban.com/subject/37168181/"
+          "heat": "5.",
+          "url": "https://movie.douban.com/subject/37317907/"
         },
         {
           "rank": 6,
-          "title": "懦夫 / 怜爱(港)",
+          "title": "峡湾",
           "author": "",
-          "heat": "7.5",
-          "url": "https://movie.douban.com/subject/37148241/"
+          "heat": "6.",
+          "url": "https://movie.douban.com/subject/37168181/"
         },
         {
           "rank": 7,
-          "title": "突如其来 / 一瞬间(台) / 突缘其来(港)",
+          "title": "懦夫",
           "author": "",
-          "heat": "7.7",
-          "url": "https://movie.douban.com/subject/37342630/"
+          "heat": "7.",
+          "url": "https://movie.douban.com/subject/37148241/"
         },
         {
           "rank": 8,
-          "title": "八仙！ / 八仙之瞒天过海 / All Wishes Come True!",
+          "title": "突如其来",
           "author": "",
-          "heat": "8.2",
-          "url": "https://movie.douban.com/subject/36882191/"
+          "heat": "8.",
+          "url": "https://movie.douban.com/subject/37342630/"
         },
         {
           "rank": 9,
-          "title": "逃出布迪秀 / 逃出巴迪秀",
+          "title": "八仙！",
           "author": "",
-          "heat": "7.3",
+          "heat": "9.",
+          "url": "https://movie.douban.com/subject/36882191/"
+        },
+        {
+          "rank": 10,
+          "title": "逃出布迪秀",
+          "author": "",
+          "heat": "10.",
           "url": "https://movie.douban.com/subject/37446297/"
         }
       ],
       "error": null,
-      "item_count": 9,
-      "source_used": "original",
-      "update_time": "2026-12-02 00:21:17"
+      "item_count": 10,
+      "source_used": "tophub",
+      "update_time": "2026-12-02 00:25:40"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1999,7 +2006,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-02 00:21:20"
+      "update_time": "2026-12-02 00:25:43"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2362,7 +2369,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-02 00:21:24"
+      "update_time": "2026-12-02 00:25:45"
     }
   }
 }
