@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-01 23:40:27",
+  "update_time": "2026-12-01 23:45:28",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:40:33"
+      "update_time": "2026-12-01 23:45:37"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:40:36"
+      "update_time": "2026-12-01 23:45:42"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -523,11 +523,152 @@
       "category": "抖音",
       "icon": "⭐",
       "color": "#F59E0B",
-      "items": [],
-      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
-      "item_count": 0,
+      "items": [
+        {
+          "rank": 1,
+          "title": "展示健身成果😄",
+          "author": "张馨予",
+          "heat": "28967043次播放",
+          "url": "https://www.douyin.com/video/7713808821244735994"
+        },
+        {
+          "rank": 2,
+          "title": "🎂🎂🎂",
+          "author": "黄景瑜",
+          "heat": "24684971次播放",
+          "url": "https://www.douyin.com/video/7713905618134514149"
+        },
+        {
+          "rank": 3,
+          "title": "很疼的一个花絮 《入骨佘欢》已上线#短剧 #花絮 #拍戏",
+          "author": "柴蔚",
+          "heat": "9208232次播放",
+          "url": "https://www.douyin.com/video/7713172302401607074"
+        },
+        {
+          "rank": 4,
+          "title": "新鲜的图片儿～💋#风格漫游计划 #分享图片",
+          "author": "Dear-迪丽热巴",
+          "heat": "8352379次播放",
+          "url": "https://www.douyin.com/video/7713933697754597490"
+        },
+        {
+          "rank": 5,
+          "title": "破万舞先冲了，等你们@两京十五日(15天打卡成功 的各位小伙伴们#剧剧抖有戏 #我的追剧日志",
+          "author": "成毅",
+          "heat": "7492491次播放",
+          "url": "https://www.douyin.com/video/7713935238322263498"
+        },
+        {
+          "rank": 6,
+          "title": "可溪不是你 大概率拍戏拍魔怔了",
+          "author": "林更新",
+          "heat": "7387676次播放",
+          "url": "https://www.douyin.com/video/7713862758207771795"
+        },
+        {
+          "rank": 7,
+          "title": "关于生活，关于音乐，关于我们，很快相见。 #AboutLife刘德华巡回演唱会",
+          "author": "刘德华",
+          "heat": "7387175次播放",
+          "url": "https://www.douyin.com/video/7713917686065285481"
+        },
+        {
+          "rank": 8,
+          "title": "又学会了一支✌️",
+          "author": "谭松韵seven",
+          "heat": "6459259次播放",
+          "url": "https://www.douyin.com/video/7713524986552569450"
+        },
+        {
+          "rank": 9,
+          "title": "怎麼…不算覆面呢#覆面#覆面系#手搓覆面系转场#一追就上头#张智霖在巡回演唱会",
+          "author": "張智霖",
+          "heat": "5627898次播放",
+          "url": "https://www.douyin.com/video/7713246493889533834"
+        },
+        {
+          "rank": 10,
+          "title": "大家是从哪个角色认识我的呢？ #绅士是我最不值一提的优点 #你还是逃不过覆面系 #每个角色都有灵魂",
+          "author": "苑琼丹(石榴姐)",
+          "heat": "5345787次播放",
+          "url": "https://www.douyin.com/video/7713534765341971899"
+        },
+        {
+          "rank": 11,
+          "title": "泰开心🌴 #现在就出发",
+          "author": "王安宇",
+          "heat": "5015152次播放",
+          "url": "https://www.douyin.com/video/7713204059105525483"
+        },
+        {
+          "rank": 12,
+          "title": "星期一是红色的怎么说呢？🌹 @白鹿my #白鹿 #七天七色变装挑战 #热点趋势策划人",
+          "author": "白鹿工作室",
+          "heat": "4916789次播放",
+          "url": "https://www.douyin.com/video/7713796083604111183"
+        },
+        {
+          "rank": 13,
+          "title": "#范丞丞 单发🫣 #现在就出发 #185 #双子座",
+          "author": "范丞丞工作室",
+          "heat": "4673084次播放",
+          "url": "https://www.douyin.com/video/7710501790617966242"
+        },
+        {
+          "rank": 14,
+          "title": "扑通 扑通 扑通 扑通 #aespa #æspa",
+          "author": "aespa",
+          "heat": "4359120次播放",
+          "url": "https://www.douyin.com/video/7713599218883032249"
+        },
+        {
+          "rank": 15,
+          "title": "黄了桃不在家 只能翻翻存货玩儿～😊",
+          "author": "徐艺洋",
+          "heat": "4316389次播放",
+          "url": "https://www.douyin.com/video/7713548904348656356"
+        },
+        {
+          "rank": 16,
+          "title": "杨丞琳偶遇先生的蚌埠老乡😂 #蚌埠绿卡 #杨丞琳 #李荣浩 #2026gapday音乐节佛山站 #杨丞琳房间里的大象巡回演唱会",
+          "author": "杨丞琳年轮站",
+          "heat": "4238451次播放",
+          "url": "https://www.douyin.com/video/7713583402264843130"
+        },
+        {
+          "rank": 17,
+          "title": "愿人生常驻上上上上上升期⬆️🌌拖鞋版lalaland申请出战🩴💡#一追就上头 #爱乐之城发光裙舞蹈挑战 #lalaland",
+          "author": "毛晓彤",
+          "heat": "4165756次播放",
+          "url": "https://www.douyin.com/video/7712009305440065124"
+        },
+        {
+          "rank": 18,
+          "title": "💜 jiangjiang！！",
+          "author": "赵露思",
+          "heat": "4017392次播放",
+          "url": "https://www.douyin.com/video/7713529230919899087"
+        },
+        {
+          "rank": 19,
+          "title": "#豹隐南山官宣杀青 秉正持心，察微断案。大理寺少卿魏南烛#叶祖新 静候奇案开篇。#豹隐南山",
+          "author": "叶祖新",
+          "heat": "3927860次播放",
+          "url": "https://www.douyin.com/video/7713750985274180943"
+        },
+        {
+          "rank": 20,
+          "title": "🌰。又落地啦小juju （陶艺老师只有两位 性格特别好的两个老师 🐑猴猴老师和小羊老师🐒） 人手不够 只接待预约的宝贝们哈！ 谢谢大家别白跑了💕",
+          "author": "赵露思",
+          "heat": "3872706次播放",
+          "url": "https://www.douyin.com/video/7713965127976353487"
+        }
+      ],
+      "error": null,
+      "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:40:59"
+      "update_time": "2026-12-01 23:45:46"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -610,7 +751,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:41:04"
+      "update_time": "2026-12-01 23:45:50"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -693,7 +834,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:41:07"
+      "update_time": "2026-12-01 23:45:55"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1056,7 +1197,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:41:11"
+      "update_time": "2026-12-01 23:45:59"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1419,7 +1560,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:41:14"
+      "update_time": "2026-12-01 23:46:04"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1502,7 +1643,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:41:17"
+      "update_time": "2026-12-01 23:46:10"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1865,7 +2006,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:41:21"
+      "update_time": "2026-12-01 23:46:16"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2228,7 +2369,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-01 23:41:25"
+      "update_time": "2026-12-01 23:46:21"
     }
   }
 }
