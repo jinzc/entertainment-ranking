@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-02 15:25:25",
+  "update_time": "2026-12-02 15:30:36",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:28"
+      "update_time": "2026-12-02 15:30:41"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:30"
+      "update_time": "2026-12-02 15:30:45"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -661,7 +661,7 @@
       "error": null,
       "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:32"
+      "update_time": "2026-12-02 15:30:48"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -744,7 +744,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:34"
+      "update_time": "2026-12-02 15:30:51"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -827,7 +827,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:36"
+      "update_time": "2026-12-02 15:30:55"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1190,7 +1190,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:38"
+      "update_time": "2026-12-02 15:30:58"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1553,7 +1553,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:40"
+      "update_time": "2026-12-02 15:31:03"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1636,7 +1636,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:42"
+      "update_time": "2026-12-02 15:31:07"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1999,7 +1999,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:45"
+      "update_time": "2026-12-02 15:31:11"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2010,359 +2010,359 @@
       "items": [
         {
           "rank": 1,
-          "title": "铁拳教育",
+          "title": "两京十五日",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/37071123/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/35235320/"
         },
         {
           "rank": 2,
-          "title": "主角",
+          "title": "我的有罪之人",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/35295564/"
+          "heat": "8.5",
+          "url": "https://movie.douban.com/subject/37806882/"
         },
         {
           "rank": 3,
-          "title": "寻找珀耳塞福涅",
+          "title": "满院亲戚全是上古大妖",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/38376325/"
+          "heat": "7.9",
+          "url": "https://movie.douban.com/subject/38623432/"
         },
         {
           "rank": 4,
-          "title": "躲在超市后门抽烟的两人",
+          "title": "一昭成名",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/37441858/"
+          "heat": "8.4",
+          "url": "https://movie.douban.com/subject/39029178/"
         },
         {
           "rank": 5,
-          "title": "耀眼",
+          "title": "愚者之夜",
           "author": "",
-          "heat": "5",
-          "url": "https://movie.douban.com/subject/37112008/"
+          "heat": "7.5",
+          "url": "https://movie.douban.com/subject/37813694/"
         },
         {
           "rank": 6,
-          "title": "翘楚",
+          "title": "今天是太阳雨",
           "author": "",
-          "heat": "6.",
-          "url": "https://movie.douban.com/subject/36894289/"
+          "heat": "7.9",
+          "url": "https://movie.douban.com/subject/36689621/"
         },
         {
           "rank": 7,
-          "title": "校园之外 第一季",
+          "title": "后会友期",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/37061179/"
+          "heat": "8.7",
+          "url": "https://movie.douban.com/subject/37100984/"
         },
         {
           "rank": 8,
-          "title": "家业",
+          "title": "古乐风华录",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/36883114/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/35235327/"
         },
         {
           "rank": 9,
-          "title": "低智商犯罪",
+          "title": "不为人知的故事",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/35517044/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/27296651/"
         },
         {
           "rank": 10,
-          "title": "灵魂摆渡·十年",
+          "title": "小城良方",
           "author": "",
-          "heat": "10.",
-          "url": "https://movie.douban.com/subject/37317021/"
+          "heat": "8.1",
+          "url": "https://movie.douban.com/subject/36675942/"
         },
         {
           "rank": 11,
-          "title": "雨霖铃",
+          "title": "凡人修仙传 年番4",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/36310054/"
+          "heat": "7.7",
+          "url": "https://movie.douban.com/subject/37457082/"
         },
         {
           "rank": 12,
-          "title": "迷墙",
+          "title": "百日谎言",
           "author": "",
-          "heat": "12.",
-          "url": "https://movie.douban.com/subject/36449703/"
+          "heat": "8.0",
+          "url": "https://movie.douban.com/subject/37069670/"
         },
         {
           "rank": 13,
-          "title": "寡妇湾",
+          "title": "伟大的长征",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/37032135/"
+          "heat": "8.8",
+          "url": "https://movie.douban.com/subject/36155236/"
         },
         {
           "rank": 14,
-          "title": "我的王室死对头",
+          "title": "现在就出发 第四季",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/37261471/"
+          "heat": "8.0",
+          "url": "https://movie.douban.com/subject/37816990/"
         },
         {
           "rank": 15,
-          "title": "克拉克森的农场 第五季",
+          "title": "宝珠",
           "author": "",
-          "heat": "9",
-          "url": "https://movie.douban.com/subject/37303191/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/38356260/"
         },
         {
           "rank": 16,
-          "title": "地狱占星师",
+          "title": "青春共体",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/37134474/"
+          "heat": "7.5",
+          "url": "https://movie.douban.com/subject/30145677/"
         },
         {
           "rank": 17,
-          "title": "努力克服自卑的我们",
+          "title": "蒸蒸日上",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/37335468/"
+          "heat": "7.8",
+          "url": "https://movie.douban.com/subject/37296949/"
         },
         {
           "rank": 18,
-          "title": "乘风2026",
+          "title": "谷雨",
           "author": "",
-          "heat": "5",
-          "url": "https://movie.douban.com/subject/37816789/"
+          "heat": "6.3",
+          "url": "https://movie.douban.com/subject/37109676/"
         },
         {
           "rank": 19,
-          "title": "超能路人甲",
+          "title": "十万狂花入梦来",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/36680667/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/36977822/"
         },
         {
           "rank": 20,
-          "title": "暗影蜘蛛侠",
+          "title": "无声的回响",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/36240199/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/36618936/"
         },
         {
           "rank": 21,
-          "title": "生命树",
+          "title": "嫁金钗",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/35424715/"
+          "heat": "6.7",
+          "url": "https://movie.douban.com/subject/37191789/"
         },
         {
           "rank": 22,
-          "title": "奔跑吧 第十季",
+          "title": "风生水起",
           "author": "",
-          "heat": "22.",
-          "url": "https://movie.douban.com/subject/38363866/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/36295508/"
         },
         {
           "rank": 23,
-          "title": "瑞克和莫蒂 第九季",
+          "title": "Doctor X：白色黑手党时代",
           "author": "",
-          "heat": "9",
-          "url": "https://movie.douban.com/subject/36508123/"
+          "heat": "8.0",
+          "url": "https://movie.douban.com/subject/37235560/"
         },
         {
           "rank": 24,
-          "title": "绝望写手 第五季",
+          "title": "幻视任务",
           "author": "",
-          "heat": "9",
-          "url": "https://movie.douban.com/subject/37370438/"
+          "heat": "8.6",
+          "url": "https://movie.douban.com/subject/36137784/"
         },
         {
           "rank": 25,
-          "title": "亢奋 第三季",
+          "title": "你却爱着一个他",
           "author": "",
-          "heat": "6",
-          "url": "https://movie.douban.com/subject/35758798/"
+          "heat": "8.2",
+          "url": "https://movie.douban.com/subject/38530785/"
         },
         {
           "rank": 26,
-          "title": "曼哈顿打拼日记",
+          "title": "银翼杀手2099",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/36845423/"
+          "heat": "6.5",
+          "url": "https://movie.douban.com/subject/35674172/"
         },
         {
           "rank": 27,
-          "title": "菜鸟炊事兵",
+          "title": "午夜规则",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/37194459/"
+          "heat": "7.7",
+          "url": "https://movie.douban.com/subject/39018014/"
         },
         {
           "rank": 28,
-          "title": "灵魂摆渡",
+          "title": "库比蒂诺",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/25800263/"
+          "heat": "8.5",
+          "url": "https://movie.douban.com/subject/37017952/"
         },
         {
           "rank": 29,
-          "title": "达顿牧场",
+          "title": "多喜一家人",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/37028528/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/36155994/"
         },
         {
           "rank": 30,
-          "title": "良陈美锦",
+          "title": "翠鸟谋杀案",
           "author": "",
-          "heat": "5",
-          "url": "https://movie.douban.com/subject/36640247/"
+          "heat": "8.3",
+          "url": "https://movie.douban.com/subject/37218278/"
         },
         {
           "rank": 31,
-          "title": "潜伏",
+          "title": "余红旧事",
           "author": "",
-          "heat": "9",
-          "url": "https://movie.douban.com/subject/3314870/"
+          "heat": "7.8",
+          "url": "https://movie.douban.com/subject/37560173/"
         },
         {
           "rank": 32,
-          "title": "哈哈哈哈哈 第六季",
+          "title": "兰香如故",
           "author": "",
-          "heat": "32.",
-          "url": "https://movie.douban.com/subject/37561228/"
+          "heat": "7.6",
+          "url": "https://movie.douban.com/subject/36449295/"
         },
         {
           "rank": 33,
-          "title": "新进职员姜会长",
+          "title": "绝望写手 第五季",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/37172409/"
+          "heat": "9.7",
+          "url": "https://movie.douban.com/subject/37370438/"
         },
         {
           "rank": 34,
-          "title": "黑夜告白",
+          "title": "走马上任",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/35922594/"
+          "heat": "6.7",
+          "url": "https://movie.douban.com/subject/36942992/"
         },
         {
           "rank": 35,
-          "title": "黑袍纠察队 第五季",
-          "author": "",
-          "heat": "6",
-          "url": "https://movie.douban.com/subject/36343491/"
-        },
-        {
-          "rank": 36,
-          "title": "太平年",
-          "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/36317421/"
-        },
-        {
-          "rank": 37,
-          "title": "21世纪大君夫人",
-          "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/37147970/"
-        },
-        {
-          "rank": 38,
-          "title": "宿敌恋人",
-          "author": "",
-          "heat": "9",
-          "url": "https://movie.douban.com/subject/37434212/"
-        },
-        {
-          "rank": 39,
-          "title": "开始推理吧 第四季",
-          "author": "",
-          "heat": "39.",
-          "url": "https://movie.douban.com/subject/37815828/"
-        },
-        {
-          "rank": 40,
           "title": "大明王朝1566",
           "author": "",
-          "heat": "9",
+          "heat": "9.8",
           "url": "https://movie.douban.com/subject/2210001/"
         },
         {
-          "rank": 41,
-          "title": "五十公里桃花坞6",
+          "rank": 36,
+          "title": "恋爱兄妹2",
           "author": "",
-          "heat": "41.",
-          "url": "https://movie.douban.com/subject/37814472/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/36722426/"
+        },
+        {
+          "rank": 37,
+          "title": "信号",
+          "author": "",
+          "heat": "9.2",
+          "url": "https://movie.douban.com/subject/26310143/"
+        },
+        {
+          "rank": 38,
+          "title": "有人刚好提起我吗？",
+          "author": "",
+          "heat": "8.3",
+          "url": "https://movie.douban.com/subject/36961929/"
+        },
+        {
+          "rank": 39,
+          "title": "醉梦",
+          "author": "",
+          "heat": "7.4",
+          "url": "https://movie.douban.com/subject/37042229/"
+        },
+        {
+          "rank": 40,
+          "title": "扯淡电影史",
+          "author": "",
+          "heat": "8.5",
+          "url": "https://movie.douban.com/subject/38422419/"
+        },
+        {
+          "rank": 41,
+          "title": "现在不是出轨的问题",
+          "author": "",
+          "heat": "8.7",
+          "url": "https://movie.douban.com/subject/37501131/"
         },
         {
           "rank": 42,
-          "title": "掩耳盗邻 第二季",
+          "title": "只是异性朋友",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/37200350/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/38674674/"
         },
         {
           "rank": 43,
-          "title": "夺命许愿",
+          "title": "有爱我们床上谈",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/37125831/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/37286769/"
         },
         {
           "rank": 44,
-          "title": "逐玉",
+          "title": "恶缘",
           "author": "",
-          "heat": "6",
-          "url": "https://movie.douban.com/subject/36554061/"
+          "heat": "8.4",
+          "url": "https://movie.douban.com/subject/36544596/"
         },
         {
           "rank": 45,
-          "title": "恐怖角",
+          "title": "玫瑰战争",
           "author": "",
-          "heat": "45.",
-          "url": "https://movie.douban.com/subject/36657472/"
+          "heat": "7.0",
+          "url": "https://movie.douban.com/subject/37070530/"
         },
         {
           "rank": 46,
-          "title": "通往天堂的门票",
+          "title": "魔鬼的计谋：死亡重启",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/37134257/"
+          "heat": "8.6",
+          "url": "https://movie.douban.com/subject/37662385/"
         },
         {
           "rank": 47,
-          "title": "证言 第一季",
+          "title": "蓝色星球 第三季",
           "author": "",
-          "heat": "8",
-          "url": "https://movie.douban.com/subject/34815019/"
+          "heat": "9.5",
+          "url": "https://movie.douban.com/subject/36283032/"
         },
         {
           "rank": 48,
-          "title": "危险关系",
+          "title": "代考风暴",
           "author": "",
-          "heat": "7",
-          "url": "https://movie.douban.com/subject/36866390/"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/37441663/"
         },
         {
           "rank": 49,
-          "title": "半熟恋人 第五季",
+          "title": "长安二十四计",
           "author": "",
-          "heat": "49.",
-          "url": "https://movie.douban.com/subject/37815127/"
+          "heat": "6.9",
+          "url": "https://movie.douban.com/subject/36782453/"
         },
         {
           "rank": 50,
-          "title": "歌手2026",
+          "title": "好搭档2",
           "author": "",
-          "heat": "50.",
-          "url": "https://movie.douban.com/subject/37816937/"
+          "heat": "7.7",
+          "url": "https://movie.douban.com/subject/37172392/"
         }
       ],
       "error": null,
       "item_count": 50,
-      "source_used": "tophub",
-      "update_time": "2026-12-02 15:25:47"
+      "source_used": "original",
+      "update_time": "2026-12-02 15:31:34"
     }
   }
 }
