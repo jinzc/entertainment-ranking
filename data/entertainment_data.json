@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-03 08:00:50",
+  "update_time": "2026-12-03 08:05:24",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -7,11 +7,362 @@
       "category": "微博",
       "icon": "🔥",
       "color": "#DC2626",
-      "items": [],
-      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
-      "item_count": 0,
+      "items": [
+        {
+          "rank": 1,
+          "title": "谢娜另一组图已标明AI生成",
+          "author": "",
+          "heat": "1.",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B0%A2%E5%A8%9C%E5%8F%A6%E4%B8%80%E7%BB%84%E5%9B%BE%E5%B7%B2%E6%A0%87%E6%98%8EAI%E7%94%9F%E6%88%90%23&t=152&Refer=top"
+        },
+        {
+          "rank": 2,
+          "title": "巩俐张艺谋被指忘了初心",
+          "author": "",
+          "heat": "2.",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83%23&t=152&Refer=top"
+        },
+        {
+          "rank": 3,
+          "title": "谢娜全平台删除争议AI图",
+          "author": "",
+          "heat": "3.",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE%23&t=152&Refer=top"
+        },
+        {
+          "rank": 4,
+          "title": "厉娜18个商务或达千万",
+          "author": "",
+          "heat": "4.",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C18%E4%B8%AA%E5%95%86%E5%8A%A1%E6%88%96%E8%BE%BE%E5%8D%83%E4%B8%87&t=152&Refer=top"
+        },
+        {
+          "rank": 5,
+          "title": "医生回应李一桐想去掉口角囊袋",
+          "author": "",
+          "heat": "5.",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8C%BB%E7%94%9F%E5%9B%9E%E5%BA%94%E6%9D%8E%E4%B8%80%E6%A1%90%E6%83%B3%E5%8E%BB%E6%8E%89%E5%8F%A3%E8%A7%92%E5%9B%8A%E8%A2%8B%23&t=152&Refer=top"
+        },
+        {
+          "rank": 6,
+          "title": "杨洋拍完吻戏后狂擦嘴",
+          "author": "",
+          "heat": "6.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%B4%8B%E6%8B%8D%E5%AE%8C%E5%90%BB%E6%88%8F%E5%90%8E%E7%8B%82%E6%93%A6%E5%98%B4%23&t=152&Refer=top"
+        },
+        {
+          "rank": 7,
+          "title": "郑渊洁为许飞发声",
+          "author": "",
+          "heat": "7.",
+          "url": "https://s.weibo.com/weibo?q=%E9%83%91%E6%B8%8A%E6%B4%81%E4%B8%BA%E8%AE%B8%E9%A3%9E%E5%8F%91%E5%A3%B0&t=152&Refer=top"
+        },
+        {
+          "rank": 8,
+          "title": "秦昊让恩利带伊能静去次夜店",
+          "author": "",
+          "heat": "8.",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A7%A6%E6%98%8A%E8%AE%A9%E6%81%A9%E5%88%A9%E5%B8%A6%E4%BC%8A%E8%83%BD%E9%9D%99%E5%8E%BB%E6%AC%A1%E5%A4%9C%E5%BA%97%23&t=152&Refer=top"
+        },
+        {
+          "rank": 9,
+          "title": "杨幂张小斐素颜比耶照",
+          "author": "",
+          "heat": "9.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E5%B9%82%E5%BC%A0%E5%B0%8F%E6%96%90%E7%B4%A0%E9%A2%9C%E6%AF%94%E8%80%B6%E7%85%A7%23&t=152&Refer=top"
+        },
+        {
+          "rank": 10,
+          "title": "王一博新歌被指尺度大合理吗",
+          "author": "",
+          "heat": "10.",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E8%A2%AB%E6%8C%87%E5%B0%BA%E5%BA%A6%E5%A4%A7%E5%90%88%E7%90%86%E5%90%97%23&t=152&Refer=top"
+        },
+        {
+          "rank": 11,
+          "title": "伊能静带恩利体验沈阳洗浴",
+          "author": "",
+          "heat": "11.",
+          "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99%E5%B8%A6%E6%81%A9%E5%88%A9%E4%BD%93%E9%AA%8C%E6%B2%88%E9%98%B3%E6%B4%97%E6%B5%B4&t=152&Refer=top"
+        },
+        {
+          "rank": 12,
+          "title": "尖叫之夜阵容海报",
+          "author": "",
+          "heat": "12.",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E9%98%B5%E5%AE%B9%E6%B5%B7%E6%8A%A5%23&t=152&Refer=top"
+        },
+        {
+          "rank": 13,
+          "title": "如日中天",
+          "author": "",
+          "heat": "13.",
+          "url": "https://s.weibo.com/weibo?q=%E5%A6%82%E6%97%A5%E4%B8%AD%E5%A4%A9&t=152&Refer=top"
+        },
+        {
+          "rank": 14,
+          "title": "谢娜摄影师道歉",
+          "author": "",
+          "heat": "14.",
+          "url": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E6%91%84%E5%BD%B1%E5%B8%88%E9%81%93%E6%AD%89&t=152&Refer=top"
+        },
+        {
+          "rank": 15,
+          "title": "杨超越直播唱歌掉在线人数",
+          "author": "",
+          "heat": "15.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E8%B6%85%E8%B6%8A%E7%9B%B4%E6%92%AD%E5%94%B1%E6%AD%8C%E6%8E%89%E5%9C%A8%E7%BA%BF%E4%BA%BA%E6%95%B0%23&t=152&Refer=top"
+        },
+        {
+          "rank": 16,
+          "title": "李靓蕾每月21万花哪了",
+          "author": "",
+          "heat": "16.",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%9D%93%E8%95%BE%E6%AF%8F%E6%9C%8821%E4%B8%87%E8%8A%B1%E5%93%AA%E4%BA%86&t=152&Refer=top"
+        },
+        {
+          "rank": 17,
+          "title": "许飞厉娜告密门时间线",
+          "author": "",
+          "heat": "17.",
+          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E9%97%A8%E6%97%B6%E9%97%B4%E7%BA%BF&t=152&Refer=top"
+        },
+        {
+          "rank": 18,
+          "title": "王一博新歌在暗示什么",
+          "author": "",
+          "heat": "18.",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E5%9C%A8%E6%9A%97%E7%A4%BA%E4%BB%80%E4%B9%88%23&t=152&Refer=top"
+        },
+        {
+          "rank": 19,
+          "title": "杨紫爱奇艺尖叫之夜行程",
+          "author": "",
+          "heat": "19.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E7%88%B1%E5%A5%87%E8%89%BA%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E8%A1%8C%E7%A8%8B%23&t=152&Refer=top"
+        },
+        {
+          "rank": 20,
+          "title": "厉娜还是这么做了",
+          "author": "",
+          "heat": "20.",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E8%BF%98%E6%98%AF%E8%BF%99%E4%B9%88%E5%81%9A%E4%BA%86%23&t=152&Refer=top"
+        },
+        {
+          "rank": 21,
+          "title": "曝卢昱晓侯明昊观鹤纪1月底开机",
+          "author": "",
+          "heat": "21.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%8D%A2%E6%98%B1%E6%99%93%E4%BE%AF%E6%98%8E%E6%98%8A%E8%A7%82%E9%B9%A4%E7%BA%AA1%E6%9C%88%E5%BA%95%E5%BC%80%E6%9C%BA%23&t=152&Refer=top"
+        },
+        {
+          "rank": 22,
+          "title": "两京十五日是成毅又一部代表作",
+          "author": "",
+          "heat": "22.",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E6%98%AF%E6%88%90%E6%AF%85%E5%8F%88%E4%B8%80%E9%83%A8%E4%BB%A3%E8%A1%A8%E4%BD%9C%23&t=152&Refer=top"
+        },
+        {
+          "rank": 23,
+          "title": "撞脸宋威龙张凌赫艺考生父母是东北人",
+          "author": "",
+          "heat": "23.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%92%9E%E8%84%B8%E5%AE%8B%E5%A8%81%E9%BE%99%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%89%BA%E8%80%83%E7%94%9F%E7%88%B6%E6%AF%8D%E6%98%AF%E4%B8%9C%E5%8C%97%E4%BA%BA%23&t=152&Refer=top"
+        },
+        {
+          "rank": 24,
+          "title": "赵本山潘长江打视频张嘴就是段子",
+          "author": "",
+          "heat": "24.",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E6%9C%AC%E5%B1%B1%E6%BD%98%E9%95%BF%E6%B1%9F%E6%89%93%E8%A7%86%E9%A2%91%E5%BC%A0%E5%98%B4%E5%B0%B1%E6%98%AF%E6%AE%B5%E5%AD%90%23&t=152&Refer=top"
+        },
+        {
+          "rank": 25,
+          "title": "杉杉来了重看像恐怖片",
+          "author": "",
+          "heat": "25.",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E9%87%8D%E7%9C%8B%E5%83%8F%E6%81%90%E6%80%96%E7%89%87&t=152&Refer=top"
+        },
+        {
+          "rank": 26,
+          "title": "两京十五日收官收视率",
+          "author": "",
+          "heat": "26.",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E6%94%B6%E5%AE%98%E6%94%B6%E8%A7%86%E7%8E%87%23&t=152&Refer=top"
+        },
+        {
+          "rank": 27,
+          "title": "李靓蕾当年写的文字",
+          "author": "",
+          "heat": "27.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9D%93%E8%95%BE%E5%BD%93%E5%B9%B4%E5%86%99%E7%9A%84%E6%96%87%E5%AD%97%23&t=152&Refer=top"
+        },
+        {
+          "rank": 28,
+          "title": "爱奇艺认证肖战小城良方年末爆剧",
+          "author": "",
+          "heat": "28.",
+          "url": "https://s.weibo.com/weibo?q=%E7%88%B1%E5%A5%87%E8%89%BA%E8%AE%A4%E8%AF%81%E8%82%96%E6%88%98%E5%B0%8F%E5%9F%8E%E8%89%AF%E6%96%B9%E5%B9%B4%E6%9C%AB%E7%88%86%E5%89%A7&t=152&Refer=top"
+        },
+        {
+          "rank": 29,
+          "title": "北电老师对杨幂的评价",
+          "author": "",
+          "heat": "29.",
+          "url": "https://s.weibo.com/weibo?q=%E5%8C%97%E7%94%B5%E8%80%81%E5%B8%88%E5%AF%B9%E6%9D%A8%E5%B9%82%E7%9A%84%E8%AF%84%E4%BB%B7&t=152&Refer=top"
+        },
+        {
+          "rank": 30,
+          "title": "亲密戏一般会吃掉对手演员的粉底",
+          "author": "",
+          "heat": "30.",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%B2%E5%AF%86%E6%88%8F%E4%B8%80%E8%88%AC%E4%BC%9A%E5%90%83%E6%8E%89%E5%AF%B9%E6%89%8B%E6%BC%94%E5%91%98%E7%9A%84%E7%B2%89%E5%BA%95%23&t=152&Refer=top"
+        },
+        {
+          "rank": 31,
+          "title": "杨博文泡泡上安慰粉丝",
+          "author": "",
+          "heat": "31.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E5%8D%9A%E6%96%87%E6%B3%A1%E6%B3%A1%E4%B8%8A%E5%AE%89%E6%85%B0%E7%B2%89%E4%B8%9D%23&t=152&Refer=top"
+        },
+        {
+          "rank": 32,
+          "title": "青稚知道自己叫肥波了",
+          "author": "",
+          "heat": "32.",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E5%8F%AB%E8%82%A5%E6%B3%A2%E4%BA%86%23&t=152&Refer=top"
+        },
+        {
+          "rank": 33,
+          "title": "大美助理聊天记录",
+          "author": "",
+          "heat": "33.",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E7%BE%8E%E5%8A%A9%E7%90%86%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95&t=152&Refer=top"
+        },
+        {
+          "rank": 34,
+          "title": "小城良方4季度累计用户规模断层领先",
+          "author": "",
+          "heat": "34.",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%9F%8E%E8%89%AF%E6%96%B94%E5%AD%A3%E5%BA%A6%E7%B4%AF%E8%AE%A1%E7%94%A8%E6%88%B7%E8%A7%84%E6%A8%A1%E6%96%AD%E5%B1%82%E9%A2%86%E5%85%88%23&t=152&Refer=top"
+        },
+        {
+          "rank": 35,
+          "title": "外网批Lisa舞蹈倒退50年女权",
+          "author": "",
+          "heat": "35.",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%96%E7%BD%91%E6%89%B9Lisa%E8%88%9E%E8%B9%88%E5%80%92%E9%80%8050%E5%B9%B4%E5%A5%B3%E6%9D%83%23&t=152&Refer=top"
+        },
+        {
+          "rank": 36,
+          "title": "papi酱不爱跟这样的人拍照",
+          "author": "",
+          "heat": "36.",
+          "url": "https://s.weibo.com/weibo?q=papi%E9%85%B1%E4%B8%8D%E7%88%B1%E8%B7%9F%E8%BF%99%E6%A0%B7%E7%9A%84%E4%BA%BA%E6%8B%8D%E7%85%A7&t=152&Refer=top"
+        },
+        {
+          "rank": 37,
+          "title": "苏醒自曝录前给许飞厉娜发微信",
+          "author": "",
+          "heat": "37.",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%8B%8F%E9%86%92%E8%87%AA%E6%9B%9D%E5%BD%95%E5%89%8D%E7%BB%99%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%8F%91%E5%BE%AE%E4%BF%A1%23&t=152&Refer=top"
+        },
+        {
+          "rank": 38,
+          "title": "何浩楠为陈少熙庆生",
+          "author": "",
+          "heat": "38.",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BD%95%E6%B5%A9%E6%A5%A0%E4%B8%BA%E9%99%88%E5%B0%91%E7%86%99%E5%BA%86%E7%94%9F%23&t=152&Refer=top"
+        },
+        {
+          "rank": 39,
+          "title": "曝jayjay和yuha爱情长跑",
+          "author": "",
+          "heat": "39.",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9Djayjay%E5%92%8Cyuha%E7%88%B1%E6%83%85%E9%95%BF%E8%B7%91&t=152&Refer=top"
+        },
+        {
+          "rank": 40,
+          "title": "今天是太阳雨芒果现偶年冠",
+          "author": "",
+          "heat": "40.",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%8A%E5%A4%A9%E6%98%AF%E5%A4%AA%E9%98%B3%E9%9B%A8%E8%8A%92%E6%9E%9C%E7%8E%B0%E5%81%B6%E5%B9%B4%E5%86%A0%23&t=152&Refer=top"
+        },
+        {
+          "rank": 41,
+          "title": "小伊伊老公回应给小三买房子",
+          "author": "",
+          "heat": "41.",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E4%BC%8A%E4%BC%8A%E8%80%81%E5%85%AC%E5%9B%9E%E5%BA%94%E7%BB%99%E5%B0%8F%E4%B8%89%E4%B9%B0%E6%88%BF%E5%AD%90%23&t=152&Refer=top"
+        },
+        {
+          "rank": 42,
+          "title": "王安宇喜人3发布节奏",
+          "author": "",
+          "heat": "42.",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AE%89%E5%AE%87%E5%96%9C%E4%BA%BA3%E5%8F%91%E5%B8%83%E8%8A%82%E5%A5%8F%23&t=152&Refer=top"
+        },
+        {
+          "rank": 43,
+          "title": "杨洋 陈都灵",
+          "author": "",
+          "heat": "43.",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E6%B4%8B%20%E9%99%88%E9%83%BD%E7%81%B5&t=152&Refer=top"
+        },
+        {
+          "rank": 44,
+          "title": "王一博新歌歌词是否越界",
+          "author": "",
+          "heat": "44.",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E6%AD%8C%E8%AF%8D%E6%98%AF%E5%90%A6%E8%B6%8A%E7%95%8C%23&t=152&Refer=top"
+        },
+        {
+          "rank": 45,
+          "title": "王力宏李靓蕾离婚费争议",
+          "author": "",
+          "heat": "45.",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%9D%8E%E9%9D%93%E8%95%BE%E7%A6%BB%E5%A9%9A%E8%B4%B9%E4%BA%89%E8%AE%AE&t=152&Refer=top"
+        },
+        {
+          "rank": 46,
+          "title": "伊能静不知道如何介绍庾澄庆的侄女",
+          "author": "",
+          "heat": "46.",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E8%83%BD%E9%9D%99%E4%B8%8D%E7%9F%A5%E9%81%93%E5%A6%82%E4%BD%95%E4%BB%8B%E7%BB%8D%E5%BA%BE%E6%BE%84%E5%BA%86%E7%9A%84%E4%BE%84%E5%A5%B3%23&t=152&Refer=top"
+        },
+        {
+          "rank": 47,
+          "title": "杨洋保持嘴唇状态良好方便后续拍摄",
+          "author": "",
+          "heat": "47.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%B4%8B%E4%BF%9D%E6%8C%81%E5%98%B4%E5%94%87%E7%8A%B6%E6%80%81%E8%89%AF%E5%A5%BD%E6%96%B9%E4%BE%BF%E5%90%8E%E7%BB%AD%E6%8B%8D%E6%91%84%23&t=152&Refer=top"
+        },
+        {
+          "rank": 48,
+          "title": "YG艺人曾曝SM公司内部鼓励社内恋爱",
+          "author": "",
+          "heat": "48.",
+          "url": "https://s.weibo.com/weibo?q=%23YG%E8%89%BA%E4%BA%BA%E6%9B%BE%E6%9B%9DSM%E5%85%AC%E5%8F%B8%E5%86%85%E9%83%A8%E9%BC%93%E5%8A%B1%E7%A4%BE%E5%86%85%E6%81%8B%E7%88%B1%23&t=152&Refer=top"
+        },
+        {
+          "rank": 49,
+          "title": "柳河岚澄清",
+          "author": "",
+          "heat": "49.",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9F%B3%E6%B2%B3%E5%B2%9A%E6%BE%84%E6%B8%85%23&t=152&Refer=top"
+        },
+        {
+          "rank": 50,
+          "title": "造谣杨洋亲密戏已涉嫌违法",
+          "author": "",
+          "heat": "50.",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%80%A0%E8%B0%A3%E6%9D%A8%E6%B4%8B%E4%BA%B2%E5%AF%86%E6%88%8F%E5%B7%B2%E6%B6%89%E5%AB%8C%E8%BF%9D%E6%B3%95%23&t=152&Refer=top"
+        }
+      ],
+      "error": null,
+      "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:14"
+      "update_time": "2026-12-03 08:05:27"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -19,11 +370,152 @@
       "category": "抖音",
       "icon": "🎵",
       "color": "#F59E0B",
-      "items": [],
-      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
-      "item_count": 0,
+      "items": [
+        {
+          "rank": 1,
+          "title": "当我男朋友的兄弟是我哥！全片由即梦AI制作 #即梦AI创作者成长计划 #抽象 #搞笑 #兄妹 #热点",
+          "author": "帧的有意思",
+          "heat": "5858808次播放",
+          "url": "https://www.douyin.com/video/7714544044679908635"
+        },
+        {
+          "rank": 2,
+          "title": "你俩不能送着送着谈上了吧！#搞笑 #种地 #偷菜 #水果",
+          "author": "Leo的生活实验室",
+          "heat": "5808125次播放",
+          "url": "https://www.douyin.com/video/7714558474302147890"
+        },
+        {
+          "rank": 3,
+          "title": "雷神联手史蒂夫，能否对抗毁灭博士？#复仇者联盟5",
+          "author": "漫威影业",
+          "heat": "5084009次播放",
+          "url": "https://www.douyin.com/video/7713939889745719369"
+        },
+        {
+          "rank": 4,
+          "title": "世界上根本没有这样的小偷#龙牙菜 #万万没想到 #搞笑 #偷菜#柚子",
+          "author": "呆猫吃娱",
+          "heat": "4748392次播放",
+          "url": "https://www.douyin.com/video/7714690189410503971"
+        },
+        {
+          "rank": 5,
+          "title": "人人说她变了，可这才是真实的她 #Lisa #欧美 #万万没想到 #反差",
+          "author": "姑苏慕容火",
+          "heat": "4449622次播放",
+          "url": "https://www.douyin.com/video/7714634556246150443"
+        },
+        {
+          "rank": 6,
+          "title": "就这执行力，要脑子没啥用 #搞笑混剪 #台词混剪",
+          "author": "C柚影视",
+          "heat": "4396383次播放",
+          "url": "https://www.douyin.com/video/7714617816732667178"
+        },
+        {
+          "rank": 7,
+          "title": "以后每一届考公大军刷真题卷子都得反复研读你的思想了小张！#打工仔小张 #国考 #公务员考试 #温暖 #作文 @打工仔小张",
+          "author": "芒果妈妈",
+          "heat": "4264733次播放",
+          "url": "https://www.douyin.com/video/7714426252290952498"
+        },
+        {
+          "rank": 8,
+          "title": "“P图 化妆是21世纪的娱乐消遣文化”#女性#容貌焦虑#成长#认知#p图 （感谢授权@天才黄陈妙 ）",
+          "author": "会火",
+          "heat": "4136812次播放",
+          "url": "https://www.douyin.com/video/7714334244013075401"
+        },
+        {
+          "rank": 9,
+          "title": "你别说，小老鼠还有点意思 #学舞蹈的小毛孩 #舞蹈天赋型选手 #舞蹈室练舞记录 #天生就是跳舞的料 #随意瞬间发力舞蹈",
+          "author": "擦腚我用榴莲皮",
+          "heat": "4127286次播放",
+          "url": "https://www.douyin.com/video/7714269679305047514"
+        },
+        {
+          "rank": 10,
+          "title": "我故意找茬都想不出这话！",
+          "author": "元气娱报妹",
+          "heat": "4106889次播放",
+          "url": "https://www.douyin.com/video/7714258504919338266"
+        },
+        {
+          "rank": 11,
+          "title": "#朱亚文 #林更新 #戴军 同框亮相KOlON SPORT首映会 三位型男状态都好好",
+          "author": "娱乐圈小蜜",
+          "heat": "4049167次播放",
+          "url": "https://www.douyin.com/video/7714605862530351099"
+        },
+        {
+          "rank": 12,
+          "title": "【勾魂】番外篇：全村的美姨，全片由即梦 AI 制作 #即梦AI创作者成长计划 #AI创作浪潮计划",
+          "author": "志怪AI",
+          "heat": "3726239次播放",
+          "url": "https://www.douyin.com/video/7713349627453492490"
+        },
+        {
+          "rank": 13,
+          "title": "白车：我应该在车里，不应该在车底#交通#安全#万万没想到 #路人 （无不良引导）",
+          "author": "大厂退役狗妹",
+          "heat": "3617746次播放",
+          "url": "https://www.douyin.com/video/7714653949176909090"
+        },
+        {
+          "rank": 14,
+          "title": "你骗人！世上根本没有这样的小偷 cr：@🥦菜就多练 #种地 #偷菜 #柚子 #搞笑 #万万没想到",
+          "author": "新梗瞭望官",
+          "heat": "3551798次播放",
+          "url": "https://www.douyin.com/video/7714282046771760410"
+        },
+        {
+          "rank": 15,
+          "title": "一口气看完！“灭霸”乔什·布洛林、奥斯汀·艾布拉姆斯主演的最新惊悚巨制《鲸口脱险》完整版！",
+          "author": "小乌探影",
+          "heat": "3427420次播放",
+          "url": "https://www.douyin.com/video/7714366146190806299"
+        },
+        {
+          "rank": 16,
+          "title": "还没成年的年纪，就能参加成年赛事吗，还在u17世界杯创造了历史，国足后生可畏啊#u17世界杯 #赵松源 #足球 #足球小将 #摸娱长公主",
+          "author": "摸娱长公主",
+          "heat": "3313010次播放",
+          "url": "https://www.douyin.com/video/7714313158499814665"
+        },
+        {
+          "rank": 17,
+          "title": "我婆婆要是这样，我跟她姓都行#宋丹丹 #婆媳 #婆媳关系 #家庭 #王博谷",
+          "author": "娱小圈",
+          "heat": "3260557次播放",
+          "url": "https://www.douyin.com/video/7714558721896304497"
+        },
+        {
+          "rank": 18,
+          "title": "地铁票价对老百姓来说不多但很重要！#地铁 #票价 #公共交通 #人民 #基础建设",
+          "author": "有点营销",
+          "heat": "3246894次播放",
+          "url": "https://www.douyin.com/video/7714328758660580710"
+        },
+        {
+          "rank": 19,
+          "title": "小孩哥的每句话都好有智慧！真的感觉在独立思考啊！（素材来源：@杭野丹顶鹤）#小朋友 #智慧 #独立思考 #思考 #明辨",
+          "author": "大板凳娱乐",
+          "heat": "3140067次播放",
+          "url": "https://www.douyin.com/video/7714532620549262642"
+        },
+        {
+          "rank": 20,
+          "title": "第一次感觉到爱豆不那么亮眼了",
+          "author": "星娱酱",
+          "heat": "3097182次播放",
+          "url": "https://www.douyin.com/video/7714633633067273510"
+        }
+      ],
+      "error": null,
+      "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:37"
+      "update_time": "2026-12-03 08:05:29"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -169,7 +661,7 @@
       "error": null,
       "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:40"
+      "update_time": "2026-12-03 08:05:31"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -252,7 +744,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:42"
+      "update_time": "2026-12-03 08:05:33"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -335,7 +827,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:45"
+      "update_time": "2026-12-03 08:05:35"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -698,7 +1190,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:48"
+      "update_time": "2026-12-03 08:05:37"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1061,7 +1553,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:51"
+      "update_time": "2026-12-03 08:05:39"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1144,7 +1636,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:54"
+      "update_time": "2026-12-03 08:05:42"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1507,7 +1999,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:57"
+      "update_time": "2026-12-03 08:05:44"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -1870,7 +2362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-03 08:01:59"
+      "update_time": "2026-12-03 08:05:46"
     }
   }
 }
