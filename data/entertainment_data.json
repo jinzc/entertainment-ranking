@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-05 20:10:27",
+  "update_time": "2026-12-05 20:15:29",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:29"
+      "update_time": "2026-12-05 20:15:31"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -436,69 +436,76 @@
         },
         {
           "rank": 10,
+          "title": "泥面人：2026由DC出品的最新惊悚电影！ #电影解说 #宅家dou剧场 #新片速递",
+          "author": "翰阳影视",
+          "heat": "5258401次播放",
+          "url": "https://www.douyin.com/video/7715055357130706217"
+        },
+        {
+          "rank": 11,
           "title": "毁灭博士的阵容究竟有多夸张？#复仇者联盟5 #复仇者联盟5预售开启#影娱热点团",
           "author": "阿瘾是条咸鱼",
           "heat": "5118880次播放",
           "url": "https://www.douyin.com/video/7715285283683568934"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "title": "平头哥蜜獾被狒狒群殴#弱肉强食的自然法则 #蜜獾平头哥",
           "author": "西瓜看世界",
           "heat": "5061838次播放",
           "url": "https://www.douyin.com/video/7715286938627397578"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "title": "你问我：外国的狐狸怎么叫？ #thefox #狐狸叫 #欧美音乐",
           "author": "XKOFF",
           "heat": "4997157次播放",
           "url": "https://www.douyin.com/video/7714973582023277738"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "title": "首先挺可怜的，其次好扭曲好诡异 #蝴蝶 #诡异 #昆虫 #微恐",
           "author": "喜从天降",
           "heat": "4509119次播放",
           "url": "https://www.douyin.com/video/7715298077183085875"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "title": "有人卖炒饭，有人在“炒饭” #陈翔六点半",
           "author": "陈翔六点半",
           "heat": "4486893次播放",
           "url": "https://www.douyin.com/video/7714650620086553919"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "title": "娜扎新剧《此刻的生活》开播 #此刻的生活 #此刻的生活配角也有大看点 #娜扎",
           "author": "图图追剧",
           "heat": "4358115次播放",
           "url": "https://www.douyin.com/video/7715051906690813210"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "title": "当家里人知道我要带女友回家时的第一反应be like... 全片由即梦AI制作#即梦AI创作者成长计划 #抖音ai创作大赛 #AI创作浪潮计划 #爸爸带娃 #家庭",
           "author": "予梦剧场🌙",
           "heat": "4270143次播放",
           "url": "https://www.douyin.com/video/7715016300724079906"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "title": "唐嫣新剧集齐了五大女神 #此刻的生活#此刻的生活比疯狂星期四更疯狂 #唐嫣 #古力娜扎 #朱珠@此刻的生活（有瓜速来",
           "author": "影视有腔调",
           "heat": "4102149次播放",
           "url": "https://www.douyin.com/video/7715069288616381731"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "title": "这个喜人3阵营从开头就已经很好笑了啊！#喜人奇妙夜第3季 #喜人奇妙夜 #喜人奇妙夜3#小放光明#杨雨光",
           "author": "拾光茶话铺",
           "heat": "4089118次播放",
           "url": "https://www.douyin.com/video/7715326384717008166"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "title": "#外网热议泰勒斯威夫特怀孕 什么我们世女一真的怀孕了么#泰勒斯威夫特 #霉霉 #娱乐 #世女一",
           "author": "娱婆",
           "heat": "4077314次播放",
@@ -506,9 +513,9 @@
         }
       ],
       "error": null,
-      "item_count": 19,
+      "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:31"
+      "update_time": "2026-12-05 20:15:33"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -661,7 +668,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:34"
+      "update_time": "2026-12-05 20:15:35"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -744,7 +751,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:36"
+      "update_time": "2026-12-05 20:15:37"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -827,7 +834,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:38"
+      "update_time": "2026-12-05 20:15:39"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1190,7 +1197,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:40"
+      "update_time": "2026-12-05 20:15:42"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1553,7 +1560,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:42"
+      "update_time": "2026-12-05 20:15:44"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1636,7 +1643,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:44"
+      "update_time": "2026-12-05 20:15:46"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1999,7 +2006,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:46"
+      "update_time": "2026-12-05 20:15:48"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2362,7 +2369,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-05 20:10:49"
+      "update_time": "2026-12-05 20:15:50"
     }
   }
 }
