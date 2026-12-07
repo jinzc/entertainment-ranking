@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-07 07:55:25",
+  "update_time": "2026-12-07 08:00:59",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -7,362 +7,11 @@
       "category": "微博",
       "icon": "🔥",
       "color": "#DC2626",
-      "items": [
-        {
-          "rank": 1,
-          "title": "浪琴致歉",
-          "author": "",
-          "heat": "1.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B5%AA%E7%90%B4%E8%87%B4%E6%AD%89%23&t=152&Refer=top"
-        },
-        {
-          "rank": 2,
-          "title": "曝后会友期第二季选人",
-          "author": "",
-          "heat": "2.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E7%AC%AC%E4%BA%8C%E5%AD%A3%E9%80%89%E4%BA%BA%23&t=152&Refer=top"
-        },
-        {
-          "rank": 3,
-          "title": "赵丽颖当年被问儿子暖还是羊绒暖",
-          "author": "",
-          "heat": "3.",
-          "url": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E5%BD%93%E5%B9%B4%E8%A2%AB%E9%97%AE%E5%84%BF%E5%AD%90%E6%9A%96%E8%BF%98%E6%98%AF%E7%BE%8A%E7%BB%92%E6%9A%96&t=152&Refer=top"
-        },
-        {
-          "rank": 4,
-          "title": "曝吃播邓炫疯假吃",
-          "author": "",
-          "heat": "4.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%83%E6%92%AD%E9%82%93%E7%82%AB%E7%96%AF%E5%81%87%E5%90%83%23&t=152&Refer=top"
-        },
-        {
-          "rank": 5,
-          "title": "陆毅女儿长相酷似张家齐",
-          "author": "",
-          "heat": "5.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E9%95%BF%E7%9B%B8%E9%85%B7%E4%BC%BC%E5%BC%A0%E5%AE%B6%E9%BD%90%23&t=152&Refer=top"
-        },
-        {
-          "rank": 6,
-          "title": "浪琴未官宣杨紫代言",
-          "author": "",
-          "heat": "6.",
-          "url": "https://s.weibo.com/weibo?q=%E6%B5%AA%E7%90%B4%E6%9C%AA%E5%AE%98%E5%AE%A3%E6%9D%A8%E7%B4%AB%E4%BB%A3%E8%A8%80&t=152&Refer=top"
-        },
-        {
-          "rank": 7,
-          "title": "陈赫一家人的鞋子全都摆在一起",
-          "author": "",
-          "heat": "7.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E8%B5%AB%E4%B8%80%E5%AE%B6%E4%BA%BA%E7%9A%84%E9%9E%8B%E5%AD%90%E5%85%A8%E9%83%BD%E6%91%86%E5%9C%A8%E4%B8%80%E8%B5%B7%23&t=152&Refer=top"
-        },
-        {
-          "rank": 8,
-          "title": "田曦薇李一桐真的回不去了吗",
-          "author": "",
-          "heat": "8.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E7%9C%9F%E7%9A%84%E5%9B%9E%E4%B8%8D%E5%8E%BB%E4%BA%86%E5%90%97%23&t=152&Refer=top"
-        },
-        {
-          "rank": 9,
-          "title": "王晨正说晋妈李勒优不敢和好",
-          "author": "",
-          "heat": "9.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%99%A8%E6%AD%A3%E8%AF%B4%E6%99%8B%E5%A6%88%E6%9D%8E%E5%8B%92%E4%BC%98%E4%B8%8D%E6%95%A2%E5%92%8C%E5%A5%BD%23&t=152&Refer=top"
-        },
-        {
-          "rank": 10,
-          "title": "逐玉年度剧王争议",
-          "author": "",
-          "heat": "10.",
-          "url": "https://s.weibo.com/weibo?q=%E9%80%90%E7%8E%89%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B%E4%BA%89%E8%AE%AE&t=152&Refer=top"
-        },
-        {
-          "rank": 11,
-          "title": "赵丽颖方要求浪琴回应",
-          "author": "",
-          "heat": "11.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E4%B8%BD%E9%A2%96%E6%96%B9%E8%A6%81%E6%B1%82%E6%B5%AA%E7%90%B4%E5%9B%9E%E5%BA%94%23&t=152&Refer=top"
-        },
-        {
-          "rank": 12,
-          "title": "时代峰峻 粉丝",
-          "author": "",
-          "heat": "12.",
-          "url": "https://s.weibo.com/weibo?q=%E6%97%B6%E4%BB%A3%E5%B3%B0%E5%B3%BB%20%E7%B2%89%E4%B8%9D&t=152&Refer=top"
-        },
-        {
-          "rank": 13,
-          "title": "肖战去交通茶馆的原因",
-          "author": "",
-          "heat": "13.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%8E%BB%E4%BA%A4%E9%80%9A%E8%8C%B6%E9%A6%86%E7%9A%84%E5%8E%9F%E5%9B%A0%23&t=152&Refer=top"
-        },
-        {
-          "rank": 14,
-          "title": "现在就出发",
-          "author": "",
-          "heat": "14.",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91&t=152&Refer=top"
-        },
-        {
-          "rank": 15,
-          "title": "王楚然丞磊合影",
-          "author": "",
-          "heat": "15.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%9E%E7%A3%8A%E5%90%88%E5%BD%B1%23&t=152&Refer=top"
-        },
-        {
-          "rank": 16,
-          "title": "刘宇宁任贤齐合唱花太香",
-          "author": "",
-          "heat": "16.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%AE%87%E5%AE%81%E4%BB%BB%E8%B4%A4%E9%BD%90%E5%90%88%E5%94%B1%E8%8A%B1%E5%A4%AA%E9%A6%99%23&t=152&Refer=top"
-        },
-        {
-          "rank": 17,
-          "title": "曝柳河岚jayjay通话记录",
-          "author": "",
-          "heat": "17.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%9F%B3%E6%B2%B3%E5%B2%9Ajayjay%E9%80%9A%E8%AF%9D%E8%AE%B0%E5%BD%95%23&t=152&Refer=top"
-        },
-        {
-          "rank": 18,
-          "title": "杨紫代言传闻时间线争议",
-          "author": "",
-          "heat": "18.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E4%BB%A3%E8%A8%80%E4%BC%A0%E9%97%BB%E6%97%B6%E9%97%B4%E7%BA%BF%E4%BA%89%E8%AE%AE%23&t=152&Refer=top"
-        },
-        {
-          "rank": 19,
-          "title": "徐冬冬现状",
-          "author": "",
-          "heat": "19.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BE%90%E5%86%AC%E5%86%AC%E7%8E%B0%E7%8A%B6%23&t=152&Refer=top"
-        },
-        {
-          "rank": 20,
-          "title": "张馨予170被何捷拍成小矮人",
-          "author": "",
-          "heat": "20.",
-          "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%A6%A8%E4%BA%88170%E8%A2%AB%E4%BD%95%E6%8D%B7%E6%8B%8D%E6%88%90%E5%B0%8F%E7%9F%AE%E4%BA%BA&t=152&Refer=top"
-        },
-        {
-          "rank": 21,
-          "title": "刘宇宁男艺人热度断层第一",
-          "author": "",
-          "heat": "21.",
-          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%AE%87%E5%AE%81%E7%94%B7%E8%89%BA%E4%BA%BA%E7%83%AD%E5%BA%A6%E6%96%AD%E5%B1%82%E7%AC%AC%E4%B8%80&t=152&Refer=top"
-        },
-        {
-          "rank": 22,
-          "title": "云旗郝熠然",
-          "author": "",
-          "heat": "22.",
-          "url": "https://s.weibo.com/weibo?q=%E4%BA%91%E6%97%97%E9%83%9D%E7%86%A0%E7%84%B6&t=152&Refer=top"
-        },
-        {
-          "rank": 23,
-          "title": "成毅与粉丝合照互动",
-          "author": "",
-          "heat": "23.",
-          "url": "https://s.weibo.com/weibo?q=%E6%88%90%E6%AF%85%E4%B8%8E%E7%B2%89%E4%B8%9D%E5%90%88%E7%85%A7%E4%BA%92%E5%8A%A8&t=152&Refer=top"
-        },
-        {
-          "rank": 24,
-          "title": "TOP一起玩雪",
-          "author": "",
-          "heat": "24.",
-          "url": "https://s.weibo.com/weibo?q=%23TOP%E4%B8%80%E8%B5%B7%E7%8E%A9%E9%9B%AA%23&t=152&Refer=top"
-        },
-        {
-          "rank": 25,
-          "title": "韩网对于SM男练习生恋爱态度",
-          "author": "",
-          "heat": "25.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E7%BD%91%E5%AF%B9%E4%BA%8ESM%E7%94%B7%E7%BB%83%E4%B9%A0%E7%94%9F%E6%81%8B%E7%88%B1%E6%80%81%E5%BA%A6%23&t=152&Refer=top"
-        },
-        {
-          "rank": 26,
-          "title": "青稚背白小纯的包",
-          "author": "",
-          "heat": "26.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%83%8C%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9A%84%E5%8C%85%23&t=152&Refer=top"
-        },
-        {
-          "rank": 27,
-          "title": "TOP登陆少年最贴合头像的一集",
-          "author": "",
-          "heat": "27.",
-          "url": "https://s.weibo.com/weibo?q=%23TOP%E7%99%BB%E9%99%86%E5%B0%91%E5%B9%B4%E6%9C%80%E8%B4%B4%E5%90%88%E5%A4%B4%E5%83%8F%E7%9A%84%E4%B8%80%E9%9B%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 28,
-          "title": "尖叫之夜微指前十",
-          "author": "",
-          "heat": "28.",
-          "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%BE%AE%E6%8C%87%E5%89%8D%E5%8D%81&t=152&Refer=top"
-        },
-        {
-          "rank": 29,
-          "title": "马雪阳承认投李茂退团票",
-          "author": "",
-          "heat": "29.",
-          "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E9%9B%AA%E9%98%B3%E6%89%BF%E8%AE%A4%E6%8A%95%E6%9D%8E%E8%8C%82%E9%80%80%E5%9B%A2%E7%A5%A8&t=152&Refer=top"
-        },
-        {
-          "rank": 30,
-          "title": "Selina带儿子公开现身",
-          "author": "",
-          "heat": "30.",
-          "url": "https://s.weibo.com/weibo?q=%23Selina%E5%B8%A6%E5%84%BF%E5%AD%90%E5%85%AC%E5%BC%80%E7%8E%B0%E8%BA%AB%23&t=152&Refer=top"
-        },
-        {
-          "rank": 31,
-          "title": "吴宣仪的脸肿么了",
-          "author": "",
-          "heat": "31.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%A3%E4%BB%AA%E7%9A%84%E8%84%B8%E8%82%BF%E4%B9%88%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 32,
-          "title": "陈哲远边南追缉凌晨杀青",
-          "author": "",
-          "heat": "32.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E5%93%B2%E8%BF%9C%E8%BE%B9%E5%8D%97%E8%BF%BD%E7%BC%89%E5%87%8C%E6%99%A8%E6%9D%80%E9%9D%92%23&t=152&Refer=top"
-        },
-        {
-          "rank": 33,
-          "title": "秋瓷炫韩国的新家没有太豪华",
-          "author": "",
-          "heat": "33.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%A7%8B%E7%93%B7%E7%82%AB%E9%9F%A9%E5%9B%BD%E7%9A%84%E6%96%B0%E5%AE%B6%E6%B2%A1%E6%9C%89%E5%A4%AA%E8%B1%AA%E5%8D%8E%23&t=152&Refer=top"
-        },
-        {
-          "rank": 34,
-          "title": "鹭卓晒十个勤天大合照",
-          "author": "",
-          "heat": "34.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%B9%AD%E5%8D%93%E6%99%92%E5%8D%81%E4%B8%AA%E5%8B%A4%E5%A4%A9%E5%A4%A7%E5%90%88%E7%85%A7%23&t=152&Refer=top"
-        },
-        {
-          "rank": 35,
-          "title": "王子璇你怎么会在这",
-          "author": "",
-          "heat": "35.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E4%BD%A0%E6%80%8E%E4%B9%88%E4%BC%9A%E5%9C%A8%E8%BF%99%23&t=152&Refer=top"
-        },
-        {
-          "rank": 36,
-          "title": "肖战去交通茶馆拓印",
-          "author": "",
-          "heat": "36.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%8E%BB%E4%BA%A4%E9%80%9A%E8%8C%B6%E9%A6%86%E6%8B%93%E5%8D%B0%23&t=152&Refer=top"
-        },
-        {
-          "rank": 37,
-          "title": "时代峰峻高会298一年福利争议",
-          "author": "",
-          "heat": "37.",
-          "url": "https://s.weibo.com/weibo?q=%E6%97%B6%E4%BB%A3%E5%B3%B0%E5%B3%BB%E9%AB%98%E4%BC%9A298%E4%B8%80%E5%B9%B4%E7%A6%8F%E5%88%A9%E4%BA%89%E8%AE%AE&t=152&Refer=top"
-        },
-        {
-          "rank": 38,
-          "title": "粉贺峻霖的真是拿到大结果了",
-          "author": "",
-          "heat": "38.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%B2%89%E8%B4%BA%E5%B3%BB%E9%9C%96%E7%9A%84%E7%9C%9F%E6%98%AF%E6%8B%BF%E5%88%B0%E5%A4%A7%E7%BB%93%E6%9E%9C%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 39,
-          "title": "汪苏泷把28度的杭州当七夕过了",
-          "author": "",
-          "heat": "39.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B1%AA%E8%8B%8F%E6%B3%B7%E6%8A%8A28%E5%BA%A6%E7%9A%84%E6%9D%AD%E5%B7%9E%E5%BD%93%E4%B8%83%E5%A4%95%E8%BF%87%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 40,
-          "title": "杨紫给内场工作人员打码",
-          "author": "",
-          "heat": "40.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E7%B4%AB%E7%BB%99%E5%86%85%E5%9C%BA%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%89%93%E7%A0%81%23&t=152&Refer=top"
-        },
-        {
-          "rank": 41,
-          "title": "朱志鑫全世界最尊重冬天穿搭之人",
-          "author": "",
-          "heat": "41.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9C%B1%E5%BF%97%E9%91%AB%E5%85%A8%E4%B8%96%E7%95%8C%E6%9C%80%E5%B0%8A%E9%87%8D%E5%86%AC%E5%A4%A9%E7%A9%BF%E6%90%AD%E4%B9%8B%E4%BA%BA%23&t=152&Refer=top"
-        },
-        {
-          "rank": 42,
-          "title": "米粒影业宣布倒闭",
-          "author": "",
-          "heat": "42.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E7%B2%92%E5%BD%B1%E4%B8%9A%E5%AE%A3%E5%B8%83%E5%80%92%E9%97%AD%23&t=152&Refer=top"
-        },
-        {
-          "rank": 43,
-          "title": "任贤齐感谢刘宇宁",
-          "author": "",
-          "heat": "43.",
-          "url": "https://s.weibo.com/weibo?q=%E4%BB%BB%E8%B4%A4%E9%BD%90%E6%84%9F%E8%B0%A2%E5%88%98%E5%AE%87%E5%AE%81&t=152&Refer=top"
-        },
-        {
-          "rank": 44,
-          "title": "高迪 大美",
-          "author": "",
-          "heat": "44.",
-          "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E8%BF%AA%20%E5%A4%A7%E7%BE%8E&t=152&Refer=top"
-        },
-        {
-          "rank": 45,
-          "title": "李兰迪值得",
-          "author": "",
-          "heat": "45.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%85%B0%E8%BF%AA%E5%80%BC%E5%BE%97%23&t=152&Refer=top"
-        },
-        {
-          "rank": 46,
-          "title": "丞磊在王楚然面前皱眉捂肚子",
-          "author": "",
-          "heat": "46.",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9E%E7%A3%8A%E5%9C%A8%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%9D%A2%E5%89%8D%E7%9A%B1%E7%9C%89%E6%8D%82%E8%82%9A%E5%AD%90%23&t=152&Refer=top"
-        },
-        {
-          "rank": 47,
-          "title": "黄景瑜尖叫之夜年轻生微指三连冠",
-          "author": "",
-          "heat": "47.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E6%99%AF%E7%91%9C%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%B9%B4%E8%BD%BB%E7%94%9F%E5%BE%AE%E6%8C%87%E4%B8%89%E8%BF%9E%E5%86%A0%23&t=152&Refer=top"
-        },
-        {
-          "rank": 48,
-          "title": "王嘉尔你什么意思",
-          "author": "",
-          "heat": "48.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%98%89%E5%B0%94%E4%BD%A0%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D%23&t=152&Refer=top"
-        },
-        {
-          "rank": 49,
-          "title": "敖瑞鹏新剧开机状态好成啥了",
-          "author": "",
-          "heat": "49.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%95%96%E7%91%9E%E9%B9%8F%E6%96%B0%E5%89%A7%E5%BC%80%E6%9C%BA%E7%8A%B6%E6%80%81%E5%A5%BD%E6%88%90%E5%95%A5%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 50,
-          "title": "疾风劲草 郑晓龙功底",
-          "author": "",
-          "heat": "50.",
-          "url": "https://s.weibo.com/weibo?q=%E7%96%BE%E9%A3%8E%E5%8A%B2%E8%8D%89%20%E9%83%91%E6%99%93%E9%BE%99%E5%8A%9F%E5%BA%95&t=152&Refer=top"
-        }
-      ],
-      "error": null,
-      "item_count": 50,
+      "items": [],
+      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:27"
+      "update_time": "2026-12-07 08:01:23"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -375,140 +24,147 @@
           "rank": 1,
           "title": "隐秘的危险 #陈翔六点半",
           "author": "陈翔六点半",
-          "heat": "8613060次播放",
+          "heat": "11017796次播放",
           "url": "https://www.douyin.com/video/7713166189643500834"
         },
         {
           "rank": 2,
-          "title": "薛定谔的盘子 #陈翔六点半",
-          "author": "陈翔六点半",
-          "heat": "7659392次播放",
-          "url": "https://www.douyin.com/video/7714945433566448906"
+          "title": "今日天气：晴，#陈赫 家局部降雨#陈赫屋漏偏逢五哈雨 #五哈特别篇 #哈哈哈哈哈",
+          "author": "哈哈哈哈哈官方",
+          "heat": "9185606次播放",
+          "url": "https://www.douyin.com/video/7715829563510492450"
         },
         {
           "rank": 3,
-          "title": "致敬经典~#光辉岁月 #这才是抖音最初的样子",
-          "author": "邱邱~",
-          "heat": "7160975次播放",
-          "url": "https://www.douyin.com/video/7715470086580407270"
+          "title": "孙千上台领奖，身头比太绝啦#2026爱奇艺尖叫之夜 #孙千",
+          "author": "OG娱乐",
+          "heat": "9021667次播放",
+          "url": "https://www.douyin.com/video/7715849211028089509"
         },
         {
           "rank": 4,
-          "title": "这一段真的太好笑了！#现在就出发4 #现在就出发",
-          "author": "元气娱报妹",
-          "heat": "6845770次播放",
-          "url": "https://www.douyin.com/video/7715656921381965056"
+          "title": "薛定谔的盘子 #陈翔六点半",
+          "author": "陈翔六点半",
+          "heat": "7017581次播放",
+          "url": "https://www.douyin.com/video/7714945433566448906"
         },
         {
           "rank": 5,
-          "title": "有人卖炒饭，有人在“炒饭” #陈翔六点半",
-          "author": "陈翔六点半",
-          "heat": "6155817次播放",
-          "url": "https://www.douyin.com/video/7714650620086553919"
+          "title": "#田曦薇 拍照忘记关闪光灯 #成毅#沈腾 简直笑晕了",
+          "author": "青春磕颜家",
+          "heat": "6506240次播放",
+          "url": "https://www.douyin.com/video/7716032393782006249"
         },
         {
           "rank": 6,
-          "title": "生动演绎了什么叫想一出是一出 #先出发再说#p人#马思纯#张晚意#李沁",
-          "author": "鲤娱Der妹",
-          "heat": "5845857次播放",
-          "url": "https://www.douyin.com/video/7715697058912472329"
+          "title": "燃气灶打不着火会把人毁成这样？！#危险 #燃气 #爆炸 #冷知识",
+          "author": "猪妹",
+          "heat": "5492797次播放",
+          "url": "https://www.douyin.com/video/7716079001302863140"
         },
         {
           "rank": 7,
-          "title": "《欢迎来龙餐馆》 记得好好吃饭！#佳片说 #了不起的精讲团 #影视万字精讲 #影视经典补完计划",
-          "author": "佳片说",
-          "heat": "5775458次播放",
-          "url": "https://www.douyin.com/video/7715457628117257507"
+          "title": "有人卖炒饭，有人在“炒饭” #陈翔六点半",
+          "author": "陈翔六点半",
+          "heat": "5259164次播放",
+          "url": "https://www.douyin.com/video/7714650620086553919"
         },
         {
           "rank": 8,
-          "title": "如果幸福是一碗青椒肉丝饭… #烟火气小店",
-          "author": "虎虎大王",
-          "heat": "5471746次播放",
-          "url": "https://www.douyin.com/video/7714912424831351801"
+          "title": "求生家族第三集：来的时候好好的，回不去了! 全片由即梦短剧制作#即梦ai创作者成长计划#陈翔六点半",
+          "author": "陈翔六点半",
+          "heat": "4933664次播放",
+          "url": "https://www.douyin.com/video/7715764421397646627"
         },
         {
           "rank": 9,
-          "title": "这谁能看出来啊！！#玲花 #万万没想到",
-          "author": "圈大神",
-          "heat": "4761984次播放",
-          "url": "https://www.douyin.com/video/7715658006788132111"
+          "title": "当朋友获奖我在旁边belike...#沈腾 #黄景瑜 #王骁 #2026爱奇艺尖叫之夜",
+          "author": "芒果妈妈",
+          "heat": "4831500次播放",
+          "url": "https://www.douyin.com/video/7715826708846488411"
         },
         {
           "rank": 10,
-          "title": "以后我减肥就吃这个水果了#水果 #苹果 #农学生 #离谱 #万万没想到",
-          "author": "娱朵朵",
-          "heat": "4740658次播放",
-          "url": "https://www.douyin.com/video/7715384516029844745"
+          "title": "每一个名场面。都有马天宇的巨表情#厉娜 #王子璇 #马天宇 #人设",
+          "author": "小虎娱乐",
+          "heat": "4466529次播放",
+          "url": "https://www.douyin.com/video/7716043110387551551"
         },
         {
           "rank": 11,
           "title": "#剪映",
           "author": "红茶",
-          "heat": "4698849次播放",
-          "url": "https://www.douyin.com/video/7715617962669898319"
+          "heat": "4450237次播放",
+          "url": "https://www.douyin.com/video/7715743890477454947"
         },
         {
           "rank": 12,
-          "title": "求生家族第二集：来的时候好好的，回不去了! 全片由即梦短剧制作#陈翔六点半#即梦ai创作者成长计划",
-          "author": "陈翔六点半",
-          "heat": "4523590次播放",
-          "url": "https://www.douyin.com/video/7713914768947449124"
+          "title": "这个小楚然咋这么好玩 突然就不嘻嘻了哈哈哈哈哈#王楚然 #尖叫之夜",
+          "author": "谭先生家的小猫咪",
+          "heat": "4409358次播放",
+          "url": "https://www.douyin.com/video/7715834630666776235"
         },
         {
           "rank": 13,
-          "title": "看到最后怎么还给我看感动了🥹#拉宏 #俄罗斯 #温馨 #拉宏俄罗斯旅行好笑又治愈",
-          "author": "橘子娱乐.",
-          "heat": "4487945次播放",
-          "url": "https://www.douyin.com/video/7715647966308176847"
+          "title": "《末法外传：欧洲驱魔录》完整版（上），出马仙与龙虎山弟子共赴欧洲，调查灵异事件！全片@即梦AI 画布制作#即梦AI创作者成长计划#即梦未来荧幕IP片单#未来导演扶持计划#末法道士#AI创作浪潮计划",
+          "author": "正经的鲨鱼辣椒🌶️",
+          "heat": "4321046次播放",
+          "url": "https://www.douyin.com/video/7708319322136907062"
         },
         {
           "rank": 14,
-          "title": "泽国：不是非要挣这一万，主要是喜欢吃席啊#泽国同学 #吃席 #演唱会 #上岸 #娱乐评论大赏",
-          "author": "毒舌扒姨太",
-          "heat": "4308289次播放",
-          "url": "https://www.douyin.com/video/7715728501864746255"
+          "title": "两个非常相爱的人结婚了，一定要狠狠幸福下去！ (cr:@李默 ）#结婚 #爱人 #爱情 #感动 #幸福",
+          "author": "娱圈熊猫酱",
+          "heat": "4220288次播放",
+          "url": "https://www.douyin.com/video/7716037892828613930"
         },
         {
           "rank": 15,
-          "title": "成毅粉丝：这才是真正的尖叫之夜！#成毅 #沈腾被成毅吓出一个闪身步",
-          "author": "芒果捞娱",
-          "heat": "4180476次播放",
-          "url": "https://www.douyin.com/video/7715805276158397706"
+          "title": "看起来哥几个好像没绷住#刘耀文 #张真源 #严浩翔 #2026爱奇艺尖叫之夜",
+          "author": "是剧剧呀",
+          "heat": "4159595次播放",
+          "url": "https://www.douyin.com/video/7715801448633703077"
         },
         {
           "rank": 16,
-          "title": "#好剧推荐 #经典好剧 #热点小助手",
-          "author": "崽崽说",
-          "heat": "4138887次播放",
-          "url": "https://www.douyin.com/video/7715095213143837992"
+          "title": "求生家族第二集：来的时候好好的，回不去了! 全片由即梦短剧制作#陈翔六点半#即梦ai创作者成长计划",
+          "author": "陈翔六点半",
+          "heat": "4058994次播放",
+          "url": "https://www.douyin.com/video/7713914768947449124"
         },
         {
           "rank": 17,
-          "title": "都说了不准欺负#沈腾 老年人！#2026爱奇艺尖叫之夜 #红毯",
-          "author": "芒果妈妈",
-          "heat": "4092461次播放",
-          "url": "https://www.douyin.com/video/7715784574627265522"
+          "title": "这真是兄弟情深！抓不到凶手！绝不下葬！ #大案纪实",
+          "author": "生产队的驴",
+          "heat": "4052961次播放",
+          "url": "https://www.douyin.com/video/7715751097385667875"
         },
         {
           "rank": 18,
-          "title": "倒转之间，正反皆我。#蜘蛛侠超越宇宙 影史首部IMAX「特制」拍摄动画电影。#蜘蛛侠",
-          "author": "蜘蛛侠系列电影",
-          "heat": "4059040次播放",
-          "url": "https://www.douyin.com/video/7715461555123644773"
+          "title": "片段先行｜谁懂啊，就爱这一句“慌啥子嘛”！#走马上任 #赵家班#赵老师慌啥子嘛慢慢来",
+          "author": "刘老根传媒",
+          "heat": "3999943次播放",
+          "url": "https://www.douyin.com/video/7707897339020578084"
         },
         {
           "rank": 19,
-          "title": "#王子异王琳凯合跳MackDaddy @王子异 @小鬼-王琳凯😈 再跳《Mack Daddy》，不仅动作干净利落，两个人的舞蹈卡点和配合也全程在线！果然还是当年的感觉～#王子异王琳凯熟悉的感觉回来了",
-          "author": "你好星期六",
-          "heat": "3993915次播放",
-          "url": "https://www.douyin.com/video/7715625692444101914"
+          "title": "“好兄弟” #台词混剪",
+          "author": "C柚影视",
+          "heat": "3945284次播放",
+          "url": "https://www.douyin.com/video/7716072534713716006"
+        },
+        {
+          "rank": 20,
+          "title": "当开始跺脚的时候，我就知道是要输入验证码了#光辉岁月 #海阔天空 #这才是抖音最初的样子",
+          "author": "邱邱~",
+          "heat": "3885745次播放",
+          "url": "https://www.douyin.com/video/7715681815609438793"
         }
       ],
       "error": null,
-      "item_count": 19,
+      "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:29"
+      "update_time": "2026-12-07 08:01:26"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -647,7 +303,7 @@
       "error": null,
       "item_count": 18,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:31"
+      "update_time": "2026-12-07 08:01:29"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -730,7 +386,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:33"
+      "update_time": "2026-12-07 08:01:32"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -813,7 +469,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:35"
+      "update_time": "2026-12-07 08:01:35"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1176,7 +832,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:37"
+      "update_time": "2026-12-07 08:01:38"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1539,7 +1195,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:39"
+      "update_time": "2026-12-07 08:01:41"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1622,7 +1278,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:41"
+      "update_time": "2026-12-07 08:01:44"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1985,7 +1641,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:43"
+      "update_time": "2026-12-07 08:01:47"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2348,7 +2004,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-07 07:55:45"
+      "update_time": "2026-12-07 08:01:50"
     }
   }
 }
