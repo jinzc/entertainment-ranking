@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-09 20:25:29",
+  "update_time": "2026-12-09 20:30:34",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:31"
+      "update_time": "2026-12-09 20:30:39"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -508,7 +508,7 @@
       "error": null,
       "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:33"
+      "update_time": "2026-12-09 20:30:42"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -654,7 +654,7 @@
       "error": null,
       "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:35"
+      "update_time": "2026-12-09 20:30:45"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -737,7 +737,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:37"
+      "update_time": "2026-12-09 20:30:49"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -820,7 +820,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:39"
+      "update_time": "2026-12-09 20:30:53"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1183,7 +1183,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:42"
+      "update_time": "2026-12-09 20:30:58"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1191,362 +1191,11 @@
       "category": "哔哩哔哩",
       "icon": "🎮",
       "color": "#EC4899",
-      "items": [
-        {
-          "rank": 1,
-          "title": "【登陆少年】《ō、ó、ǒ、ò、o！》EP44 桌游大作战",
-          "author": "",
-          "heat": "55.3万",
-          "url": "https://www.bilibili.com/video/av117731345040826/"
-        },
-        {
-          "rank": 2,
-          "title": "厉娜再提经济损失，许飞画地为牢？友情综艺为何变成审判庭？《后会友期》雪山对谈深度分析",
-          "author": "",
-          "heat": "35.7万",
-          "url": "https://www.bilibili.com/video/av117744280340056/"
-        },
-        {
-          "rank": 3,
-          "title": "【TF家族练习生】《成长档案NO.1108-归去来信》陈思罕生日纪录片",
-          "author": "",
-          "heat": "43.9万",
-          "url": "https://www.bilibili.com/video/av117739213750548/"
-        },
-        {
-          "rank": 4,
-          "title": "第一次看《明侦》reaction S2-《恐怖童谣-下》编剧很巧妙的把俩部作品串到一起，上大分上大分(点赞过万啦)",
-          "author": "",
-          "heat": "87.0万",
-          "url": "https://www.bilibili.com/video/av117738827680725/"
-        },
-        {
-          "rank": 5,
-          "title": "互联网减速带，每次刷到必逐帧欣赏！【神级名场面考古】",
-          "author": "",
-          "heat": "50.8万",
-          "url": "https://www.bilibili.com/video/av117743021982796/"
-        },
-        {
-          "rank": 6,
-          "title": "热烈欢迎梁咏琪！（本栏目迎来有史以来最文艺的嘉宾～ 看看这个爱自由爱大自然女孩带了些什么来？",
-          "author": "",
-          "heat": "31.9万",
-          "url": "https://www.bilibili.com/video/av117749598724083/"
-        },
-        {
-          "rank": 7,
-          "title": "杨澜对话徐志胜：你是来体验只有一次的人生｜【波澜】EP02",
-          "author": "",
-          "heat": "166.0万",
-          "url": "https://www.bilibili.com/video/av117722016915357/"
-        },
-        {
-          "rank": 8,
-          "title": "看个中医事就翻篇了？门都没有啊！",
-          "author": "",
-          "heat": "79.5万",
-          "url": "https://www.bilibili.com/video/av117732435566126/"
-        },
-        {
-          "rank": 9,
-          "title": "p图诈骗？上台结巴！颁奖无聊分猪肉！台下好笑！沈腾捣蛋夜！《尖叫之夜2026》",
-          "author": "",
-          "heat": "50.8万",
-          "url": "https://www.bilibili.com/video/av117745052026321/"
-        },
-        {
-          "rank": 10,
-          "title": "本期存档：坤门宗主—蔡徐坤",
-          "author": "",
-          "heat": "37.6万",
-          "url": "https://www.bilibili.com/video/av117727536677952/"
-        },
-        {
-          "rank": 11,
-          "title": "麻枝准51岁离世，10月公开罹患咽头癌，选择放弃治疗继续创作！Key官方公布讣告，追悼会日期待定",
-          "author": "",
-          "heat": "27.5万",
-          "url": "https://www.bilibili.com/video/av117749816827196/"
-        },
-        {
-          "rank": 12,
-          "title": "厉娜对许飞到底是什么情感？",
-          "author": "",
-          "heat": "109.5万",
-          "url": "https://www.bilibili.com/video/av117727503057834/"
-        },
-        {
-          "rank": 13,
-          "title": "所有人 讨论我吧",
-          "author": "",
-          "heat": "63.1万",
-          "url": "https://www.bilibili.com/video/av117687556578042/"
-        },
-        {
-          "rank": 14,
-          "title": "成毅奶猫降世，时团猎奇杂志，杨紫造型翻车，宇宁怒斥变态，近期翻车笑料来袭",
-          "author": "",
-          "heat": "17.1万",
-          "url": "https://www.bilibili.com/video/av117750420735481/"
-        },
-        {
-          "rank": 15,
-          "title": "笑死好保暖的红毯，谁说女明星都没有冷到的风险哈哈！！",
-          "author": "",
-          "heat": "17.6万",
-          "url": "https://www.bilibili.com/video/av117745488233285/"
-        },
-        {
-          "rank": 16,
-          "title": "一场天衣无缝预制局，厉娜是唯一BUG",
-          "author": "",
-          "heat": "14.7万",
-          "url": "https://www.bilibili.com/video/av117740102754036/"
-        },
-        {
-          "rank": 17,
-          "title": "成毅台词堪称第一嘟囔王，时团鬼魅杂志又登场",
-          "author": "",
-          "heat": "97.3万",
-          "url": "https://www.bilibili.com/video/av117727956044473/"
-        },
-        {
-          "rank": 18,
-          "title": "KPOP历代级大笑话，《给阿jay的情书》让韩国粉丝对中国神秘网友跪地求饶",
-          "author": "",
-          "heat": "17.2万",
-          "url": "https://www.bilibili.com/video/av117750387250445/"
-        },
-        {
-          "rank": 19,
-          "title": "朋友候选 999. 朋友相聚年末派对 | HUENINGKAI's Countless Friends 🌊",
-          "author": "",
-          "heat": "10.2万",
-          "url": "https://www.bilibili.com/video/av117743089098161/"
-        },
-        {
-          "rank": 20,
-          "title": "粉底液将军、不舒服文学、画地为牢、走个面、牛来……2026内娱出圈热梗盘点",
-          "author": "",
-          "heat": "13.3万",
-          "url": "https://www.bilibili.com/video/av117749531548348/"
-        },
-        {
-          "rank": 21,
-          "title": "依旧杨洋",
-          "author": "",
-          "heat": "41.4万",
-          "url": "https://www.bilibili.com/video/av117631268951397/"
-        },
-        {
-          "rank": 22,
-          "title": "心连心是不是要完蛋了",
-          "author": "",
-          "heat": "17.2万",
-          "url": "https://www.bilibili.com/video/av117738324364039/"
-        },
-        {
-          "rank": 23,
-          "title": "良子人设翻车，娟儿算盘落空，大胃带因何偷偷减肥？",
-          "author": "",
-          "heat": "22.8万",
-          "url": "https://www.bilibili.com/video/av117749615434040/"
-        },
-        {
-          "rank": 24,
-          "title": "心连心还有存活的风险吗？",
-          "author": "",
-          "heat": "13.7万",
-          "url": "https://www.bilibili.com/video/av117747971327044/"
-        },
-        {
-          "rank": 25,
-          "title": "人生四格毁了顶流梦，舞王董思成追逐影帝梦，sm男练梭哈当赘婿。Kpop最近太荡漾了吧？",
-          "author": "",
-          "heat": "42.5万",
-          "url": "https://www.bilibili.com/video/av117727217978195/"
-        },
-        {
-          "rank": 26,
-          "title": "节目组请来老中医，能否解决大难题？《后会友期》观后感第六期",
-          "author": "",
-          "heat": "19.1万",
-          "url": "https://www.bilibili.com/video/av117737519055990/"
-        },
-        {
-          "rank": 27,
-          "title": "明星偷钱给陪酒小费，艺人霸凌至耳膜撕裂，爱豆进入大嫂子时代，韩娱11月吃瓜总结",
-          "author": "",
-          "heat": "12.2万",
-          "url": "https://www.bilibili.com/video/av117749984596408/"
-        },
-        {
-          "rank": 28,
-          "title": "【纯稚】“我会找到逆转时间的公式，然后回到你身边”，在这个人人渴望拿到大结果的时代，纯稚拿到了后悔药。",
-          "author": "",
-          "heat": "7.5万",
-          "url": "https://www.bilibili.com/video/av117732821441013/"
-        },
-        {
-          "rank": 29,
-          "title": "寻找消失的她！文吉儿的“一剪没”掩盖不了真相",
-          "author": "",
-          "heat": "11.8万",
-          "url": "https://www.bilibili.com/video/av117748373916284/"
-        },
-        {
-          "rank": 30,
-          "title": "杨紫为什么告我们？一本正经的彩色+七月的小鹿吖",
-          "author": "",
-          "heat": "18.3万",
-          "url": "https://www.bilibili.com/video/av117733341529350/"
-        },
-        {
-          "rank": 31,
-          "title": "光芒万丈？像猫一样？快四十岁小宝宝？三十岁小奶音？你们装的好累，我也看得好累！",
-          "author": "",
-          "heat": "16.1万",
-          "url": "https://www.bilibili.com/video/av117732301408810/"
-        },
-        {
-          "rank": 32,
-          "title": "纯稚外出务工，全团爆改花少！《后会友期》第八期：暴风雨前的宁静？",
-          "author": "",
-          "heat": "17.9万",
-          "url": "https://www.bilibili.com/video/av117727469509369/"
-        },
-        {
-          "rank": 33,
-          "title": "锐评靠女人走红的男明星",
-          "author": "",
-          "heat": "17.4万",
-          "url": "https://www.bilibili.com/video/av117727268176656/"
-        },
-        {
-          "rank": 34,
-          "title": "珍惜美嘉吧！活该你家绝种哈哈哈笑疯了【看❤公寓S4-02】Reaction",
-          "author": "",
-          "heat": "9.0万",
-          "url": "https://www.bilibili.com/video/av117745807001063/"
-        },
-        {
-          "rank": 35,
-          "title": "【TEC群像】大笑江湖｜每日一遍，烦恼再见",
-          "author": "",
-          "heat": "2.7万",
-          "url": "https://www.bilibili.com/video/av117745085579576/"
-        },
-        {
-          "rank": 36,
-          "title": "哥几个又来嗦虾 狂飙最近得罪啥人了",
-          "author": "",
-          "heat": "10.8万",
-          "url": "https://www.bilibili.com/video/av117749950979818/"
-        },
-        {
-          "rank": 37,
-          "title": "【杨西】新女团也救不了烂CUBE...",
-          "author": "",
-          "heat": "15.3万",
-          "url": "https://www.bilibili.com/video/av117706430877993/"
-        },
-        {
-          "rank": 38,
-          "title": "【纯稚】简直两个疯子的极致纠缠，你离开后我长出了情根",
-          "author": "",
-          "heat": "5.0万",
-          "url": "https://www.bilibili.com/video/av117738945190578/"
-        },
-        {
-          "rank": 39,
-          "title": "EP02.赖冠霖对谈赵昭仪：谁家好人会一直明媚呀，我快OOC了！",
-          "author": "",
-          "heat": "186.4万",
-          "url": "https://www.bilibili.com/video/av117675711863704/"
-        },
-        {
-          "rank": 40,
-          "title": "许飞，无敌血包，来上狼人杀教学课",
-          "author": "",
-          "heat": "40.9万",
-          "url": "https://www.bilibili.com/video/av117722369300563/"
-        },
-        {
-          "rank": 41,
-          "title": "魔丸武将？不吃压力！你马叔每年都选择伤害最高的打法！【用马天宇视角打开后会友期】",
-          "author": "",
-          "heat": "99.6万",
-          "url": "https://www.bilibili.com/video/av117694149953938/"
-        },
-        {
-          "rank": 42,
-          "title": "观众磕疯了，嘉宾也疯了，这综艺的精神状态，领先内娱十年！",
-          "author": "",
-          "heat": "26.1万",
-          "url": "https://www.bilibili.com/video/av117715809405699/"
-        },
-        {
-          "rank": 43,
-          "title": "致光芒万丈的厉娜：做一名“职业受害者”并不勇敢",
-          "author": "",
-          "heat": "15.2万",
-          "url": "https://www.bilibili.com/video/av117727704388093/"
-        },
-        {
-          "rank": 44,
-          "title": "深度拆解厉娜鬼打墙底层逻辑 | 告密门：一场十五年的炒作?",
-          "author": "",
-          "heat": "10.5万",
-          "url": "https://www.bilibili.com/video/av117726949409928/"
-        },
-        {
-          "rank": 45,
-          "title": "那威追悼会今日举行 ，金龟子眼含热泪送别那威：总说再聚聚，一直没机会",
-          "author": "",
-          "heat": "8.0万",
-          "url": "https://www.bilibili.com/video/av117742921319278/"
-        },
-        {
-          "rank": 46,
-          "title": "救命许飞觉得六块钱牛肉干不划算…马天宇觉得八块钱豆浆很贵…而王子璇五十八块的帽子说买就买…不给厉娜许飞买豆腐不给买汤圆其实才剩了两百…有九百是青稚白小纯省下的",
-          "author": "",
-          "heat": "8.7万",
-          "url": "https://www.bilibili.com/video/av117740371318803/"
-        },
-        {
-          "rank": 47,
-          "title": "张萌应激的，不止老板娘困境",
-          "author": "",
-          "heat": "8.7万",
-          "url": "https://www.bilibili.com/video/av117733408639675/"
-        },
-        {
-          "rank": 48,
-          "title": "可以不喜欢许飞，但能别断章取义吗？居然是医生先看到许飞的痛苦，以及这期我飞萌了！【后会友期第八期01】",
-          "author": "",
-          "heat": "23.6万",
-          "url": "https://www.bilibili.com/video/av117728627200265/"
-        },
-        {
-          "rank": 49,
-          "title": "【小五陪看】喜三来啦！Top5小队大公开（UP主观自评版）",
-          "author": "",
-          "heat": "5.6万",
-          "url": "https://www.bilibili.com/video/av117749481281634/"
-        },
-        {
-          "rank": 50,
-          "title": "《文记》第二季：深扒文吉儿本科与读研之路｜拿奖、出书、台湾交换、澳门破格，每一件背后的真假与门道",
-          "author": "",
-          "heat": "14.6万",
-          "url": "https://www.bilibili.com/video/av117725842120147/"
-        }
-      ],
-      "error": null,
-      "item_count": 50,
+      "items": [],
+      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:44"
+      "update_time": "2026-12-09 20:31:21"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1629,7 +1278,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:46"
+      "update_time": "2026-12-09 20:31:25"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1992,7 +1641,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:48"
+      "update_time": "2026-12-09 20:31:28"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2355,7 +2004,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-09 20:25:50"
+      "update_time": "2026-12-09 20:31:31"
     }
   }
 }
