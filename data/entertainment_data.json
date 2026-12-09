@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-09 17:40:30",
+  "update_time": "2026-12-09 17:45:29",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:32"
+      "update_time": "2026-12-09 17:45:31"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -508,7 +508,7 @@
       "error": null,
       "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:34"
+      "update_time": "2026-12-09 17:45:33"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -654,7 +654,7 @@
       "error": null,
       "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:36"
+      "update_time": "2026-12-09 17:45:35"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -737,7 +737,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:38"
+      "update_time": "2026-12-09 17:45:37"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -820,7 +820,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:41"
+      "update_time": "2026-12-09 17:45:39"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1183,7 +1183,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:43"
+      "update_time": "2026-12-09 17:45:41"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1546,7 +1546,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:45"
+      "update_time": "2026-12-09 17:45:44"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1629,7 +1629,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:47"
+      "update_time": "2026-12-09 17:45:46"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1920,79 +1920,79 @@
         },
         {
           "rank": 41,
-          "title": "笑傲江湖2：东方不败",
-          "author": "",
-          "heat": "41.",
-          "url": "https://movie.douban.com/subject/1294417"
-        },
-        {
-          "rank": 42,
           "title": "海上钢琴师",
           "author": "",
-          "heat": "42.",
+          "heat": "41.",
           "url": "https://movie.douban.com/subject/1292001"
         },
         {
-          "rank": 43,
+          "rank": 42,
           "title": "决胜腊子口",
           "author": "",
-          "heat": "43.",
+          "heat": "42.",
           "url": "https://movie.douban.com/subject/37407417"
         },
         {
-          "rank": 44,
+          "rank": 43,
           "title": "世界日出时",
           "author": "",
-          "heat": "44.",
+          "heat": "43.",
           "url": "https://movie.douban.com/subject/36146246"
         },
         {
-          "rank": 45,
+          "rank": 44,
           "title": "我的身后是祖国",
           "author": "",
-          "heat": "45.",
+          "heat": "44.",
           "url": "https://movie.douban.com/subject/38230962"
         },
         {
-          "rank": 46,
+          "rank": 45,
           "title": "什么意思夫妇",
           "author": "",
-          "heat": "46.",
+          "heat": "45.",
           "url": "https://movie.douban.com/subject/37667015"
         },
         {
-          "rank": 47,
+          "rank": 46,
           "title": "霹雳英雄：素还真",
           "author": "",
-          "heat": "47.",
+          "heat": "46.",
           "url": "https://movie.douban.com/subject/35622269"
         },
         {
-          "rank": 48,
+          "rank": 47,
           "title": "黑楼凶魂",
           "author": "",
-          "heat": "48.",
+          "heat": "47.",
           "url": "https://movie.douban.com/subject/39020568"
         },
         {
-          "rank": 49,
+          "rank": 48,
           "title": "狗镇",
           "author": "",
-          "heat": "49.",
+          "heat": "48.",
           "url": "https://movie.douban.com/subject/1298759"
         },
         {
-          "rank": 50,
+          "rank": 49,
           "title": "凤凰山下·词",
           "author": "",
-          "heat": "50.",
+          "heat": "49.",
           "url": "https://movie.douban.com/subject/36941224"
+        },
+        {
+          "rank": 50,
+          "title": "血迷宫",
+          "author": "",
+          "heat": "50.",
+          "url": "https://movie.douban.com/subject/1302542"
         }
       ],
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:49"
+      "update_time": "2026-12-09 17:45:48"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2355,7 +2355,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-09 17:40:51"
+      "update_time": "2026-12-09 17:45:50"
     }
   }
 }
