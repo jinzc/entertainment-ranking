@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-11 01:40:28",
+  "update_time": "2026-12-11 01:45:41",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:31"
+      "update_time": "2026-12-11 01:45:43"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -450,62 +450,48 @@
         },
         {
           "rank": 12,
-          "title": "梁杰财家属获捐超920万美元 部分知名人物捐款名单公开#梁杰财 #梁杰财捐款 #梁杰财家属获捐超920万美元",
-          "author": "芯有引力",
-          "heat": "3996414次播放",
-          "url": "https://www.douyin.com/video/7717215846795447571"
-        },
-        {
-          "rank": 13,
           "title": "我觉得我那个嗜冰激凌如命的闺蜜很符合标准！#王甜心",
           "author": "新偶娱乐",
           "heat": "3941445次播放",
           "url": "https://www.douyin.com/video/7716928107987739279"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "title": "#原特斯拉中国区高管孔艳双入职小米 小米正式任命原特斯拉高管孔艳双 果然没有小米挖不了的人#小米 #雷军 #特斯拉 #马斯克",
           "author": "科技改变生活",
           "heat": "3831142次播放",
           "url": "https://www.douyin.com/video/7717134260380896555"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "title": "隐秘的危险 #陈翔六点半",
           "author": "陈翔六点半",
           "heat": "3681988次播放",
           "url": "https://www.douyin.com/video/7713166189643500834"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "title": "我们最该修的就是无情道 #人生感悟 #因果 #亲情 #爱情（cr：@乐子观心 ）",
           "author": "瓜田狸子酱",
           "heat": "3567800次播放",
           "url": "https://www.douyin.com/video/7717118350006013218"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "title": "所有艺人谈恋爱都应该按这种程度维权啊 #洪胜汉 #riize #yuha #JayJay #维权",
           "author": "追星少女小安",
           "heat": "3524029次播放",
           "url": "https://www.douyin.com/video/7717187784112393512"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "title": "流浪地球3｜太阳氦闪在即，谁能够决定地球的最终命运—— #流浪地球3 #电影流浪地球3 #电影美学",
           "author": "八只手",
           "heat": "3425295次播放",
           "url": "https://www.douyin.com/video/7717154127712988666"
         },
         {
-          "rank": 19,
-          "title": "如果吃饭都要战战兢兢，那育人就变成了“治人”#学校食堂#吃饱饭#校园事件",
-          "author": "有点营销",
-          "heat": "3404084次播放",
-          "url": "https://www.douyin.com/video/7717235913772296682"
-        },
-        {
-          "rank": 20,
+          "rank": 18,
           "title": "其实幕后的工作人员也非常温馨 #现在就出发 #沈腾 #温馨 #搞笑 #综艺",
           "author": "大板凳娱乐",
           "heat": "3375064次播放",
@@ -513,9 +499,9 @@
         }
       ],
       "error": null,
-      "item_count": 20,
+      "item_count": 18,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:33"
+      "update_time": "2026-12-11 01:45:45"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -654,7 +640,7 @@
       "error": null,
       "item_count": 18,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:35"
+      "update_time": "2026-12-11 01:45:47"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -737,7 +723,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:37"
+      "update_time": "2026-12-11 01:45:50"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -820,7 +806,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:39"
+      "update_time": "2026-12-11 01:45:52"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1183,7 +1169,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:42"
+      "update_time": "2026-12-11 01:45:54"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1546,7 +1532,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:44"
+      "update_time": "2026-12-11 01:45:56"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1629,7 +1615,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:46"
+      "update_time": "2026-12-11 01:45:58"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1831,7 +1817,7 @@
       "error": null,
       "item_count": 27,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:48"
+      "update_time": "2026-12-11 01:46:00"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2194,7 +2180,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-11 01:40:50"
+      "update_time": "2026-12-11 01:46:03"
     }
   }
 }
