@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-12 23:00:48",
+  "update_time": "2026-12-12 23:05:24",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:00:50"
+      "update_time": "2026-12-12 23:05:26"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:00:52"
+      "update_time": "2026-12-12 23:05:28"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -661,7 +661,7 @@
       "error": null,
       "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:00:54"
+      "update_time": "2026-12-12 23:05:30"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -744,7 +744,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:00:56"
+      "update_time": "2026-12-12 23:05:32"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -827,7 +827,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:00:58"
+      "update_time": "2026-12-12 23:05:34"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1190,7 +1190,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:01:00"
+      "update_time": "2026-12-12 23:05:37"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1553,7 +1553,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:01:02"
+      "update_time": "2026-12-12 23:05:39"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1636,7 +1636,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:01:04"
+      "update_time": "2026-12-12 23:05:41"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1654,10 +1654,10 @@
         },
         {
           "rank": 2,
-          "title": "戴高乐之战：淬炼时代",
+          "title": "泥面人",
           "author": "",
           "heat": "2.",
-          "url": "https://movie.douban.com/subject/35524329"
+          "url": "https://movie.douban.com/subject/37154591"
         },
         {
           "rank": 3,
@@ -1675,24 +1675,24 @@
         },
         {
           "rank": 5,
-          "title": "泥面人",
-          "author": "",
-          "heat": "5.",
-          "url": "https://movie.douban.com/subject/37154591"
-        },
-        {
-          "rank": 6,
           "title": "目击者约瑟芬",
           "author": "",
-          "heat": "6.",
+          "heat": "5.",
           "url": "https://movie.douban.com/subject/36963105"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "编个丈夫",
           "author": "",
-          "heat": "7.",
+          "heat": "6.",
           "url": "https://movie.douban.com/subject/36618556"
+        },
+        {
+          "rank": 7,
+          "title": "请不走的门神",
+          "author": "",
+          "heat": "7.",
+          "url": "https://movie.douban.com/subject/35115882"
         },
         {
           "rank": 8,
@@ -1703,17 +1703,17 @@
         },
         {
           "rank": 9,
-          "title": "请不走的门神",
+          "title": "饥饿游戏：收获日出",
           "author": "",
           "heat": "9.",
-          "url": "https://movie.douban.com/subject/35115882"
+          "url": "https://movie.douban.com/subject/36915988"
         },
         {
           "rank": 10,
-          "title": "饥饿游戏：收获日出",
+          "title": "戴高乐之战：淬炼时代",
           "author": "",
           "heat": "10.",
-          "url": "https://movie.douban.com/subject/36915988"
+          "url": "https://movie.douban.com/subject/35524329"
         },
         {
           "rank": 11,
@@ -1752,129 +1752,129 @@
         },
         {
           "rank": 16,
-          "title": "什么意思夫妇",
-          "author": "",
-          "heat": "16.",
-          "url": "https://movie.douban.com/subject/37667015"
-        },
-        {
-          "rank": 17,
-          "title": "灰耳朵也是勇士",
-          "author": "",
-          "heat": "17.",
-          "url": "https://movie.douban.com/subject/38905091"
-        },
-        {
-          "rank": 18,
           "title": "指尖谋杀",
           "author": "",
-          "heat": "18.",
+          "heat": "16.",
           "url": "https://movie.douban.com/subject/37028707"
         },
         {
-          "rank": 19,
+          "rank": 17,
           "title": "奥德赛",
           "author": "",
-          "heat": "19.",
+          "heat": "17.",
           "url": "https://movie.douban.com/subject/36808876"
         },
         {
-          "rank": 20,
-          "title": "金哲",
-          "author": "",
-          "heat": "20.",
-          "url": "https://movie.douban.com/subject/39031675"
-        },
-        {
-          "rank": 21,
-          "title": "生化危机：爆发夜",
-          "author": "",
-          "heat": "21.",
-          "url": "https://movie.douban.com/subject/37068446"
-        },
-        {
-          "rank": 22,
+          "rank": 18,
           "title": "时间里的爱人",
           "author": "",
-          "heat": "22.",
+          "heat": "18.",
           "url": "https://movie.douban.com/subject/36313679"
         },
         {
-          "rank": 23,
-          "title": "沙丘2",
+          "rank": 19,
+          "title": "灰耳朵也是勇士",
           "author": "",
-          "heat": "23.",
-          "url": "https://movie.douban.com/subject/35575567"
+          "heat": "19.",
+          "url": "https://movie.douban.com/subject/38905091"
         },
         {
-          "rank": 24,
+          "rank": 20,
           "title": "生日快乐",
           "author": "",
-          "heat": "24.",
+          "heat": "20.",
           "url": "https://movie.douban.com/subject/37322586"
         },
         {
-          "rank": 25,
-          "title": "沙丘",
+          "rank": 21,
+          "title": "沙丘2",
           "author": "",
-          "heat": "25.",
-          "url": "https://movie.douban.com/subject/3001114"
+          "heat": "21.",
+          "url": "https://movie.douban.com/subject/35575567"
         },
         {
-          "rank": 26,
-          "title": "余生有你",
-          "author": "",
-          "heat": "26.",
-          "url": "https://movie.douban.com/subject/33384223"
-        },
-        {
-          "rank": 27,
+          "rank": 22,
           "title": "循环街区",
           "author": "",
-          "heat": "27.",
+          "heat": "22.",
           "url": "https://movie.douban.com/subject/36098322"
         },
         {
-          "rank": 28,
+          "rank": 23,
+          "title": "沙丘",
+          "author": "",
+          "heat": "23.",
+          "url": "https://movie.douban.com/subject/3001114"
+        },
+        {
+          "rank": 24,
+          "title": "生化危机：爆发夜",
+          "author": "",
+          "heat": "24.",
+          "url": "https://movie.douban.com/subject/37068446"
+        },
+        {
+          "rank": 25,
+          "title": "余生有你",
+          "author": "",
+          "heat": "25.",
+          "url": "https://movie.douban.com/subject/33384223"
+        },
+        {
+          "rank": 26,
           "title": "蔓延",
           "author": "",
-          "heat": "28.",
+          "heat": "26.",
           "url": "https://movie.douban.com/subject/36596828"
         },
         {
-          "rank": 29,
-          "title": "疾速追杀",
-          "author": "",
-          "heat": "29.",
-          "url": "https://movie.douban.com/subject/25798131"
-        },
-        {
-          "rank": 30,
-          "title": "神探之痕迹‎",
-          "author": "",
-          "heat": "30.",
-          "url": "https://movie.douban.com/subject/37247814"
-        },
-        {
-          "rank": 31,
-          "title": "痴迷",
-          "author": "",
-          "heat": "31.",
-          "url": "https://movie.douban.com/subject/37450627"
-        },
-        {
-          "rank": 32,
+          "rank": 27,
           "title": "二十四味",
           "author": "",
-          "heat": "32.",
+          "heat": "27.",
           "url": "https://movie.douban.com/subject/33412900"
         },
         {
-          "rank": 33,
+          "rank": 28,
+          "title": "痴迷",
+          "author": "",
+          "heat": "28.",
+          "url": "https://movie.douban.com/subject/37450627"
+        },
+        {
+          "rank": 29,
+          "title": "金哲",
+          "author": "",
+          "heat": "29.",
+          "url": "https://movie.douban.com/subject/39031675"
+        },
+        {
+          "rank": 30,
           "title": "深度安静",
           "author": "",
-          "heat": "33.",
+          "heat": "30.",
           "url": "https://movie.douban.com/subject/35211934"
+        },
+        {
+          "rank": 31,
+          "title": "神探之痕迹‎",
+          "author": "",
+          "heat": "31.",
+          "url": "https://movie.douban.com/subject/37247814"
+        },
+        {
+          "rank": 32,
+          "title": "疾速追杀",
+          "author": "",
+          "heat": "32.",
+          "url": "https://movie.douban.com/subject/25798131"
+        },
+        {
+          "rank": 33,
+          "title": "七犬特攻·沙漠惊天",
+          "author": "",
+          "heat": "33.",
+          "url": "https://movie.douban.com/subject/37247440"
         },
         {
           "rank": 34,
@@ -1885,17 +1885,17 @@
         },
         {
           "rank": 35,
-          "title": "七犬特攻·沙漠惊天",
+          "title": "心迷宫之三重罪",
           "author": "",
           "heat": "35.",
-          "url": "https://movie.douban.com/subject/37247440"
+          "url": "https://movie.douban.com/subject/37295792"
         },
         {
           "rank": 36,
-          "title": "心迷宫之三重罪",
+          "title": "乌龙镇",
           "author": "",
           "heat": "36.",
-          "url": "https://movie.douban.com/subject/37295792"
+          "url": "https://movie.douban.com/subject/36754344"
         },
         {
           "rank": 37,
@@ -1906,10 +1906,10 @@
         },
         {
           "rank": 38,
-          "title": "后室",
+          "title": "我们仅有一次的人生",
           "author": "",
           "heat": "38.",
-          "url": "https://movie.douban.com/subject/36235977"
+          "url": "https://movie.douban.com/subject/36424371"
         },
         {
           "rank": 39,
@@ -1920,24 +1920,24 @@
         },
         {
           "rank": 40,
-          "title": "我们仅有一次的人生",
+          "title": "爷爷奶奶那些事",
           "author": "",
           "heat": "40.",
-          "url": "https://movie.douban.com/subject/36424371"
+          "url": "https://movie.douban.com/subject/36154923"
         },
         {
           "rank": 41,
-          "title": "乌龙镇",
+          "title": "我没错！",
           "author": "",
           "heat": "41.",
-          "url": "https://movie.douban.com/subject/36754344"
+          "url": "https://movie.douban.com/subject/37409137"
         },
         {
           "rank": 42,
-          "title": "我没错！",
+          "title": "小羊肖恩3：怪兽来袭",
           "author": "",
           "heat": "42.",
-          "url": "https://movie.douban.com/subject/37409137"
+          "url": "https://movie.douban.com/subject/37344902"
         },
         {
           "rank": 43,
@@ -1948,45 +1948,45 @@
         },
         {
           "rank": 44,
-          "title": "小羊肖恩3：怪兽来袭",
-          "author": "",
-          "heat": "44.",
-          "url": "https://movie.douban.com/subject/37344902"
-        },
-        {
-          "rank": 45,
           "title": "海上钢琴师",
           "author": "",
-          "heat": "45.",
+          "heat": "44.",
           "url": "https://movie.douban.com/subject/1292001"
         },
         {
-          "rank": 46,
-          "title": "顾炎武",
-          "author": "",
-          "heat": "46.",
-          "url": "https://movie.douban.com/subject/37505711"
-        },
-        {
-          "rank": 47,
-          "title": "爷爷奶奶那些事",
-          "author": "",
-          "heat": "47.",
-          "url": "https://movie.douban.com/subject/36154923"
-        },
-        {
-          "rank": 48,
+          "rank": 45,
           "title": "笑傲江湖2：东方不败",
           "author": "",
-          "heat": "48.",
+          "heat": "45.",
           "url": "https://movie.douban.com/subject/1294417"
         },
         {
-          "rank": 49,
+          "rank": 46,
           "title": "决胜腊子口",
           "author": "",
-          "heat": "49.",
+          "heat": "46.",
           "url": "https://movie.douban.com/subject/37407417"
+        },
+        {
+          "rank": 47,
+          "title": "顾炎武",
+          "author": "",
+          "heat": "47.",
+          "url": "https://movie.douban.com/subject/37505711"
+        },
+        {
+          "rank": 48,
+          "title": "什么意思夫妇",
+          "author": "",
+          "heat": "48.",
+          "url": "https://movie.douban.com/subject/37667015"
+        },
+        {
+          "rank": 49,
+          "title": "世界日出时",
+          "author": "",
+          "heat": "49.",
+          "url": "https://movie.douban.com/subject/36146246"
         },
         {
           "rank": 50,
@@ -1999,7 +1999,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:01:07"
+      "update_time": "2026-12-12 23:05:43"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2362,7 +2362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-12 23:01:09"
+      "update_time": "2026-12-12 23:05:45"
     }
   }
 }
