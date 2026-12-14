@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-14 13:30:38",
+  "update_time": "2026-12-14 13:35:31",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:40"
+      "update_time": "2026-12-14 13:35:34"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:42"
+      "update_time": "2026-12-14 13:35:36"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -596,69 +596,62 @@
         },
         {
           "rank": 11,
-          "title": "霍启山娜然婚礼众多亲朋好友到场祝贺#霍启山#娜然#霍启刚#郭晶晶",
-          "author": "华语明星",
-          "heat": "4514690次播放",
-          "url": "https://www.douyin.com/video/7718697171798235603"
-        },
-        {
-          "rank": 12,
           "title": "怎么这么帅！ #一追就上头 #不呆不欲",
           "author": "赖伟明",
           "heat": "4116636次播放",
           "url": "https://www.douyin.com/video/7718350202856462259"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "title": "“这一切顺境或逆境一切安稳或飘零 我都祝愿你的心” cr：@嘟嘟与王不甩🙉 #陈嘉桦 #ella陈嘉桦 #Ella艾拉主意演唱会",
           "author": "ELLA陈嘉桦吧",
           "heat": "3973299次播放",
           "url": "https://www.douyin.com/video/7718460432172899560"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "title": "山东真是啥啥都大啊#日常vlog",
           "author": "王宁",
           "heat": "3931948次播放",
           "url": "https://www.douyin.com/video/7717960948309037385"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "title": "“我覺得這場演唱會好美麗搭配你音樂、歌聲、情感真一切都好美🥰”#陈嘉桦 #ella陈嘉桦 #Ella艾拉主意演唱会",
           "author": "ELLA陈嘉桦吧",
           "heat": "3807146次播放",
           "url": "https://www.douyin.com/video/7718708168545394083"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "title": "用多彩的眼睛，去读懂生活…#朱迅#朱迅千里千寻#七天#一周穿搭不重样",
           "author": "朱迅",
           "heat": "3803168次播放",
           "url": "https://www.douyin.com/video/7717894836975652139"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "title": "一个迟到的电话☎️",
           "author": "杨洋",
           "heat": "3469126次播放",
           "url": "https://www.douyin.com/video/7717614035830946673"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "title": "（笑）#骑有此理",
           "author": "吴磊LEO",
           "heat": "3397267次播放",
           "url": "https://www.douyin.com/video/7718402528731896571"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "title": "大雪纷飞的时刻，当然要出门玩雪啦❄️#星动营业中 #一起看雪 #OOTD",
           "author": "奚梦瑶Ming",
           "heat": "3226190次播放",
           "url": "https://www.douyin.com/video/7718350625305921193"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "title": "此刻，让我为你撑伞吧#我的追剧日志",
           "author": "唐嫣",
           "heat": "2999692次播放",
@@ -666,9 +659,9 @@
         }
       ],
       "error": null,
-      "item_count": 20,
+      "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:44"
+      "update_time": "2026-12-14 13:35:38"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -751,7 +744,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:46"
+      "update_time": "2026-12-14 13:35:40"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -834,7 +827,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:49"
+      "update_time": "2026-12-14 13:35:42"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1197,7 +1190,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:51"
+      "update_time": "2026-12-14 13:35:44"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1560,7 +1553,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:53"
+      "update_time": "2026-12-14 13:35:47"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1643,7 +1636,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:55"
+      "update_time": "2026-12-14 13:35:49"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -2006,7 +1999,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:57"
+      "update_time": "2026-12-14 13:35:51"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2369,7 +2362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-14 13:30:59"
+      "update_time": "2026-12-14 13:35:53"
     }
   }
 }
