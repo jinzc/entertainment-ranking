@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-15 10:30:38",
+  "update_time": "2026-12-15 10:35:26",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:40"
+      "update_time": "2026-12-15 10:35:29"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -485,27 +485,20 @@
         },
         {
           "rank": 17,
-          "title": "设计师：人行道是给你们白建的吗？#大连 #星海湾大桥 #跨海大桥",
-          "author": "科技改变生活",
-          "heat": "3857241次播放",
-          "url": "https://www.douyin.com/video/7719070057808088362"
-        },
-        {
-          "rank": 18,
           "title": "此刻的生活佳晶原型，真的不是贾静雯吗#贾静雯 #梧桐妹 #古力娜扎 #影视",
           "author": "三烊娱乐",
           "heat": "3814689次播放",
           "url": "https://www.douyin.com/video/7719003662638419235"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "title": "什么独立音乐人小众艺术家，说到底只是一个庸俗的男人吗 #周震南 #Nico #恋爱",
           "author": "锦小娱",
           "heat": "3809350次播放",
           "url": "https://www.douyin.com/video/7719046460754398490"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "title": "“南奴北调”专线迎来史诗级加强！#京沪高铁 #上海 #北京 #牛马 #上班族",
           "author": "圈内",
           "heat": "3674263次播放",
@@ -513,9 +506,9 @@
         }
       ],
       "error": null,
-      "item_count": 20,
+      "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:42"
+      "update_time": "2026-12-15 10:35:31"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -668,7 +661,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:44"
+      "update_time": "2026-12-15 10:35:33"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -751,7 +744,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:47"
+      "update_time": "2026-12-15 10:35:35"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -834,7 +827,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:49"
+      "update_time": "2026-12-15 10:35:37"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1197,7 +1190,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:51"
+      "update_time": "2026-12-15 10:35:39"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1560,7 +1553,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:53"
+      "update_time": "2026-12-15 10:35:41"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1643,7 +1636,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:55"
+      "update_time": "2026-12-15 10:35:43"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -2006,7 +1999,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:57"
+      "update_time": "2026-12-15 10:35:46"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2369,7 +2362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-15 10:30:59"
+      "update_time": "2026-12-15 10:35:48"
     }
   }
 }
