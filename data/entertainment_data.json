@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-17 09:50:26",
+  "update_time": "2026-12-17 09:55:24",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -7,362 +7,11 @@
       "category": "微博",
       "icon": "🔥",
       "color": "#DC2626",
-      "items": [
-        {
-          "rank": 1,
-          "title": "许晋亨有多爱李嘉欣",
-          "author": "",
-          "heat": "1.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E6%99%8B%E4%BA%A8%E6%9C%89%E5%A4%9A%E7%88%B1%E6%9D%8E%E5%98%89%E6%AC%A3%23&t=152&Refer=top"
-        },
-        {
-          "rank": 2,
-          "title": "杨幂手握多部爆剧",
-          "author": "",
-          "heat": "2.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E5%B9%82%E6%89%8B%E6%8F%A1%E5%A4%9A%E9%83%A8%E7%88%86%E5%89%A7%23&t=152&Refer=top"
-        },
-        {
-          "rank": 3,
-          "title": "娜然现在的黑头发都是染的",
-          "author": "",
-          "heat": "3.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A8%9C%E7%84%B6%E7%8E%B0%E5%9C%A8%E7%9A%84%E9%BB%91%E5%A4%B4%E5%8F%91%E9%83%BD%E6%98%AF%E6%9F%93%E7%9A%84%23&t=152&Refer=top"
-        },
-        {
-          "rank": 4,
-          "title": "聊斋五个人头咬炸弹同归于尽",
-          "author": "",
-          "heat": "4.",
-          "url": "https://s.weibo.com/weibo?q=%E8%81%8A%E6%96%8B%E4%BA%94%E4%B8%AA%E4%BA%BA%E5%A4%B4%E5%92%AC%E7%82%B8%E5%BC%B9%E5%90%8C%E5%BD%92%E4%BA%8E%E5%B0%BD&t=152&Refer=top"
-        },
-        {
-          "rank": 5,
-          "title": "王子璇已经升咖",
-          "author": "",
-          "heat": "5.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E5%B7%B2%E7%BB%8F%E5%8D%87%E5%92%96%23&t=152&Refer=top"
-        },
-        {
-          "rank": 6,
-          "title": "手握5部以上爆剧的演员",
-          "author": "",
-          "heat": "6.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%89%8B%E6%8F%A15%E9%83%A8%E4%BB%A5%E4%B8%8A%E7%88%86%E5%89%A7%E7%9A%84%E6%BC%94%E5%91%98%23&t=152&Refer=top"
-        },
-        {
-          "rank": 7,
-          "title": "李雪琴脸没什么变化只有身体瘦了",
-          "author": "",
-          "heat": "7.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%84%B8%E6%B2%A1%E4%BB%80%E4%B9%88%E5%8F%98%E5%8C%96%E5%8F%AA%E6%9C%89%E8%BA%AB%E4%BD%93%E7%98%A6%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 8,
-          "title": "向太透露霍启山娜然婚礼有几千人去",
-          "author": "",
-          "heat": "8.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%90%91%E5%A4%AA%E9%80%8F%E9%9C%B2%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E6%9C%89%E5%87%A0%E5%8D%83%E4%BA%BA%E5%8E%BB%23&t=152&Refer=top"
-        },
-        {
-          "rank": 9,
-          "title": "张家齐首次澄清搬家原因",
-          "author": "",
-          "heat": "9.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%AE%B6%E9%BD%90%E9%A6%96%E6%AC%A1%E6%BE%84%E6%B8%85%E6%90%AC%E5%AE%B6%E5%8E%9F%E5%9B%A0%23&t=152&Refer=top"
-        },
-        {
-          "rank": 10,
-          "title": "王菲 梦改名不无非",
-          "author": "",
-          "heat": "10.",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%8F%B2%20%E6%A2%A6%E6%94%B9%E5%90%8D%E4%B8%8D%E6%97%A0%E9%9D%9E&t=152&Refer=top"
-        },
-        {
-          "rank": 11,
-          "title": "张家齐曝前男友出轨当事人慌了",
-          "author": "",
-          "heat": "11.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%AE%B6%E9%BD%90%E6%9B%9D%E5%89%8D%E7%94%B7%E5%8F%8B%E5%87%BA%E8%BD%A8%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%85%8C%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 12,
-          "title": "丁程鑫内娱洗澡vlog第一人",
-          "author": "",
-          "heat": "12.",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%81%E7%A8%8B%E9%91%AB%E5%86%85%E5%A8%B1%E6%B4%97%E6%BE%A1vlog%E7%AC%AC%E4%B8%80%E4%BA%BA%23&t=152&Refer=top"
-        },
-        {
-          "rank": 13,
-          "title": "托比版蜘蛛侠复联5打戏",
-          "author": "",
-          "heat": "13.",
-          "url": "https://s.weibo.com/weibo?q=%E6%89%98%E6%AF%94%E7%89%88%E8%9C%98%E8%9B%9B%E4%BE%A0%E5%A4%8D%E8%81%945%E6%89%93%E6%88%8F&t=152&Refer=top"
-        },
-        {
-          "rank": 14,
-          "title": "董璇说是于正找小酒窝演白鹿小时候",
-          "author": "",
-          "heat": "14.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%91%A3%E7%92%87%E8%AF%B4%E6%98%AF%E4%BA%8E%E6%AD%A3%E6%89%BE%E5%B0%8F%E9%85%92%E7%AA%9D%E6%BC%94%E7%99%BD%E9%B9%BF%E5%B0%8F%E6%97%B6%E5%80%99%23&t=152&Refer=top"
-        },
-        {
-          "rank": 15,
-          "title": "复联5 滥用死亡",
-          "author": "",
-          "heat": "15.",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%20%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1&t=152&Refer=top"
-        },
-        {
-          "rank": 16,
-          "title": "甲亢哥弟弟沉迷中式零食吃不停",
-          "author": "",
-          "heat": "16.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%BC%9F%E5%BC%9F%E6%B2%89%E8%BF%B7%E4%B8%AD%E5%BC%8F%E9%9B%B6%E9%A3%9F%E5%90%83%E4%B8%8D%E5%81%9C%23&t=152&Refer=top"
-        },
-        {
-          "rank": 17,
-          "title": "刘诗诗因行程冲突缺席星光大赏",
-          "author": "",
-          "heat": "17.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E8%AF%97%E8%AF%97%E5%9B%A0%E8%A1%8C%E7%A8%8B%E5%86%B2%E7%AA%81%E7%BC%BA%E5%B8%AD%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%23&t=152&Refer=top"
-        },
-        {
-          "rank": 18,
-          "title": "夏之光给李乃文把脉",
-          "author": "",
-          "heat": "18.",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%8F%E4%B9%8B%E5%85%89%E7%BB%99%E6%9D%8E%E4%B9%83%E6%96%87%E6%8A%8A%E8%84%89&t=152&Refer=top"
-        },
-        {
-          "rank": 19,
-          "title": "沙海之门",
-          "author": "",
-          "heat": "19.",
-          "url": "https://s.weibo.com/weibo?q=%E6%B2%99%E6%B5%B7%E4%B9%8B%E9%97%A8&t=152&Refer=top"
-        },
-        {
-          "rank": 20,
-          "title": "汪海林说星二代高考能轻易胜出",
-          "author": "",
-          "heat": "20.",
-          "url": "https://s.weibo.com/weibo?q=%E6%B1%AA%E6%B5%B7%E6%9E%97%E8%AF%B4%E6%98%9F%E4%BA%8C%E4%BB%A3%E9%AB%98%E8%80%83%E8%83%BD%E8%BD%BB%E6%98%93%E8%83%9C%E5%87%BA&t=152&Refer=top"
-        },
-        {
-          "rank": 21,
-          "title": "拉宏致歉",
-          "author": "",
-          "heat": "21.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%8B%89%E5%AE%8F%E8%87%B4%E6%AD%89%23&t=152&Refer=top"
-        },
-        {
-          "rank": 22,
-          "title": "郭宇欣获奖发言感谢刘敏涛",
-          "author": "",
-          "heat": "22.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%83%AD%E5%AE%87%E6%AC%A3%E8%8E%B7%E5%A5%96%E5%8F%91%E8%A8%80%E6%84%9F%E8%B0%A2%E5%88%98%E6%95%8F%E6%B6%9B%23&t=152&Refer=top"
-        },
-        {
-          "rank": 23,
-          "title": "博主晒百万捐款截图实际捐一毛",
-          "author": "",
-          "heat": "23.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%9A%E4%B8%BB%E6%99%92%E7%99%BE%E4%B8%87%E6%8D%90%E6%AC%BE%E6%88%AA%E5%9B%BE%E5%AE%9E%E9%99%85%E6%8D%90%E4%B8%80%E6%AF%9B%23&t=152&Refer=top"
-        },
-        {
-          "rank": 24,
-          "title": "周震南",
-          "author": "",
-          "heat": "24.",
-          "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E9%9C%87%E5%8D%97&t=152&Refer=top"
-        },
-        {
-          "rank": 25,
-          "title": "青稚恋爱4个月给前女友转20万",
-          "author": "",
-          "heat": "25.",
-          "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E6%81%8B%E7%88%B14%E4%B8%AA%E6%9C%88%E7%BB%99%E5%89%8D%E5%A5%B3%E5%8F%8B%E8%BD%AC20%E4%B8%87&t=152&Refer=top"
-        },
-        {
-          "rank": 26,
-          "title": "关晓彤被李佳琦的狗震惊了",
-          "author": "",
-          "heat": "26.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%85%B3%E6%99%93%E5%BD%A4%E8%A2%AB%E6%9D%8E%E4%BD%B3%E7%90%A6%E7%9A%84%E7%8B%97%E9%9C%87%E6%83%8A%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 27,
-          "title": "复联5 神君杜姆",
-          "author": "",
-          "heat": "27.",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%20%E7%A5%9E%E5%90%9B%E6%9D%9C%E5%A7%86&t=152&Refer=top"
-        },
-        {
-          "rank": 28,
-          "title": "成毅手握五部爆剧",
-          "author": "",
-          "heat": "28.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%88%90%E6%AF%85%E6%89%8B%E6%8F%A1%E4%BA%94%E9%83%A8%E7%88%86%E5%89%A7%23&t=152&Refer=top"
-        },
-        {
-          "rank": 29,
-          "title": "TOP登陆少年口碑",
-          "author": "",
-          "heat": "29.",
-          "url": "https://s.weibo.com/weibo?q=%23TOP%E7%99%BB%E9%99%86%E5%B0%91%E5%B9%B4%E5%8F%A3%E7%A2%91%23&t=152&Refer=top"
-        },
-        {
-          "rank": 30,
-          "title": "铁虫",
-          "author": "",
-          "heat": "30.",
-          "url": "https://s.weibo.com/weibo?q=%E9%93%81%E8%99%AB&t=152&Refer=top"
-        },
-        {
-          "rank": 31,
-          "title": "虞书欣这一点真的好难得",
-          "author": "",
-          "heat": "31.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%BF%99%E4%B8%80%E7%82%B9%E7%9C%9F%E7%9A%84%E5%A5%BD%E9%9A%BE%E5%BE%97%23&t=152&Refer=top"
-        },
-        {
-          "rank": 32,
-          "title": "李雪琴张月的身形",
-          "author": "",
-          "heat": "32.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E5%BC%A0%E6%9C%88%E7%9A%84%E8%BA%AB%E5%BD%A2%23&t=152&Refer=top"
-        },
-        {
-          "rank": 33,
-          "title": "夏之光说出了演员们的心声",
-          "author": "",
-          "heat": "33.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%8F%E4%B9%8B%E5%85%89%E8%AF%B4%E5%87%BA%E4%BA%86%E6%BC%94%E5%91%98%E4%BB%AC%E7%9A%84%E5%BF%83%E5%A3%B0%23&t=152&Refer=top"
-        },
-        {
-          "rank": 34,
-          "title": "七星彩",
-          "author": "",
-          "heat": "34.",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%83%E6%98%9F%E5%BD%A9&t=152&Refer=top"
-        },
-        {
-          "rank": 35,
-          "title": "赵丽颖嘉人的关系",
-          "author": "",
-          "heat": "35.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E4%B8%BD%E9%A2%96%E5%98%89%E4%BA%BA%E7%9A%84%E5%85%B3%E7%B3%BB%23&t=152&Refer=top"
-        },
-        {
-          "rank": 36,
-          "title": "云初令导演对虞书欣的初印象和现印象",
-          "author": "",
-          "heat": "36.",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%91%E5%88%9D%E4%BB%A4%E5%AF%BC%E6%BC%94%E5%AF%B9%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%9A%84%E5%88%9D%E5%8D%B0%E8%B1%A1%E5%92%8C%E7%8E%B0%E5%8D%B0%E8%B1%A1%23&t=152&Refer=top"
-        },
-        {
-          "rank": 37,
-          "title": "沙海之门制片人称只能AI换脸",
-          "author": "",
-          "heat": "37.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%99%E6%B5%B7%E4%B9%8B%E9%97%A8%E5%88%B6%E7%89%87%E4%BA%BA%E7%A7%B0%E5%8F%AA%E8%83%BDAI%E6%8D%A2%E8%84%B8%23&t=152&Refer=top"
-        },
-        {
-          "rank": 38,
-          "title": "年度精品国剧",
-          "author": "",
-          "heat": "38.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E5%BA%A6%E7%B2%BE%E5%93%81%E5%9B%BD%E5%89%A7%23&t=152&Refer=top"
-        },
-        {
-          "rank": 39,
-          "title": "找到了马天宇的使用说明书",
-          "author": "",
-          "heat": "39.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%89%BE%E5%88%B0%E4%BA%86%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%9A%84%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6%23&t=152&Refer=top"
-        },
-        {
-          "rank": 40,
-          "title": "王一博已续签乐华独家经纪合约",
-          "author": "",
-          "heat": "40.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E5%B7%B2%E7%BB%AD%E7%AD%BE%E4%B9%90%E5%8D%8E%E7%8B%AC%E5%AE%B6%E7%BB%8F%E7%BA%AA%E5%90%88%E7%BA%A6%23&t=152&Refer=top"
-        },
-        {
-          "rank": 41,
-          "title": "林更新 非得骂两句才是否认吗",
-          "author": "",
-          "heat": "41.",
-          "url": "https://s.weibo.com/weibo?q=%E6%9E%97%E6%9B%B4%E6%96%B0%20%E9%9D%9E%E5%BE%97%E9%AA%82%E4%B8%A4%E5%8F%A5%E6%89%8D%E6%98%AF%E5%90%A6%E8%AE%A4%E5%90%97&t=152&Refer=top"
-        },
-        {
-          "rank": 42,
-          "title": "任嘉伦这段发言的台词功底",
-          "author": "",
-          "heat": "42.",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%BB%E5%98%89%E4%BC%A6%E8%BF%99%E6%AE%B5%E5%8F%91%E8%A8%80%E7%9A%84%E5%8F%B0%E8%AF%8D%E5%8A%9F%E5%BA%95%23&t=152&Refer=top"
-        },
-        {
-          "rank": 43,
-          "title": "丁程鑫脱衣服洗澡这是我们能看的吗",
-          "author": "",
-          "heat": "43.",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%81%E7%A8%8B%E9%91%AB%E8%84%B1%E8%A1%A3%E6%9C%8D%E6%B4%97%E6%BE%A1%E8%BF%99%E6%98%AF%E6%88%91%E4%BB%AC%E8%83%BD%E7%9C%8B%E7%9A%84%E5%90%97%23&t=152&Refer=top"
-        },
-        {
-          "rank": 44,
-          "title": "网传2027五大开年刊阵容",
-          "author": "",
-          "heat": "44.",
-          "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E4%BC%A02027%E4%BA%94%E5%A4%A7%E5%BC%80%E5%B9%B4%E5%88%8A%E9%98%B5%E5%AE%B9&t=152&Refer=top"
-        },
-        {
-          "rank": 45,
-          "title": "复仇者联盟5真是塑料感满满",
-          "author": "",
-          "heat": "45.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E7%9C%9F%E6%98%AF%E5%A1%91%E6%96%99%E6%84%9F%E6%BB%A1%E6%BB%A1%23&t=152&Refer=top"
-        },
-        {
-          "rank": 46,
-          "title": "小城良方国剧盛典获奖感谢肖战",
-          "author": "",
-          "heat": "46.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%9F%8E%E8%89%AF%E6%96%B9%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E8%8E%B7%E5%A5%96%E6%84%9F%E8%B0%A2%E8%82%96%E6%88%98%23&t=152&Refer=top"
-        },
-        {
-          "rank": 47,
-          "title": "曹骏获国剧年度突破演员",
-          "author": "",
-          "heat": "47.",
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%B9%E9%AA%8F%E8%8E%B7%E5%9B%BD%E5%89%A7%E5%B9%B4%E5%BA%A6%E7%AA%81%E7%A0%B4%E6%BC%94%E5%91%98&t=152&Refer=top"
-        },
-        {
-          "rank": 48,
-          "title": "林允新聊斋演技",
-          "author": "",
-          "heat": "48.",
-          "url": "https://s.weibo.com/weibo?q=%E6%9E%97%E5%85%81%E6%96%B0%E8%81%8A%E6%96%8B%E6%BC%94%E6%8A%80&t=152&Refer=top"
-        },
-        {
-          "rank": 49,
-          "title": "丁程鑫说你们俩要亲上了",
-          "author": "",
-          "heat": "49.",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%81%E7%A8%8B%E9%91%AB%E8%AF%B4%E4%BD%A0%E4%BB%AC%E4%BF%A9%E8%A6%81%E4%BA%B2%E4%B8%8A%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 50,
-          "title": "沙海之门制片人说不知道怎么办了",
-          "author": "",
-          "heat": "50.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%99%E6%B5%B7%E4%B9%8B%E9%97%A8%E5%88%B6%E7%89%87%E4%BA%BA%E8%AF%B4%E4%B8%8D%E7%9F%A5%E9%81%93%E6%80%8E%E4%B9%88%E5%8A%9E%E4%BA%86%23&t=152&Refer=top"
-        }
-      ],
-      "error": null,
-      "item_count": 50,
+      "items": [],
+      "error": "tophub请求失败: 403 Client Error: Forbidden for url: https://tophub.today/n/3QeLwJEd7k",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:29"
+      "update_time": "2026-12-17 09:55:28"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -370,145 +19,11 @@
       "category": "抖音",
       "icon": "🎵",
       "color": "#F59E0B",
-      "items": [
-        {
-          "rank": 1,
-          "title": "筹备了一年的伊拉克中文课堂终于实现了！ #创作阶梯计划 #抖音精选app #呀哈比比 #全世界都在学中国话 #伊拉克",
-          "author": "老王在中国",
-          "heat": "6143531次播放",
-          "url": "https://www.douyin.com/video/7716473594762562866"
-        },
-        {
-          "rank": 2,
-          "title": "荣梓杉10月18日重阳节最后一次参加的公开活动：尊老敬贤 德艺传承”，10月29日有网友在北海公园偶遇到过他，之后就再无消息了。 #网红美女帅哥#吃瓜群众#荣梓杉待播剧#明星恋情#咸鱼飞升王鹤棣",
-          "author": "娱乐大事件",
-          "heat": "5657285次播放",
-          "url": "https://www.douyin.com/video/7719777909158301924"
-        },
-        {
-          "rank": 3,
-          "title": "你年薪多少！ #了不起的混剪团 #共鸣叙事家 #影视 #电影 #抖音精选",
-          "author": "新青年Talk",
-          "heat": "5137147次播放",
-          "url": "https://www.douyin.com/video/7719498262721367332"
-        },
-        {
-          "rank": 4,
-          "title": "收官的后果来了，每个人就这样用放大镜看！#范丞丞 #沈腾 #现在就出发4 @DOU+上热门",
-          "author": "橘子娱乐.",
-          "heat": "4690705次播放",
-          "url": "https://www.douyin.com/video/7719514187512302891"
-        },
-        {
-          "rank": 5,
-          "title": "估计贾冰也没想到，只是发3张照片告别《现发4》，谁料因缺失金晨遭遇“无妄之灾”#贾冰 #金晨 #王楚然 #影娱热点团 #内容启发搜索",
-          "author": "晨晓娱讯",
-          "heat": "4615353次播放",
-          "url": "https://www.douyin.com/video/7719481435823852834"
-        },
-        {
-          "rank": 6,
-          "title": "出轨的代价是什么！？#ai #出轨 #ai创作浪潮计划 #真实事件 #抖音精选app征稿中",
-          "author": "星禾故事汇",
-          "heat": "4562906次播放",
-          "url": "https://www.douyin.com/video/7719465817045474787"
-        },
-        {
-          "rank": 7,
-          "title": "冯彦哲：此招可使对手道心破碎",
-          "author": "我的偶像巨顽皮",
-          "heat": "4445286次播放",
-          "url": "https://www.douyin.com/video/7719831819822173450"
-        },
-        {
-          "rank": 8,
-          "title": "再次对老虎纯阳之体有了新的实感 Cr:网络#老虎 #东北虎 #纯阳之体",
-          "author": "娱乐李书瑶",
-          "heat": "4344448次播放",
-          "url": "https://www.douyin.com/video/7719546482738629897"
-        },
-        {
-          "rank": 9,
-          "title": "文物就应该留在它的家乡 才有属于自己独特的味道#甘肃#文物#马踏飞燕#文化 #历史",
-          "author": "会火大明星",
-          "heat": "4280509次播放",
-          "url": "https://www.douyin.com/video/7719533657249090866"
-        },
-        {
-          "rank": 10,
-          "title": "#龙餐馆 入选#奥斯卡 国际影片短名单，我们#沈腾 沈叔叔这次真的已经next level了！#欢迎来龙餐馆",
-          "author": "明星娱乐最前线",
-          "heat": "4248856次播放",
-          "url": "https://www.douyin.com/video/7719745355037904147"
-        },
-        {
-          "rank": 11,
-          "title": "人民的超体英雄，如果和平超体来到现实世界 #和平精英超体照进现实 #秀出你的本命超体英雄 #和平精英超体对抗#和平超体现实开秀",
-          "author": "十万个挑战",
-          "heat": "4096481次播放",
-          "url": "https://www.douyin.com/video/7719082031502300810"
-        },
-        {
-          "rank": 12,
-          "title": "找到了适配考研的权威文案#考研 #27考研 #考研上岸 #文案 #盗墓笔记十年人间",
-          "author": "奈小妹",
-          "heat": "4065172次播放",
-          "url": "https://www.douyin.com/video/7719541656004955443"
-        },
-        {
-          "rank": 13,
-          "title": "#复仇爽片",
-          "author": "拾余幽♬",
-          "heat": "3993317次播放",
-          "url": "https://www.douyin.com/video/7719418406251908388"
-        },
-        {
-          "rank": 14,
-          "title": "《复仇者联盟5》观影前，懒人速攻补课攻略 #复仇者联盟 #漫威",
-          "author": "泡泡电影会",
-          "heat": "3894120次播放",
-          "url": "https://www.douyin.com/video/7714961489899130150"
-        },
-        {
-          "rank": 15,
-          "title": "#井柏然 #迟蓬 #朱亚文 晚宴上热聊 感觉Luke都微醺了",
-          "author": "娱乐圈小蜜",
-          "heat": "3806355次播放",
-          "url": "https://www.douyin.com/video/7719517631879140601"
-        },
-        {
-          "rank": 16,
-          "title": "为了获得新粉丝，于是就这样做了是吗 #王甜心#抽象#万万没想到#搞笑",
-          "author": "呆猫吃娱",
-          "heat": "3780354次播放",
-          "url": "https://www.douyin.com/video/7719558043192626486"
-        },
-        {
-          "rank": 17,
-          "title": "宫百万被带走，到底是谁动了公主的蛋糕！ #宫百万 #老虎 #萌宠出道计划 #万万没想到",
-          "author": "新梗瞭望官",
-          "heat": "3745444次播放",
-          "url": "https://www.douyin.com/video/7719820195715501312"
-        },
-        {
-          "rank": 18,
-          "title": "请大家保留惊喜，请勿剧透🚫#复仇者联盟5 #抖音精选观影计划",
-          "author": "漫威影业",
-          "heat": "3709556次播放",
-          "url": "https://www.douyin.com/video/7719775173138043867"
-        },
-        {
-          "rank": 19,
-          "title": "当省状元没钱上学只能求助于当地刀枪炮时。。。全片由即梦AI制作#即梦AI创作者成长计划 #抖音ai创作者大赛 #AI创作浪潮计划 #抽象 #反转",
-          "author": "比格小小酥",
-          "heat": "3686308次播放",
-          "url": "https://www.douyin.com/video/7719842160916434218"
-        }
-      ],
-      "error": null,
-      "item_count": 19,
+      "items": [],
+      "error": "tophub请求失败: 403 Client Error: Forbidden for url: https://tophub.today/n/2me33NBewj",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:31"
+      "update_time": "2026-12-17 09:55:31"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -516,152 +31,11 @@
       "category": "抖音",
       "icon": "⭐",
       "color": "#F59E0B",
-      "items": [
-        {
-          "rank": 1,
-          "title": "#新聊斋开播 不听话的花，姥姥可是不会手下留情的呦～ #新聊斋",
-          "author": "孙凡清lareina",
-          "heat": "16217987次播放",
-          "url": "https://www.douyin.com/video/7719740557073715177"
-        },
-        {
-          "rank": 2,
-          "title": "故事收尾，这里是属于他们的另一段相逢",
-          "author": "金晨",
-          "heat": "16158602次播放",
-          "url": "https://www.douyin.com/video/7719384444888498619"
-        },
-        {
-          "rank": 3,
-          "title": "啦啦啦 🪄🪄#峨眉山来了群女弟子#巴啦啦小魔仙舞蹈挑战",
-          "author": "宋雨琦_i-dle",
-          "heat": "13813242次播放",
-          "url": "https://www.douyin.com/video/7719749348656958771"
-        },
-        {
-          "rank": 4,
-          "title": "拉着这位欧巴拍个🫘@沈腾 #现在就出发 #2026高光时刻#日常碎片记录 #狼狗",
-          "author": "范丞丞",
-          "heat": "11443620次播放",
-          "url": "https://www.douyin.com/video/7719483683841368811"
-        },
-        {
-          "rank": 5,
-          "title": "❄️⛄️",
-          "author": "王楚然",
-          "heat": "9044543次播放",
-          "url": "https://www.douyin.com/video/7719843192791515753"
-        },
-        {
-          "rank": 6,
-          "title": "原来男性也有更年期？ 它跟女性更年期的症状一样吗？看懂身体信号，及时干预，快转给他一起看吧#更年期 #男性更年期 #男性健康 #抖出健康知识宝藏 #视频播客扶持计划",
-          "author": "主持人李静",
-          "heat": "7491449次播放",
-          "url": "https://www.douyin.com/video/7716862460313079094"
-        },
-        {
-          "rank": 7,
-          "title": "张家齐：你就是那个月亮，黑暗中最大最亮的那个#张家齐把鲁豫聊哭了 #鲁豫对话张家齐 #陈鲁豫慢谈",
-          "author": "陈鲁豫",
-          "heat": "6577383次播放",
-          "url": "https://www.douyin.com/video/7719803780745790395"
-        },
-        {
-          "rank": 8,
-          "title": "短发女的时代到来了",
-          "author": "赵昭仪",
-          "heat": "6145510次播放",
-          "url": "https://www.douyin.com/video/7719765276481155407"
-        },
-        {
-          "rank": 9,
-          "title": "接电话 #卡点 #一学就会系列",
-          "author": "王子璇",
-          "heat": "5540220次播放",
-          "url": "https://www.douyin.com/video/7719483275290997605"
-        },
-        {
-          "rank": 10,
-          "title": "我春花，就是要最美的脸，最贵的命！👺🩸#新聊斋开播 #新聊斋",
-          "author": "林允Jelly",
-          "heat": "5261226次播放",
-          "url": "https://www.douyin.com/video/7719775288712193979"
-        },
-        {
-          "rank": 11,
-          "title": "就这样来到了最后一站 #现在就出发 #综好玩抖音精选时刻 #旅行转场",
-          "author": "黄景瑜",
-          "heat": "4628836次播放",
-          "url": "https://www.douyin.com/video/7718270714264476529"
-        },
-        {
-          "rank": 12,
-          "title": "听到最后🤫#你就听吧 #西语 #ONER极尽声色演唱会 #来ONER巡演吃顿好的",
-          "author": "岳岳PINKRAY",
-          "heat": "4542601次播放",
-          "url": "https://www.douyin.com/video/7719839747111996594"
-        },
-        {
-          "rank": 13,
-          "title": "@王宁 @聂远@张晨光 @周英俊 ，我们在沈阳帮别人试营业了个饭店，欢迎大家来品尝✨",
-          "author": "王宁",
-          "heat": "4369953次播放",
-          "url": "https://www.douyin.com/video/7719762186915205755"
-        },
-        {
-          "rank": 14,
-          "title": "跟女明星约会的一天🎨一起color walk～ #跟女明星约会的一天 #东风日产NX7新车体验",
-          "author": "杜海涛",
-          "heat": "4222771次播放",
-          "url": "https://www.douyin.com/video/7719378083710995386"
-        },
-        {
-          "rank": 15,
-          "title": "爱笑的@胡先煦 也邂逅了#胡先煦 #神图单发",
-          "author": "胡先煦工作室",
-          "heat": "3843579次播放",
-          "url": "https://www.douyin.com/video/7719845590041581817"
-        },
-        {
-          "rank": 16,
-          "title": "打 #云初令 #云初摇",
-          "author": "虞书欣Esther",
-          "heat": "3553213次播放",
-          "url": "https://www.douyin.com/video/7719859193448609977"
-        },
-        {
-          "rank": 17,
-          "title": "啊！对了，今天要正式向大家介绍一下我们的小Heaven啦～^ 因为宝宝的胎名叫Heaven，之前还一直在纠结正式的名字该叫什么。最后在爸爸的坚定坚持下，正式名字也叫Heaven啦！哈哈～ 최해븐（Heaven Choi）🤍 今天是出生第14天的小宝宝！ 每天都在给她拍照，总觉得她的小脸一天一个样，难道只有当妈妈的我才有这种感觉吗～？^^ 看着她一天天长大，觉得特别神奇，却又已经开始舍不得这些珍贵的时光慢慢溜走了。 希望大家也能多多喜欢、疼爱我们的小Heaven哦！👶🏻🤍 #出生第一张照片记录最初 #宝宝 #宝宝成长记 #新生儿记录",
-          "author": "李多海",
-          "heat": "3550560次播放",
-          "url": "https://www.douyin.com/video/7719794484006980883"
-        },
-        {
-          "rank": 18,
-          "title": "现在就出发！#现在就出发 #现在就出发4",
-          "author": "王楚然",
-          "heat": "3499464次播放",
-          "url": "https://www.douyin.com/video/7719039694256070777"
-        },
-        {
-          "rank": 19,
-          "title": "这戏开演了，18点继续观看#云初令 ！#虞书欣 #云初 @虞书欣Esther #云初摇",
-          "author": "虞书欣工作室",
-          "heat": "3367410次播放",
-          "url": "https://www.douyin.com/video/7719832337195050171"
-        },
-        {
-          "rank": 20,
-          "title": "😃☹️",
-          "author": "鞠婧祎",
-          "heat": "3349291次播放",
-          "url": "https://www.douyin.com/video/7719474964043700096"
-        }
-      ],
-      "error": null,
-      "item_count": 20,
+      "items": [],
+      "error": "tophub请求失败: 403 Client Error: Forbidden for url: https://tophub.today/n/RrvWy7Re5z",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:33"
+      "update_time": "2026-12-17 09:55:34"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -669,82 +43,11 @@
       "category": "百度",
       "icon": "🎬",
       "color": "#3B82F6",
-      "items": [
-        {
-          "rank": 1,
-          "title": "功夫女足",
-          "author": "",
-          "heat": "1.",
-          "url": "https://www.baidu.com/s?wd=%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3"
-        },
-        {
-          "rank": 2,
-          "title": "欢迎来龙餐馆",
-          "author": "",
-          "heat": "2.",
-          "url": "https://www.baidu.com/s?wd=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86"
-        },
-        {
-          "rank": 3,
-          "title": "蜘蛛侠：崭新之日",
-          "author": "",
-          "heat": "3.",
-          "url": "https://www.baidu.com/s?wd=%E8%9C%98%E8%9B%9B%E4%BE%A0%EF%BC%9A%E5%B4%AD%E6%96%B0%E4%B9%8B%E6%97%A5"
-        },
-        {
-          "rank": 4,
-          "title": "奥德赛",
-          "author": "",
-          "heat": "4.",
-          "url": "https://www.baidu.com/s?wd=%E5%A5%A5%E5%BE%B7%E8%B5%9B"
-        },
-        {
-          "rank": 5,
-          "title": "八仙！",
-          "author": "",
-          "heat": "5.",
-          "url": "https://www.baidu.com/s?wd=%E5%85%AB%E4%BB%99%EF%BC%81"
-        },
-        {
-          "rank": 6,
-          "title": "年会不能停2！",
-          "author": "",
-          "heat": "6.",
-          "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E4%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9C2%EF%BC%81"
-        },
-        {
-          "rank": 7,
-          "title": "逃出绝命街",
-          "author": "",
-          "heat": "7.",
-          "url": "https://www.baidu.com/s?wd=%E9%80%83%E5%87%BA%E7%BB%9D%E5%91%BD%E8%A1%97"
-        },
-        {
-          "rank": 8,
-          "title": "大唐妖探",
-          "author": "",
-          "heat": "8.",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%94%90%E5%A6%96%E6%8E%A2"
-        },
-        {
-          "rank": 9,
-          "title": "去你的岛",
-          "author": "",
-          "heat": "9.",
-          "url": "https://www.baidu.com/s?wd=%E5%8E%BB%E4%BD%A0%E7%9A%84%E5%B2%9B"
-        },
-        {
-          "rank": 10,
-          "title": "想你了",
-          "author": "",
-          "heat": "10.",
-          "url": "https://www.baidu.com/s?wd=%E6%83%B3%E4%BD%A0%E4%BA%86"
-        }
-      ],
-      "error": null,
-      "item_count": 10,
+      "items": [],
+      "error": "tophub请求失败: 403 Client Error: Forbidden for url: https://tophub.today/n/4KvxRL1ekx",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:35"
+      "update_time": "2026-12-17 09:55:37"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -752,82 +55,11 @@
       "category": "百度",
       "icon": "📺",
       "color": "#3B82F6",
-      "items": [
-        {
-          "rank": 1,
-          "title": "九门",
-          "author": "",
-          "heat": "1.",
-          "url": "https://www.baidu.com/s?wd=%E4%B9%9D%E9%97%A8"
-        },
-        {
-          "rank": 2,
-          "title": "非份之罪",
-          "author": "",
-          "heat": "2.",
-          "url": "https://www.baidu.com/s?wd=%E9%9D%9E%E4%BB%BD%E4%B9%8B%E7%BD%AA"
-        },
-        {
-          "rank": 3,
-          "title": "这一秒过火",
-          "author": "",
-          "heat": "3.",
-          "url": "https://www.baidu.com/s?wd=%E8%BF%99%E4%B8%80%E7%A7%92%E8%BF%87%E7%81%AB"
-        },
-        {
-          "rank": 4,
-          "title": "百花杀",
-          "author": "",
-          "heat": "4.",
-          "url": "https://www.baidu.com/s?wd=%E7%99%BE%E8%8A%B1%E6%9D%80"
-        },
-        {
-          "rank": 5,
-          "title": "天才，女友",
-          "author": "",
-          "heat": "5.",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%A9%E6%89%8D%EF%BC%8C%E5%A5%B3%E5%8F%8B"
-        },
-        {
-          "rank": 6,
-          "title": "御廷谣",
-          "author": "",
-          "heat": "6.",
-          "url": "https://www.baidu.com/s?wd=%E5%BE%A1%E5%BB%B7%E8%B0%A3"
-        },
-        {
-          "rank": 7,
-          "title": "小芳",
-          "author": "",
-          "heat": "7.",
-          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E8%8A%B3"
-        },
-        {
-          "rank": 8,
-          "title": "雀骨",
-          "author": "",
-          "heat": "8.",
-          "url": "https://www.baidu.com/s?wd=%E9%9B%80%E9%AA%A8"
-        },
-        {
-          "rank": 9,
-          "title": "悬案",
-          "author": "",
-          "heat": "9.",
-          "url": "https://www.baidu.com/s?wd=%E6%82%AC%E6%A1%88"
-        },
-        {
-          "rank": 10,
-          "title": "人鱼",
-          "author": "",
-          "heat": "10.",
-          "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E9%B1%BC"
-        }
-      ],
-      "error": null,
-      "item_count": 10,
+      "items": [],
+      "error": "tophub请求失败: 403 Client Error: Forbidden for url: https://tophub.today/n/ENeYp23dY4",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:37"
+      "update_time": "2026-12-17 09:55:40"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -835,362 +67,11 @@
       "category": "哔哩哔哩",
       "icon": "📽️",
       "color": "#EC4899",
-      "items": [
-        {
-          "rank": 1,
-          "title": "悟空：我留下的证据【AI全民制作人】",
-          "author": "",
-          "heat": "562.9万",
-          "url": "https://www.bilibili.com/video/av117772499553214/"
-        },
-        {
-          "rank": 2,
-          "title": "我高先生一尺身，先生高我一昆仑",
-          "author": "",
-          "heat": "130.9万",
-          "url": "https://www.bilibili.com/video/av117789545205691/"
-        },
-        {
-          "rank": 3,
-          "title": "我的乐队不可能那么二次元！【AI全民制作人】",
-          "author": "",
-          "heat": "104.2万",
-          "url": "https://www.bilibili.com/video/av117777616805348/"
-        },
-        {
-          "rank": 4,
-          "title": "她每天都来杀我【AI全民制作人】",
-          "author": "",
-          "heat": "162.8万",
-          "url": "https://www.bilibili.com/video/av117777062955742/"
-        },
-        {
-          "rank": 5,
-          "title": "不兑！",
-          "author": "",
-          "heat": "185.1万",
-          "url": "https://www.bilibili.com/video/av117779629875054/"
-        },
-        {
-          "rank": 6,
-          "title": "命运让他们彼此对立，也让他们彼此靠近｜PV",
-          "author": "",
-          "heat": "169.8万",
-          "url": "https://www.bilibili.com/video/av117782146456231/"
-        },
-        {
-          "rank": 7,
-          "title": "《复联5》补课像坐牢？0门槛速通16部电影，15部剧集，让你无缝衔接新剧情！",
-          "author": "",
-          "heat": "107.0万",
-          "url": "https://www.bilibili.com/video/av117783991944799/"
-        },
-        {
-          "rank": 8,
-          "title": "赛博朋克：大卫，你太依赖“使俺胃舒坦”了",
-          "author": "",
-          "heat": "149.4万",
-          "url": "https://www.bilibili.com/video/av117773757848146/"
-        },
-        {
-          "rank": 9,
-          "title": "巴西锻刀教父暴力炸鱼！《锻刀大赛》从选手干到评委的真神",
-          "author": "",
-          "heat": "94.4万",
-          "url": "https://www.bilibili.com/video/av117790417625031/"
-        },
-        {
-          "rank": 10,
-          "title": "盘点2026去世的好莱坞演员，又一批老熟人离我们而去了！",
-          "author": "",
-          "heat": "82.9万",
-          "url": "https://www.bilibili.com/video/av117783555736377/"
-        },
-        {
-          "rank": 11,
-          "title": "洗洗洗，怎么都洗不完吗？【AI全民制作人】",
-          "author": "",
-          "heat": "80.3万",
-          "url": "https://www.bilibili.com/video/av117787750240442/"
-        },
-        {
-          "rank": 12,
-          "title": "我超威！《复联5》49分拉胯开局！真的那么烂？",
-          "author": "",
-          "heat": "115.1万",
-          "url": "https://www.bilibili.com/video/av117795366901562/"
-        },
-        {
-          "rank": 13,
-          "title": "混乱稀碎！《复联5》看完主观评价！电影到底如何？",
-          "author": "",
-          "heat": "126.3万",
-          "url": "https://www.bilibili.com/video/av117794343489201/"
-        },
-        {
-          "rank": 14,
-          "title": "MJ宇宙恐怖宿舍1-8大合集",
-          "author": "",
-          "heat": "77.5万",
-          "url": "https://www.bilibili.com/video/av117773137156453/"
-        },
-        {
-          "rank": 15,
-          "title": "泰坦联赛：职业怪兽格斗｜花冠vs骨盔",
-          "author": "",
-          "heat": "51.9万",
-          "url": "https://www.bilibili.com/video/av117784394601812/"
-        },
-        {
-          "rank": 16,
-          "title": "抗日神剧惊现全妆女弓箭手！300米开外一箭射死鬼子大佐！看呆了！",
-          "author": "",
-          "heat": "100.1万",
-          "url": "https://www.bilibili.com/video/av117776777742715/"
-        },
-        {
-          "rank": 17,
-          "title": "“影史中因失误而造就的名场面！”",
-          "author": "",
-          "heat": "78.5万",
-          "url": "https://www.bilibili.com/video/av117783404814277/"
-        },
-        {
-          "rank": 18,
-          "title": "《济公全传》预告",
-          "author": "",
-          "heat": "69.9万",
-          "url": "https://www.bilibili.com/video/av117784025503950/"
-        },
-        {
-          "rank": 19,
-          "title": "在埃及旅行时遇到了好多有意思的人…",
-          "author": "",
-          "heat": "60.7万",
-          "url": "https://www.bilibili.com/video/av117779898305163/"
-        },
-        {
-          "rank": 20,
-          "title": "这一刻，你是我见过胆子最大的人",
-          "author": "",
-          "heat": "66.9万",
-          "url": "https://www.bilibili.com/video/av117789780217721/"
-        },
-        {
-          "rank": 21,
-          "title": "毁灭博士准备征服宇宙，灭霸却让他的军团写作业了【复联5平行宇宙】",
-          "author": "",
-          "heat": "103.9万",
-          "url": "https://www.bilibili.com/video/av117790233072063/"
-        },
-        {
-          "rank": 22,
-          "title": "灭霸只是多夹了一个鸡块，却被石螺母小丑说是重大违纪",
-          "author": "",
-          "heat": "99.4万",
-          "url": "https://www.bilibili.com/video/av117779294458217/"
-        },
-        {
-          "rank": 23,
-          "title": "【抢先版】垫两万八被压两年，还被派去开故障车接新董事长，上车才认出是十八年前那个人",
-          "author": "",
-          "heat": "114.7万",
-          "url": "https://www.bilibili.com/video/av117783320862692/"
-        },
-        {
-          "rank": 24,
-          "title": "新三国up锐评楚汉传奇32：怎么全是新三国镜头？",
-          "author": "",
-          "heat": "58.5万",
-          "url": "https://www.bilibili.com/video/av117780619725622/"
-        },
-        {
-          "rank": 25,
-          "title": "跟她说hey",
-          "author": "",
-          "heat": "109.7万",
-          "url": "https://www.bilibili.com/video/av117771459435013/"
-        },
-        {
-          "rank": 26,
-          "title": "毁灭博士喝大了！非得跟他们打",
-          "author": "",
-          "heat": "66.7万",
-          "url": "https://www.bilibili.com/video/av117795316631033/"
-        },
-        {
-          "rank": 27,
-          "title": "粉丝投稿，再做一期绿化治沙的却被西方媒体追着咬的故事",
-          "author": "",
-          "heat": "76.1万",
-          "url": "https://www.bilibili.com/video/av117784042278435/"
-        },
-        {
-          "rank": 28,
-          "title": "黑暗M78 第100集【AI全民制作人】",
-          "author": "",
-          "heat": "37.0万",
-          "url": "https://www.bilibili.com/video/av117784310714099/"
-        },
-        {
-          "rank": 29,
-          "title": "《如果没去GTI》第一集",
-          "author": "",
-          "heat": "39.1万",
-          "url": "https://www.bilibili.com/video/av117778690349502/"
-        },
-        {
-          "rank": 30,
-          "title": "“这电影已经不是好不好看的问题了，是震撼！”",
-          "author": "",
-          "heat": "60.1万",
-          "url": "https://www.bilibili.com/video/av117783757065299/"
-        },
-        {
-          "rank": 31,
-          "title": "【爱情公寓】够扯淡所以够好看，超细节拉片断网穿越，看看到底致敬了多少经典？【十级学者精讲爱情公寓P34】",
-          "author": "",
-          "heat": "55.0万",
-          "url": "https://www.bilibili.com/video/av117785401296523/"
-        },
-        {
-          "rank": 32,
-          "title": "“哥特式荒诞cult，一场执念与放下共生的黑色闹剧”",
-          "author": "",
-          "heat": "62.0万",
-          "url": "https://www.bilibili.com/video/av117783807463812/"
-        },
-        {
-          "rank": 33,
-          "title": "“原来十几年前的动画，就说过纯爱是无敌的！”",
-          "author": "",
-          "heat": "399.3万",
-          "url": "https://www.bilibili.com/video/av117744800434670/"
-        },
-        {
-          "rank": 34,
-          "title": "飞天太子烧太庙，漏风木板挡大炮，明史迎来史诗级爆笑 | 两京十五日",
-          "author": "",
-          "heat": "28.7万",
-          "url": "https://www.bilibili.com/video/av117791625648470/"
-        },
-        {
-          "rank": 35,
-          "title": "【立志成为恶兽】10 护送富贵进城（下）【UP动画】",
-          "author": "",
-          "heat": "88.5万",
-          "url": "https://www.bilibili.com/video/av117785283794921/"
-        },
-        {
-          "rank": 36,
-          "title": "许飞厉娜，谁是赛级忍人？《后会友期》餐桌对谈深度复盘",
-          "author": "",
-          "heat": "136.6万",
-          "url": "https://www.bilibili.com/video/av117767248283386/"
-        },
-        {
-          "rank": 37,
-          "title": "怕什么诅咒啊，师傅都过百岁了",
-          "author": "",
-          "heat": "93.9万",
-          "url": "https://www.bilibili.com/video/av117784428154000/"
-        },
-        {
-          "rank": 38,
-          "title": "一口气看完 全球99%的人类变成丧尸|余波 第一季【B站AI影视片场】",
-          "author": "",
-          "heat": "29.3万",
-          "url": "https://www.bilibili.com/video/av117777935375996/"
-        },
-        {
-          "rank": 39,
-          "title": "爆笑吐槽2026年度十大烂剧！内娱我忍你很久了，影视寒冬真的是活该啊！",
-          "author": "",
-          "heat": "235.1万",
-          "url": "https://www.bilibili.com/video/av117771107046739/"
-        },
-        {
-          "rank": 40,
-          "title": "情书",
-          "author": "",
-          "heat": "383.8万",
-          "url": "https://www.bilibili.com/video/av117766459822551/"
-        },
-        {
-          "rank": 41,
-          "title": "灭霸在霍格沃兹2 入学式",
-          "author": "",
-          "heat": "51.0万",
-          "url": "https://www.bilibili.com/video/av117774764482060/"
-        },
-        {
-          "rank": 42,
-          "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
-          "author": "",
-          "heat": "1374.7万",
-          "url": "https://www.bilibili.com/video/av117761174930353/"
-        },
-        {
-          "rank": 43,
-          "title": "濒死的母狮身负重伤，看保护人员如何营救",
-          "author": "",
-          "heat": "116.7万",
-          "url": "https://www.bilibili.com/video/av117773103601135/"
-        },
-        {
-          "rank": 44,
-          "title": "《复联5》首映无剧透影评：巅峰难再！七年烂账没清完，好在下限保住了！",
-          "author": "",
-          "heat": "43.2万",
-          "url": "https://www.bilibili.com/video/av117794377046504/"
-        },
-        {
-          "rank": 45,
-          "title": "【lGN】4分，《复仇者联盟5》评测：大失所望，角色多得混乱",
-          "author": "",
-          "heat": "51.1万",
-          "url": "https://www.bilibili.com/video/av117793739574983/"
-        },
-        {
-          "rank": 46,
-          "title": "如果我能看到别人的剩余生命【AI全民制作人】",
-          "author": "",
-          "heat": "174.3万",
-          "url": "https://www.bilibili.com/video/av117789830415310/"
-        },
-        {
-          "rank": 47,
-          "title": "《吃苦》",
-          "author": "",
-          "heat": "235.2万",
-          "url": "https://www.bilibili.com/video/av117784612834350/"
-        },
-        {
-          "rank": 48,
-          "title": "男人本是风光无限的天空神，被亲戚迫害一无所有，躲在沙漠里伺机翻盘",
-          "author": "",
-          "heat": "34.1万",
-          "url": "https://www.bilibili.com/video/av117784864361986/"
-        },
-        {
-          "rank": 49,
-          "title": "给我看出幸福者退让了。《复联5》无剧透影评",
-          "author": "",
-          "heat": "38.0万",
-          "url": "https://www.bilibili.com/video/av117794813319904/"
-        },
-        {
-          "rank": 50,
-          "title": "《癫佬外传2》一口气纯享版【AI全民制作人】",
-          "author": "",
-          "heat": "252.8万",
-          "url": "https://www.bilibili.com/video/av117757634943567/"
-        }
-      ],
-      "error": null,
-      "item_count": 50,
+      "items": [],
+      "error": "tophub请求失败: 403 Client Error: Forbidden for url: https://tophub.today/n/MZd77ypdrO",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:39"
+      "update_time": "2026-12-17 09:55:43"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1198,362 +79,11 @@
       "category": "哔哩哔哩",
       "icon": "🎮",
       "color": "#EC4899",
-      "items": [
-        {
-          "rank": 1,
-          "title": "【时代少年团】《浅炸一下吧！》85：胡炸厨房",
-          "author": "",
-          "heat": "69.4万",
-          "url": "https://www.bilibili.com/video/av117783589362087/"
-        },
-        {
-          "rank": 2,
-          "title": "凉哥鉴定网络热门生物第六期",
-          "author": "",
-          "heat": "63.8万",
-          "url": "https://www.bilibili.com/video/av117783773840645/"
-        },
-        {
-          "rank": 3,
-          "title": "许飞的嘴替们—后会友期合订本",
-          "author": "",
-          "heat": "41.2万",
-          "url": "https://www.bilibili.com/video/av117780418397170/"
-        },
-        {
-          "rank": 4,
-          "title": "【超细拉片2】如何用声音把厉娜塑造成神女，把许飞塑造成罪人！",
-          "author": "",
-          "heat": "39.1万",
-          "url": "https://www.bilibili.com/video/av117784193272375/"
-        },
-        {
-          "rank": 5,
-          "title": "【登陆少年】《ō、ó、ǒ、ò、o！》EP45 第一届登尼斯挑战大赛",
-          "author": "",
-          "heat": "42.3万",
-          "url": "https://www.bilibili.com/video/av117771945904588/"
-        },
-        {
-          "rank": 6,
-          "title": "节目组给许飞二次定罪？深度解析许飞厉娜“揭发门”事件 放羊的小孩被加冕 无罪之人受罚15年",
-          "author": "",
-          "heat": "36.6万",
-          "url": "https://www.bilibili.com/video/av117774177273178/"
-        },
-        {
-          "rank": 7,
-          "title": "我是右撇子",
-          "author": "",
-          "heat": "23.6万",
-          "url": "https://www.bilibili.com/video/av117782599506508/"
-        },
-        {
-          "rank": 8,
-          "title": "什么叫真正的言出法随#撒贝宁 #名场面 #搞笑",
-          "author": "",
-          "heat": "325.9万",
-          "url": "https://www.bilibili.com/video/av117772969320339/"
-        },
-        {
-          "rank": 9,
-          "title": "论日本天字一号女公关 在恋综里的驭人之术！",
-          "author": "",
-          "heat": "23.4万",
-          "url": "https://www.bilibili.com/video/av117782465217853/"
-        },
-        {
-          "rank": 10,
-          "title": "《黑枪》惊人，但喜剧迷人｜喜人特辑之“二踢脚”胡博&蛋蛋【当面哔哔专访季EP08】",
-          "author": "",
-          "heat": "28.9万",
-          "url": "https://www.bilibili.com/video/av117784075833699/"
-        },
-        {
-          "rank": 11,
-          "title": "赛级忍人❌ 赛级狼人✅",
-          "author": "",
-          "heat": "15.9万",
-          "url": "https://www.bilibili.com/video/av117795618756390/"
-        },
-        {
-          "rank": 12,
-          "title": "许飞被厉娜缠上的十五年，太恐怖了",
-          "author": "",
-          "heat": "18.1万",
-          "url": "https://www.bilibili.com/video/av117787615826287/"
-        },
-        {
-          "rank": 13,
-          "title": "国产首档鬼畜级演技比拼综艺！考古《演员的诞生》名场面，当年这节目太会整活啦~~",
-          "author": "",
-          "heat": "26.5万",
-          "url": "https://www.bilibili.com/video/av117783320927931/"
-        },
-        {
-          "rank": 14,
-          "title": "【张婧仪】在南法过无所事事的夏天🍋🐚💛",
-          "author": "",
-          "heat": "94.2万",
-          "url": "https://www.bilibili.com/video/av117771711028618/"
-        },
-        {
-          "rank": 15,
-          "title": "杀人 坐牢 开赌场，拿下威尼斯金狮奖？【中国娱乐·台湾篇01&香港电影史68】",
-          "author": "",
-          "heat": "13.4万",
-          "url": "https://www.bilibili.com/video/av117793487920783/"
-        },
-        {
-          "rank": 16,
-          "title": "许飞重提围剿真相 厉娜如何逃过一劫？",
-          "author": "",
-          "heat": "16.1万",
-          "url": "https://www.bilibili.com/video/av117784176495698/"
-        },
-        {
-          "rank": 17,
-          "title": "tws：软饭硬吃？那就给我吐出来！",
-          "author": "",
-          "heat": "17.7万",
-          "url": "https://www.bilibili.com/video/av117788270202534/"
-        },
-        {
-          "rank": 18,
-          "title": "一根没屏幕的“尼龙带”，竟卖2000多元，詹姆斯、王一博都在戴",
-          "author": "",
-          "heat": "30.8万",
-          "url": "https://www.bilibili.com/video/av117783639629711/"
-        },
-        {
-          "rank": 19,
-          "title": "质量平平？惊喜突破！给我看累了！这个打分我不理解！《喜人奇妙夜3》",
-          "author": "",
-          "heat": "21.6万",
-          "url": "https://www.bilibili.com/video/av117790199514219/"
-        },
-        {
-          "rank": 20,
-          "title": "纯稚公主抱？关系进展太神速了！就这居然只是你们20分的相处模式吗？【后会友期第九期纯稚篇】",
-          "author": "",
-          "heat": "12.8万",
-          "url": "https://www.bilibili.com/video/av117791273324821/"
-        },
-        {
-          "rank": 21,
-          "title": "我干脆在这里选择了追逐战 | HUENINGKAI's Countless Friends 🌊 特别篇 EP.2",
-          "author": "",
-          "heat": "7.3万",
-          "url": "https://www.bilibili.com/video/av117793856953269/"
-        },
-        {
-          "rank": 22,
-          "title": "纯稚，防沉迷vs身体依恋",
-          "author": "",
-          "heat": "18.5万",
-          "url": "https://www.bilibili.com/video/av117772466003914/"
-        },
-        {
-          "rank": 23,
-          "title": "【小五陪看】喜三第一期（上），不会只有我一个人觉得《鼓舞士气》很好笑吧？",
-          "author": "",
-          "heat": "15.6万",
-          "url": "https://www.bilibili.com/video/av117782700105514/"
-        },
-        {
-          "rank": 24,
-          "title": "诺澜和曾小贤在一起了？！！我伟哥回来啦【看❤公寓S4-06】Reaction",
-          "author": "",
-          "heat": "13.1万",
-          "url": "https://www.bilibili.com/video/av117784176493866/"
-        },
-        {
-          "rank": 25,
-          "title": "厉娜试图狡辩，但马萌已经意识到了厉娜在借刀杀人，两人都有些不敢置信",
-          "author": "",
-          "heat": "110.3万",
-          "url": "https://www.bilibili.com/video/av117761929908566/"
-        },
-        {
-          "rank": 26,
-          "title": "[HANISHUA] EP.3 DREAMAWAY🎣 | 钓鱼",
-          "author": "",
-          "heat": "4.5万",
-          "url": "https://www.bilibili.com/video/av117782649767223/"
-        },
-        {
-          "rank": 27,
-          "title": "【TF家族练习生】《第肆象限》演唱会VCR花絮",
-          "author": "",
-          "heat": "86.2万",
-          "url": "https://www.bilibili.com/video/av117771744643802/"
-        },
-        {
-          "rank": 28,
-          "title": "死局何解·上",
-          "author": "",
-          "heat": "3.8万",
-          "url": "https://www.bilibili.com/video/av117787045399126/"
-        },
-        {
-          "rank": 29,
-          "title": "喜3第一期辣评：黑枪封神？老大好被低估？还能重现技能五子棋出圈爆梗吗？",
-          "author": "",
-          "heat": "15.4万",
-          "url": "https://www.bilibili.com/video/av117779227220308/"
-        },
-        {
-          "rank": 30,
-          "title": "复联5全员直播太尬翻车 外网狂喷漫威选错Kai Cenat",
-          "author": "",
-          "heat": "9.8万",
-          "url": "https://www.bilibili.com/video/av117792548325113/"
-        },
-        {
-          "rank": 31,
-          "title": "【IPN】9分，《王甜心》评测：梦回金色维也纳大厅",
-          "author": "",
-          "heat": "7.7万",
-          "url": "https://www.bilibili.com/video/av117794276574161/"
-        },
-        {
-          "rank": 32,
-          "title": "从\"全网支持\"到\"全网抵制\" ！短短一周厉娜的路人缘就全面崩塌！",
-          "author": "",
-          "heat": "56.8万",
-          "url": "https://www.bilibili.com/video/av117766090656605/"
-        },
-        {
-          "rank": 33,
-          "title": "我圆梦了",
-          "author": "",
-          "heat": "33.7万",
-          "url": "https://www.bilibili.com/video/av117762114461336/"
-        },
-        {
-          "rank": 34,
-          "title": "厉娜台式营销失灵？NO，非常成功！",
-          "author": "",
-          "heat": "4.7万",
-          "url": "https://www.bilibili.com/video/av117787800377439/"
-        },
-        {
-          "rank": 35,
-          "title": "厉娜企图给张萌戴高帽让其闭嘴，结果被所有人看穿就连文吉儿都默默翻了个白眼哈哈哈哈哈哈哈",
-          "author": "",
-          "heat": "8.7万",
-          "url": "https://www.bilibili.com/video/av117783941615952/"
-        },
-        {
-          "rank": 36,
-          "title": "18年前震惊全球的风波，30多位女星身败名裂，陈冠希却逆袭成为亿万富翁？从全球封杀，到年入过亿，深扒陈冠希的隐秘商业帝国",
-          "author": "",
-          "heat": "11.0万",
-          "url": "https://www.bilibili.com/video/av117783757064771/"
-        },
-        {
-          "rank": 37,
-          "title": "【智人大冲浪】场外NPC玉石俱焚？",
-          "author": "",
-          "heat": "5.8万",
-          "url": "https://www.bilibili.com/video/av117789260062049/"
-        },
-        {
-          "rank": 38,
-          "title": "许飞的语言为何珍贵？白小纯又梭哈了！《后会友期》在守护什么？",
-          "author": "",
-          "heat": "15.1万",
-          "url": "https://www.bilibili.com/video/av117773086757344/"
-        },
-        {
-          "rank": 39,
-          "title": "所有人 讨论我吧",
-          "author": "",
-          "heat": "90.9万",
-          "url": "https://www.bilibili.com/video/av117687556578042/"
-        },
-        {
-          "rank": 40,
-          "title": "这里真的好多人啊！《人生交换处》",
-          "author": "",
-          "heat": "7.5万",
-          "url": "https://www.bilibili.com/video/av117786407864048/"
-        },
-        {
-          "rank": 41,
-          "title": "郭敬明忙活半辈子，砸了几十亿，结果却拍一部封一部，捧一个塌一个，上个综艺能把自己干到查无此人，努力真不一定有回报。",
-          "author": "",
-          "heat": "8.3万",
-          "url": "https://www.bilibili.com/video/av117784679815267/"
-        },
-        {
-          "rank": 42,
-          "title": "真富婆还是假名媛？第一炫富网红为何频频翻车？？？",
-          "author": "",
-          "heat": "7.5万",
-          "url": "https://www.bilibili.com/video/av117784428153486/"
-        },
-        {
-          "rank": 43,
-          "title": "【飞学2】许飞十五年等待镜头，逐帧解析雪山对话为何鬼打墙。对画地为牢四个字生理性厌恶！",
-          "author": "",
-          "heat": "3.7万",
-          "url": "https://www.bilibili.com/video/av117786676300307/"
-        },
-        {
-          "rank": 44,
-          "title": "杨澜对话徐志胜：你是来体验只有一次的人生｜【波澜】EP02",
-          "author": "",
-          "heat": "199.7万",
-          "url": "https://www.bilibili.com/video/av117722016915357/"
-        },
-        {
-          "rank": 45,
-          "title": "代言疑云？破亿之争？再见CP？没人通知我尖叫之夜这么多瓜啊！",
-          "author": "",
-          "heat": "35.8万",
-          "url": "https://www.bilibili.com/video/av117771392256481/"
-        },
-        {
-          "rank": 46,
-          "title": "霍启山迎娶娜然称“我迟着少少”，半世纪香江恩怨名流尽现身",
-          "author": "",
-          "heat": "12.7万",
-          "url": "https://www.bilibili.com/video/av117777214014226/"
-        },
-        {
-          "rank": 47,
-          "title": "【杨西】柳智敏火到下沉市场有什么好处？",
-          "author": "",
-          "heat": "6.6万",
-          "url": "https://www.bilibili.com/video/av117767416061276/"
-        },
-        {
-          "rank": 48,
-          "title": "KPOP历代级大笑话，《给阿jay的情书》让韩国粉丝对中国神秘网友跪地求饶",
-          "author": "",
-          "heat": "88.2万",
-          "url": "https://www.bilibili.com/video/av117750387250445/"
-        },
-        {
-          "rank": 49,
-          "title": "热瓜冷吃不烧心！盘盘「纯稚餐桌事变」&「文王接人事件」【后会友期reaction 第五期】【视频播客】",
-          "author": "",
-          "heat": "9.3万",
-          "url": "https://www.bilibili.com/video/av117778623305770/"
-        },
-        {
-          "rank": 50,
-          "title": "厉娜王牌后电话采访解析：从内心中生长出坚定的血滴子，虽然绳索在我手里，但我是美好的部分。本质：要你命三千。【许飞至暗时刻】【后会友期多人质证环节】",
-          "author": "",
-          "heat": "11.6万",
-          "url": "https://www.bilibili.com/video/av117774194056965/"
-        }
-      ],
-      "error": null,
-      "item_count": 50,
+      "items": [],
+      "error": "tophub请求失败: 403 Client Error: Forbidden for url: https://tophub.today/n/YKd67qneaP",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:41"
+      "update_time": "2026-12-17 09:55:45"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1564,79 +94,72 @@
       "items": [
         {
           "rank": 1,
-          "title": "一切如你所见",
+          "title": "峡湾 / 谁偷走了我的孩子(港) / 完美家庭风暴(台)",
           "author": "",
-          "heat": "1.",
-          "url": "https://movie.douban.com/subject/38643086/"
-        },
-        {
-          "rank": 2,
-          "title": "峡湾",
-          "author": "",
-          "heat": "2.",
+          "heat": "8.0",
           "url": "https://movie.douban.com/subject/37168181/"
         },
         {
-          "rank": 3,
-          "title": "可能的爱",
+          "rank": 2,
+          "title": "可能的爱 / 假如爱有如果(台) / 可能的爱情",
           "author": "",
-          "heat": "3.",
+          "heat": "8.6",
           "url": "https://movie.douban.com/subject/36847425/"
         },
         {
-          "rank": 4,
-          "title": "疯了！我女友是女性主义者",
+          "rank": 3,
+          "title": "疯了！我女友是女性主义者 / 我的疯狂女权女友 / 我那疯狂的女权主义女友",
           "author": "",
-          "heat": "4.",
+          "heat": "6.8",
           "url": "https://movie.douban.com/subject/37824195/"
         },
         {
-          "rank": 5,
-          "title": "蚊子杯：最后一役",
+          "rank": 4,
+          "title": "蚊子杯：最后一役 / 蚊子碗 / The Mosquito Bowl: A Game of Life and Death in World War II",
           "author": "",
-          "heat": "5.",
+          "heat": "7.3",
           "url": "https://movie.douban.com/subject/37305697/"
         },
         {
-          "rank": 6,
-          "title": "童话继姐妹",
+          "rank": 5,
+          "title": "童话继姐妹 / 继姐妹 / 童话继姊妹",
           "author": "",
-          "heat": "6.",
+          "heat": "7.7",
           "url": "https://movie.douban.com/subject/37383586/"
         },
         {
-          "rank": 7,
-          "title": "黑球",
+          "rank": 6,
+          "title": "黑球 / 禁恋黑名单(港) / The Black Ball",
           "author": "",
-          "heat": "7.",
+          "heat": "8.7",
           "url": "https://movie.douban.com/subject/37215318/"
         },
         {
-          "rank": 8,
-          "title": "故土",
+          "rank": 7,
+          "title": "故土 / 冷战离歌(港) / 祖国",
           "author": "",
-          "heat": "8.",
+          "heat": "7.6",
           "url": "https://movie.douban.com/subject/37487816/"
         },
         {
-          "rank": 9,
-          "title": "社交清算",
+          "rank": 8,
+          "title": "社交清算 / 社群清算(台) / 社交网络2",
           "author": "",
-          "heat": "9.",
+          "heat": "6.4",
           "url": "https://movie.douban.com/subject/36871702/"
         },
         {
-          "rank": 10,
-          "title": "欢迎来龙餐馆",
+          "rank": 9,
+          "title": "欢迎来龙餐馆 / Once Upon a Time in the Middle East",
           "author": "",
-          "heat": "10.",
+          "heat": "8.7",
           "url": "https://movie.douban.com/subject/35811064/"
         }
       ],
       "error": null,
-      "item_count": 10,
-      "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:43"
+      "item_count": 9,
+      "source_used": "original",
+      "update_time": "2026-12-17 09:55:48"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1647,359 +170,359 @@
       "items": [
         {
           "rank": 1,
-          "title": "复仇者联盟5",
+          "title": "复仇者联盟5...",
           "author": "",
-          "heat": "1.",
-          "url": "https://movie.douban.com/subject/36011202"
+          "heat": "6.1",
+          "url": "https://movie.douban.com/subject/36011202/?from=playing_poster"
         },
         {
           "rank": 2,
           "title": "悲惨世界",
           "author": "",
-          "heat": "2.",
-          "url": "https://movie.douban.com/subject/36778103"
+          "heat": "8.3",
+          "url": "https://movie.douban.com/subject/36778103/?from=playing_poster"
         },
         {
           "rank": 3,
           "title": "泥面人",
           "author": "",
-          "heat": "3.",
-          "url": "https://movie.douban.com/subject/37154591"
+          "heat": "7.6",
+          "url": "https://movie.douban.com/subject/37154591/?from=playing_poster"
         },
         {
           "rank": 4,
-          "title": "戴高乐之战：淬炼时代",
+          "title": "戴高乐之战：...",
           "author": "",
-          "heat": "4.",
-          "url": "https://movie.douban.com/subject/35524329"
+          "heat": "7.7",
+          "url": "https://movie.douban.com/subject/35524329/?from=playing_poster"
         },
         {
           "rank": 5,
           "title": "沧海琴声",
           "author": "",
-          "heat": "5.",
-          "url": "https://movie.douban.com/subject/36575404"
+          "heat": "8.0",
+          "url": "https://movie.douban.com/subject/36575404/?from=playing_poster"
         },
         {
           "rank": 6,
-          "title": "目击者约瑟芬",
+          "title": "目击者约瑟芬...",
           "author": "",
-          "heat": "6.",
-          "url": "https://movie.douban.com/subject/36963105"
+          "heat": "8.3",
+          "url": "https://movie.douban.com/subject/36963105/?from=playing_poster"
         },
         {
           "rank": 7,
           "title": "偷偷藏不住",
           "author": "",
-          "heat": "7.",
-          "url": "https://movie.douban.com/subject/37452950"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/37452950/?from=playing_poster"
         },
         {
           "rank": 8,
           "title": "编个丈夫",
           "author": "",
-          "heat": "8.",
-          "url": "https://movie.douban.com/subject/36618556"
+          "heat": "7.4",
+          "url": "https://movie.douban.com/subject/36618556/?from=playing_poster"
         },
         {
           "rank": 9,
-          "title": "王俊凯“当·潮汐漫溢”演唱会",
+          "title": "王俊凯“当·...",
           "author": "",
-          "heat": "9.",
-          "url": "https://movie.douban.com/subject/39049133"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/39049133/?from=playing_poster"
         },
         {
           "rank": 10,
-          "title": "西游记之真假美猴王",
+          "title": "西游记之真假...",
           "author": "",
-          "heat": "10.",
-          "url": "https://movie.douban.com/subject/35496649"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/35496649/?from=playing_poster"
         },
         {
           "rank": 11,
-          "title": "饥饿游戏：收获日出",
+          "title": "饥饿游戏：收...",
           "author": "",
-          "heat": "11.",
-          "url": "https://movie.douban.com/subject/36915988"
+          "heat": "6.3",
+          "url": "https://movie.douban.com/subject/36915988/?from=playing_poster"
         },
         {
           "rank": 12,
           "title": "金哲",
           "author": "",
-          "heat": "12.",
-          "url": "https://movie.douban.com/subject/39031675"
+          "heat": "8.1",
+          "url": "https://movie.douban.com/subject/39031675/?from=playing_poster"
         },
         {
           "rank": 13,
-          "title": "请不走的门神",
+          "title": "请不走的门神...",
           "author": "",
-          "heat": "13.",
-          "url": "https://movie.douban.com/subject/35115882"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/35115882/?from=playing_poster"
         },
         {
           "rank": 14,
-          "title": "珠穆朗玛：云中彼岸",
+          "title": "珠穆朗玛：云...",
           "author": "",
-          "heat": "14.",
-          "url": "https://movie.douban.com/subject/37822528"
+          "heat": "8.6",
+          "url": "https://movie.douban.com/subject/37822528/?from=playing_poster"
         },
         {
           "rank": 15,
           "title": "魔法秘境",
           "author": "",
-          "heat": "15.",
-          "url": "https://movie.douban.com/subject/37503053"
+          "heat": "6.9",
+          "url": "https://movie.douban.com/subject/37503053/?from=playing_poster"
         },
         {
           "rank": 16,
           "title": "蛛楼",
           "author": "",
-          "heat": "16.",
-          "url": "https://movie.douban.com/subject/36886420"
+          "heat": "6.4",
+          "url": "https://movie.douban.com/subject/36886420/?from=playing_poster"
         },
         {
           "rank": 17,
           "title": "余生有你",
           "author": "",
-          "heat": "17.",
-          "url": "https://movie.douban.com/subject/33384223"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/33384223/?from=playing_poster"
         },
         {
           "rank": 18,
-          "title": "什么意思夫妇",
+          "title": "什么意思夫妇...",
           "author": "",
-          "heat": "18.",
-          "url": "https://movie.douban.com/subject/37667015"
+          "heat": "6.3",
+          "url": "https://movie.douban.com/subject/37667015/?from=playing_poster"
         },
         {
           "rank": 19,
           "title": "奥德赛",
           "author": "",
-          "heat": "19.",
-          "url": "https://movie.douban.com/subject/36808876"
+          "heat": "8.6",
+          "url": "https://movie.douban.com/subject/36808876/?from=playing_poster"
         },
         {
           "rank": 20,
           "title": "雨季诗章",
           "author": "",
-          "heat": "20.",
-          "url": "https://movie.douban.com/subject/38934586"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/38934586/?from=playing_poster"
         },
         {
           "rank": 21,
-          "title": "喜欢了你一整个青春",
+          "title": "喜欢了你一整...",
           "author": "",
-          "heat": "21.",
-          "url": "https://movie.douban.com/subject/36494168"
+          "heat": "6.8",
+          "url": "https://movie.douban.com/subject/36494168/?from=playing_poster"
         },
         {
           "rank": 22,
-          "title": "生化危机：爆发夜",
+          "title": "生化危机：爆...",
           "author": "",
-          "heat": "22.",
-          "url": "https://movie.douban.com/subject/37068446"
+          "heat": "7.3",
+          "url": "https://movie.douban.com/subject/37068446/?from=playing_poster"
         },
         {
           "rank": 23,
           "title": "指尖谋杀",
           "author": "",
-          "heat": "23.",
-          "url": "https://movie.douban.com/subject/37028707"
+          "heat": "6.5",
+          "url": "https://movie.douban.com/subject/37028707/?from=playing_poster"
         },
         {
           "rank": 24,
-          "title": "灰耳朵也是勇士",
+          "title": "灰耳朵也是勇...",
           "author": "",
-          "heat": "24.",
-          "url": "https://movie.douban.com/subject/38905091"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/38905091/?from=playing_poster"
         },
         {
           "rank": 25,
-          "title": "时间里的爱人",
+          "title": "时间里的爱人...",
           "author": "",
-          "heat": "25.",
-          "url": "https://movie.douban.com/subject/36313679"
+          "heat": "6.4",
+          "url": "https://movie.douban.com/subject/36313679/?from=playing_poster"
         },
         {
           "rank": 26,
           "title": "痴迷",
           "author": "",
-          "heat": "26.",
-          "url": "https://movie.douban.com/subject/37450627"
+          "heat": "7.6",
+          "url": "https://movie.douban.com/subject/37450627/?from=playing_poster"
         },
         {
           "rank": 27,
-          "title": "神探之痕迹‎",
+          "title": "神探之痕迹‎...",
           "author": "",
-          "heat": "27.",
-          "url": "https://movie.douban.com/subject/37247814"
+          "heat": "6.6",
+          "url": "https://movie.douban.com/subject/37247814/?from=playing_poster"
         },
         {
           "rank": 28,
           "title": "生日快乐",
           "author": "",
-          "heat": "28.",
-          "url": "https://movie.douban.com/subject/37322586"
+          "heat": "8.9",
+          "url": "https://movie.douban.com/subject/37322586/?from=playing_poster"
         },
         {
           "rank": 29,
-          "title": "心迷宫之三重罪",
+          "title": "心迷宫之三重...",
           "author": "",
-          "heat": "29.",
-          "url": "https://movie.douban.com/subject/37295792"
+          "heat": "5.9",
+          "url": "https://movie.douban.com/subject/37295792/?from=playing_poster"
         },
         {
           "rank": 30,
           "title": "蔓延",
           "author": "",
-          "heat": "30.",
-          "url": "https://movie.douban.com/subject/36596828"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/36596828/?from=playing_poster"
         },
         {
           "rank": 31,
           "title": "试探",
           "author": "",
-          "heat": "31.",
-          "url": "https://movie.douban.com/subject/35068655"
+          "heat": "4.8",
+          "url": "https://movie.douban.com/subject/35068655/?from=playing_poster"
         },
         {
           "rank": 32,
           "title": "后室",
           "author": "",
-          "heat": "32.",
-          "url": "https://movie.douban.com/subject/36235977"
+          "heat": "6.6",
+          "url": "https://movie.douban.com/subject/36235977/?from=playing_poster"
         },
         {
           "rank": 33,
-          "title": "七犬特攻·沙漠惊天",
+          "title": "七犬特攻·沙...",
           "author": "",
-          "heat": "33.",
-          "url": "https://movie.douban.com/subject/37247440"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/37247440/?from=playing_poster"
         },
         {
           "rank": 34,
           "title": "海上钢琴师",
           "author": "",
-          "heat": "34.",
-          "url": "https://movie.douban.com/subject/1292001"
+          "heat": "9.3",
+          "url": "https://movie.douban.com/subject/1292001/?from=playing_poster"
         },
         {
           "rank": 35,
           "title": "红衣新娘",
           "author": "",
-          "heat": "35.",
-          "url": "https://movie.douban.com/subject/37407445"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/37407445/?from=playing_poster"
         },
         {
           "rank": 36,
-          "title": "爷爷奶奶那些事",
+          "title": "爷爷奶奶那些...",
           "author": "",
-          "heat": "36.",
-          "url": "https://movie.douban.com/subject/36154923"
+          "heat": "8.3",
+          "url": "https://movie.douban.com/subject/36154923/?from=playing_poster"
         },
         {
           "rank": 37,
           "title": "突破腊子口",
           "author": "",
-          "heat": "37.",
-          "url": "https://movie.douban.com/subject/37407417"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/37407417/?from=playing_poster"
         },
         {
           "rank": 38,
           "title": "戴帽子的猫",
           "author": "",
-          "heat": "38.",
-          "url": "https://movie.douban.com/subject/23774856"
+          "heat": "7.4",
+          "url": "https://movie.douban.com/subject/23774856/?from=playing_poster"
         },
         {
           "rank": 39,
-          "title": "马兰花开的声音",
+          "title": "马兰花开的声...",
           "author": "",
-          "heat": "39.",
-          "url": "https://movie.douban.com/subject/37297313"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/37297313/?from=playing_poster"
         },
         {
           "rank": 40,
-          "title": "小羊肖恩3：怪兽来袭",
+          "title": "小羊肖恩3：...",
           "author": "",
-          "heat": "40.",
-          "url": "https://movie.douban.com/subject/37344902"
+          "heat": "8.1",
+          "url": "https://movie.douban.com/subject/37344902/?from=playing_poster"
         },
         {
           "rank": 41,
           "title": "黑楼凶魂",
           "author": "",
-          "heat": "41.",
-          "url": "https://movie.douban.com/subject/39020568"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/39020568/?from=playing_poster"
         },
         {
           "rank": 42,
-          "title": "何处是我朋友的家",
+          "title": "何处是我朋友...",
           "author": "",
-          "heat": "42.",
-          "url": "https://movie.douban.com/subject/1301897"
+          "heat": "9.0",
+          "url": "https://movie.douban.com/subject/1301897/?from=playing_poster"
         },
         {
           "rank": 43,
           "title": "顾炎武",
           "author": "",
-          "heat": "43.",
-          "url": "https://movie.douban.com/subject/37505711"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/37505711/?from=playing_poster"
         },
         {
           "rank": 44,
-          "title": "杀死比尔：血色全传",
+          "title": "杀死比尔：血...",
           "author": "",
-          "heat": "44.",
-          "url": "https://movie.douban.com/subject/10756537"
+          "heat": "8.7",
+          "url": "https://movie.douban.com/subject/10756537/?from=playing_poster"
         },
         {
           "rank": 45,
           "title": "牺牲",
           "author": "",
-          "heat": "45.",
-          "url": "https://movie.douban.com/subject/1294531"
+          "heat": "8.5",
+          "url": "https://movie.douban.com/subject/1294531/?from=playing_poster"
         },
         {
           "rank": 46,
           "title": "脸庞，村庄",
           "author": "",
-          "heat": "46.",
-          "url": "https://movie.douban.com/subject/26764928"
+          "heat": "9.1",
+          "url": "https://movie.douban.com/subject/26764928/?from=playing_poster"
         },
         {
           "rank": 47,
-          "title": "我的身后是祖国",
+          "title": "我的身后是祖...",
           "author": "",
-          "heat": "47.",
-          "url": "https://movie.douban.com/subject/38230962"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/38230962/?from=playing_poster"
         },
         {
           "rank": 48,
           "title": "太太万岁",
           "author": "",
-          "heat": "48.",
-          "url": "https://movie.douban.com/subject/1421673"
+          "heat": "8.4",
+          "url": "https://movie.douban.com/subject/1421673/?from=playing_poster"
         },
         {
           "rank": 49,
           "title": "清气满乾坤",
           "author": "",
-          "heat": "49.",
-          "url": "https://movie.douban.com/subject/36171702"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/36171702/?from=playing_poster"
         },
         {
           "rank": 50,
           "title": "手捧繁星",
           "author": "",
-          "heat": "50.",
-          "url": "https://movie.douban.com/subject/37659649"
+          "heat": "",
+          "url": "https://movie.douban.com/subject/37659649/?from=playing_poster"
         }
       ],
       "error": null,
       "item_count": 50,
-      "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:45"
+      "source_used": "original",
+      "update_time": "2026-12-17 09:55:52"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2012,357 +535,357 @@
           "rank": 1,
           "title": "云初令",
           "author": "",
-          "heat": "1.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/37069655/"
         },
         {
           "rank": 2,
           "title": "第二个信号",
           "author": "",
-          "heat": "9",
+          "heat": "9.2",
           "url": "https://movie.douban.com/subject/34607563/"
         },
         {
           "rank": 3,
           "title": "我合成了全世界",
           "author": "",
-          "heat": "8",
+          "heat": "8.6",
           "url": "https://movie.douban.com/subject/38931443/"
         },
         {
           "rank": 4,
           "title": "卿本红尘却相宜",
           "author": "",
-          "heat": "8",
+          "heat": "8.2",
           "url": "https://movie.douban.com/subject/39029614/"
         },
         {
           "rank": 5,
           "title": "梦响年代",
           "author": "",
-          "heat": "8",
+          "heat": "8.9",
           "url": "https://movie.douban.com/subject/36924132/"
         },
         {
           "rank": 6,
           "title": "此刻的生活",
           "author": "",
-          "heat": "6.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/36449466/"
         },
         {
           "rank": 7,
           "title": "两京十五日",
           "author": "",
-          "heat": "6",
+          "heat": "6.5",
           "url": "https://movie.douban.com/subject/35235320/"
         },
         {
           "rank": 8,
           "title": "疾风劲草",
           "author": "",
-          "heat": "8.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/37463990/"
         },
         {
           "rank": 9,
           "title": "喜人奇妙夜3",
           "author": "",
-          "heat": "9.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/38645712/"
         },
         {
           "rank": 10,
           "title": "现在就出发 第四季",
           "author": "",
-          "heat": "8",
+          "heat": "8.0",
           "url": "https://movie.douban.com/subject/37816990/"
         },
         {
           "rank": 11,
           "title": "后会友期",
           "author": "",
-          "heat": "8",
+          "heat": "8.7",
           "url": "https://movie.douban.com/subject/37100984/"
         },
         {
           "rank": 12,
           "title": "多喜一家人",
           "author": "",
-          "heat": "5",
+          "heat": "5.5",
           "url": "https://movie.douban.com/subject/36155994/"
         },
         {
           "rank": 13,
           "title": "新聊斋",
           "author": "",
-          "heat": "13.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/36678425/"
         },
         {
           "rank": 14,
           "title": "信号",
           "author": "",
-          "heat": "9",
+          "heat": "9.1",
           "url": "https://movie.douban.com/subject/26310143/"
         },
         {
           "rank": 15,
           "title": "我的有罪之人",
           "author": "",
-          "heat": "8",
+          "heat": "8.4",
           "url": "https://movie.douban.com/subject/37806882/"
         },
         {
           "rank": 16,
           "title": "今天是太阳雨",
           "author": "",
-          "heat": "7",
+          "heat": "7.9",
           "url": "https://movie.douban.com/subject/36689621/"
         },
         {
           "rank": 17,
           "title": "小城良方",
           "author": "",
-          "heat": "8",
+          "heat": "8.1",
           "url": "https://movie.douban.com/subject/36675942/"
         },
         {
           "rank": 18,
           "title": "火场追凶",
           "author": "",
-          "heat": "18.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/36779981/"
         },
         {
           "rank": 19,
           "title": "不为人知的故事",
           "author": "",
-          "heat": "6",
+          "heat": "6.7",
           "url": "https://movie.douban.com/subject/27296651/"
         },
         {
           "rank": 20,
           "title": "伟大的长征",
           "author": "",
-          "heat": "8",
+          "heat": "8.8",
           "url": "https://movie.douban.com/subject/36155236/"
         },
         {
           "rank": 21,
           "title": "蒸蒸日上",
           "author": "",
-          "heat": "7",
+          "heat": "7.9",
           "url": "https://movie.douban.com/subject/37296949/"
         },
         {
           "rank": 22,
           "title": "伦敦只有谋杀",
           "author": "",
-          "heat": "8",
+          "heat": "8.1",
           "url": "https://movie.douban.com/subject/37809855/"
         },
         {
           "rank": 23,
           "title": "百日谎言",
           "author": "",
-          "heat": "8",
+          "heat": "8.0",
           "url": "https://movie.douban.com/subject/37069670/"
         },
         {
           "rank": 24,
           "title": "洛基 第二季",
           "author": "",
-          "heat": "9",
+          "heat": "9.0",
           "url": "https://movie.douban.com/subject/35244032/"
         },
         {
           "rank": 25,
           "title": "凡人修仙传 年番4",
           "author": "",
-          "heat": "7",
+          "heat": "7.7",
           "url": "https://movie.douban.com/subject/37457082/"
         },
         {
           "rank": 26,
           "title": "幻视任务",
           "author": "",
-          "heat": "8",
+          "heat": "8.5",
           "url": "https://movie.douban.com/subject/36137784/"
         },
         {
           "rank": 27,
           "title": "古乐风华录",
           "author": "",
-          "heat": "27.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/35235327/"
         },
         {
           "rank": 28,
           "title": "库比蒂诺 第一季",
           "author": "",
-          "heat": "8",
+          "heat": "8.6",
           "url": "https://movie.douban.com/subject/37017952/"
         },
         {
           "rank": 29,
           "title": "我们的蓝调时光",
           "author": "",
-          "heat": "7",
+          "heat": "7.5",
           "url": "https://movie.douban.com/subject/36217872/"
         },
         {
           "rank": 30,
           "title": "青春共体 第一季",
           "author": "",
-          "heat": "7",
+          "heat": "7.5",
           "url": "https://movie.douban.com/subject/30145677/"
         },
         {
           "rank": 31,
           "title": "广州风云",
           "author": "",
-          "heat": "31.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/35391076/"
         },
         {
           "rank": 32,
           "title": "午夜规则",
           "author": "",
-          "heat": "7",
+          "heat": "7.3",
           "url": "https://movie.douban.com/subject/39018014/"
         },
         {
           "rank": 33,
           "title": "代考风暴",
           "author": "",
-          "heat": "7",
+          "heat": "7.6",
           "url": "https://movie.douban.com/subject/37441663/"
         },
         {
           "rank": 34,
           "title": "绝望写手 第五季",
           "author": "",
-          "heat": "9",
+          "heat": "9.7",
           "url": "https://movie.douban.com/subject/37370438/"
         },
         {
           "rank": 35,
           "title": "大明王朝1566",
           "author": "",
-          "heat": "9",
+          "heat": "9.8",
           "url": "https://movie.douban.com/subject/2210001/"
         },
         {
           "rank": 36,
           "title": "宝珠",
           "author": "",
-          "heat": "6",
+          "heat": "6.7",
           "url": "https://movie.douban.com/subject/38356260/"
         },
         {
           "rank": 37,
           "title": "扯淡电影史",
           "author": "",
-          "heat": "8",
+          "heat": "8.4",
           "url": "https://movie.douban.com/subject/38422419/"
         },
         {
           "rank": 38,
           "title": "余红旧事",
           "author": "",
-          "heat": "7",
+          "heat": "7.8",
           "url": "https://movie.douban.com/subject/37560173/"
         },
         {
           "rank": 39,
           "title": "先出发再说",
           "author": "",
-          "heat": "39.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/39093441/"
         },
         {
           "rank": 40,
           "title": "兰香如故",
           "author": "",
-          "heat": "7",
+          "heat": "7.6",
           "url": "https://movie.douban.com/subject/36449295/"
         },
         {
           "rank": 41,
           "title": "翠鸟谋杀案",
           "author": "",
-          "heat": "8",
+          "heat": "8.3",
           "url": "https://movie.douban.com/subject/37218278/"
         },
         {
           "rank": 42,
           "title": "十万狂花入梦来",
           "author": "",
-          "heat": "42.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/36977822/"
         },
         {
           "rank": 43,
           "title": "Doctor X：白色黑手党时代",
           "author": "",
-          "heat": "7",
+          "heat": "7.9",
           "url": "https://movie.douban.com/subject/37235560/"
         },
         {
           "rank": 44,
           "title": "现在不是出轨的问题",
           "author": "",
-          "heat": "8",
+          "heat": "8.7",
           "url": "https://movie.douban.com/subject/37501131/"
         },
         {
           "rank": 45,
           "title": "请再好好活1次",
           "author": "",
-          "heat": "45.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/37561649/"
         },
         {
           "rank": 46,
           "title": "无声的回响",
           "author": "",
-          "heat": "7",
+          "heat": "7.1",
           "url": "https://movie.douban.com/subject/36618936/"
         },
         {
           "rank": 47,
           "title": "低智商犯罪",
           "author": "",
-          "heat": "8",
+          "heat": "8.2",
           "url": "https://movie.douban.com/subject/35517044/"
         },
         {
           "rank": 48,
           "title": "愚者之夜",
           "author": "",
-          "heat": "7",
+          "heat": "7.4",
           "url": "https://movie.douban.com/subject/37813694/"
         },
         {
           "rank": 49,
           "title": "嫁金钗",
           "author": "",
-          "heat": "6",
+          "heat": "6.7",
           "url": "https://movie.douban.com/subject/37191789/"
         },
         {
           "rank": 50,
           "title": "警是个大佬",
           "author": "",
-          "heat": "50.",
+          "heat": "",
           "url": "https://movie.douban.com/subject/38394537/"
         }
       ],
       "error": null,
       "item_count": 50,
-      "source_used": "tophub",
-      "update_time": "2026-12-17 09:50:48"
+      "source_used": "original",
+      "update_time": "2026-12-17 09:55:55"
     }
   }
 }
