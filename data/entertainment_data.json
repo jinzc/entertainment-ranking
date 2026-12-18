@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-18 23:50:36",
+  "update_time": "2026-12-18 23:55:50",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:38"
+      "update_time": "2026-12-18 23:55:52"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -508,7 +508,7 @@
       "error": null,
       "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:40"
+      "update_time": "2026-12-18 23:55:55"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -654,7 +654,7 @@
       "error": null,
       "item_count": 19,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:42"
+      "update_time": "2026-12-18 23:55:57"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -737,7 +737,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:44"
+      "update_time": "2026-12-18 23:55:59"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -820,7 +820,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:47"
+      "update_time": "2026-12-18 23:56:01"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1183,7 +1183,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:49"
+      "update_time": "2026-12-18 23:56:03"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1546,7 +1546,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:51"
+      "update_time": "2026-12-18 23:56:05"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1629,7 +1629,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:53"
+      "update_time": "2026-12-18 23:56:07"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1857,142 +1857,142 @@
         },
         {
           "rank": 32,
-          "title": "疾速追杀",
+          "title": "循环街区",
           "author": "",
           "heat": "32.",
-          "url": "https://movie.douban.com/subject/25798131"
+          "url": "https://movie.douban.com/subject/36098322"
         },
         {
           "rank": 33,
-          "title": "试探",
+          "title": "疾速追杀",
           "author": "",
           "heat": "33.",
-          "url": "https://movie.douban.com/subject/35068655"
+          "url": "https://movie.douban.com/subject/25798131"
         },
         {
           "rank": 34,
-          "title": "蔓延",
+          "title": "试探",
           "author": "",
           "heat": "34.",
-          "url": "https://movie.douban.com/subject/36596828"
+          "url": "https://movie.douban.com/subject/35068655"
         },
         {
           "rank": 35,
-          "title": "七犬特攻·沙漠惊天",
+          "title": "蔓延",
           "author": "",
           "heat": "35.",
-          "url": "https://movie.douban.com/subject/37247440"
+          "url": "https://movie.douban.com/subject/36596828"
         },
         {
           "rank": 36,
-          "title": "海上钢琴师",
+          "title": "七犬特攻·沙漠惊天",
           "author": "",
           "heat": "36.",
-          "url": "https://movie.douban.com/subject/1292001"
+          "url": "https://movie.douban.com/subject/37247440"
         },
         {
           "rank": 37,
-          "title": "红衣新娘",
+          "title": "海上钢琴师",
           "author": "",
           "heat": "37.",
-          "url": "https://movie.douban.com/subject/37407445"
+          "url": "https://movie.douban.com/subject/1292001"
         },
         {
           "rank": 38,
-          "title": "突破腊子口",
+          "title": "红衣新娘",
           "author": "",
           "heat": "38.",
-          "url": "https://movie.douban.com/subject/37407417"
+          "url": "https://movie.douban.com/subject/37407445"
         },
         {
           "rank": 39,
-          "title": "夫妻一场",
+          "title": "突破腊子口",
           "author": "",
           "heat": "39.",
-          "url": "https://movie.douban.com/subject/37388286"
+          "url": "https://movie.douban.com/subject/37407417"
         },
         {
           "rank": 40,
-          "title": "戴帽子的猫",
+          "title": "夫妻一场",
           "author": "",
           "heat": "40.",
-          "url": "https://movie.douban.com/subject/23774856"
+          "url": "https://movie.douban.com/subject/37388286"
         },
         {
           "rank": 41,
-          "title": "小羊肖恩3：怪兽来袭",
+          "title": "戴帽子的猫",
           "author": "",
           "heat": "41.",
-          "url": "https://movie.douban.com/subject/37344902"
+          "url": "https://movie.douban.com/subject/23774856"
         },
         {
           "rank": 42,
-          "title": "马兰花开的声音",
+          "title": "小羊肖恩3：怪兽来袭",
           "author": "",
           "heat": "42.",
-          "url": "https://movie.douban.com/subject/37297313"
+          "url": "https://movie.douban.com/subject/37344902"
         },
         {
           "rank": 43,
-          "title": "爷爷奶奶那些事",
+          "title": "马兰花开的声音",
           "author": "",
           "heat": "43.",
-          "url": "https://movie.douban.com/subject/36154923"
+          "url": "https://movie.douban.com/subject/37297313"
         },
         {
           "rank": 44,
-          "title": "黑楼凶魂",
+          "title": "爷爷奶奶那些事",
           "author": "",
           "heat": "44.",
-          "url": "https://movie.douban.com/subject/39020568"
+          "url": "https://movie.douban.com/subject/36154923"
         },
         {
           "rank": 45,
-          "title": "乌龙镇",
+          "title": "黑楼凶魂",
           "author": "",
           "heat": "45.",
-          "url": "https://movie.douban.com/subject/36754344"
+          "url": "https://movie.douban.com/subject/39020568"
         },
         {
           "rank": 46,
-          "title": "罗小黑战记",
+          "title": "乌龙镇",
           "author": "",
           "heat": "46.",
-          "url": "https://movie.douban.com/subject/26709258"
+          "url": "https://movie.douban.com/subject/36754344"
         },
         {
           "rank": 47,
-          "title": "杀死比尔：血色全传",
+          "title": "罗小黑战记",
           "author": "",
           "heat": "47.",
-          "url": "https://movie.douban.com/subject/10756537"
+          "url": "https://movie.douban.com/subject/26709258"
         },
         {
           "rank": 48,
-          "title": "顾炎武",
+          "title": "杀死比尔：血色全传",
           "author": "",
           "heat": "48.",
-          "url": "https://movie.douban.com/subject/37505711"
+          "url": "https://movie.douban.com/subject/10756537"
         },
         {
           "rank": 49,
-          "title": "脸庞，村庄",
+          "title": "顾炎武",
           "author": "",
           "heat": "49.",
-          "url": "https://movie.douban.com/subject/26764928"
+          "url": "https://movie.douban.com/subject/37505711"
         },
         {
           "rank": 50,
-          "title": "何处是我朋友的家",
+          "title": "脸庞，村庄",
           "author": "",
           "heat": "50.",
-          "url": "https://movie.douban.com/subject/1301897"
+          "url": "https://movie.douban.com/subject/26764928"
         }
       ],
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:55"
+      "update_time": "2026-12-18 23:56:09"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2355,7 +2355,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-18 23:50:57"
+      "update_time": "2026-12-18 23:56:11"
     }
   }
 }
