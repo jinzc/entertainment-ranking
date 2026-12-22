@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-23 06:00:52",
+  "update_time": "2026-12-23 06:05:33",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:00:56"
+      "update_time": "2026-12-23 06:05:36"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:00:59"
+      "update_time": "2026-12-23 06:05:38"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -523,11 +523,152 @@
       "category": "抖音",
       "icon": "⭐",
       "color": "#F59E0B",
-      "items": [],
-      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
-      "item_count": 0,
+      "items": [
+        {
+          "rank": 1,
+          "title": "#2026高光时刻 #抖音精选 如果幸运 会在路上遇见你～",
+          "author": "小田",
+          "heat": "17171920次播放",
+          "url": "https://www.douyin.com/video/7721648482746892133"
+        },
+        {
+          "rank": 2,
+          "title": "🌹 #星光大赏",
+          "author": "宛妲Vanda",
+          "heat": "14691554次播放",
+          "url": "https://www.douyin.com/video/7721288136936536418"
+        },
+        {
+          "rank": 3,
+          "title": "#吴克群 #2026生活自有篇章 #2026年度总结 #请记得我 #为你做不可能的事",
+          "author": "吴克群",
+          "heat": "13272940次播放",
+          "url": "https://www.douyin.com/video/7721420422475451747"
+        },
+        {
+          "rank": 4,
+          "title": "把浪漫藏进漫天飞雪里，和喜欢的人一起看雪#雪景 #庐山电影周 #第七届庐山国际爱情电影周 #庐山相信爱",
+          "author": "Christy钟丽缇",
+          "heat": "12697348次播放",
+          "url": "https://www.douyin.com/video/7721259820380402358"
+        },
+        {
+          "rank": 5,
+          "title": "叮铃铃🔔喜夜机车小分队出动#喜人奇妙夜 #喜人奇妙夜3",
+          "author": "宋雨琦_i-dle",
+          "heat": "9458036次播放",
+          "url": "https://www.douyin.com/video/7721546663211645306"
+        },
+        {
+          "rank": 6,
+          "title": "我的21岁",
+          "author": "张馨予",
+          "heat": "8946026次播放",
+          "url": "https://www.douyin.com/video/7721629841897056635"
+        },
+        {
+          "rank": 7,
+          "title": "“🐑🐑🐑”",
+          "author": "丁禹兮",
+          "heat": "8415710次播放",
+          "url": "https://www.douyin.com/video/7721697472791909449"
+        },
+        {
+          "rank": 8,
+          "title": "难得出太阳.心情都不一样了哈.来.起势😎#久违的太阳终于出来了 #起势舞",
+          "author": "刘冠麟",
+          "heat": "7926399次播放",
+          "url": "https://www.douyin.com/video/7721624712853371257"
+        },
+        {
+          "rank": 9,
+          "title": "Christmas actually! 😂🎄💃🏻",
+          "author": "劉嘉玲（+0）",
+          "heat": "7550395次播放",
+          "url": "https://www.douyin.com/video/7721435261859842043"
+        },
+        {
+          "rank": 10,
+          "title": "圣诞快到了，跟我一起浅跳一下？ #我活在我的任天堂 #人生不过游戏一场 #邓紫棋 #邓紫棋新歌任天堂 #任天堂",
+          "author": "GEM鄧紫棋",
+          "heat": "7294496次播放",
+          "url": "https://www.douyin.com/video/7721295610985270692"
+        },
+        {
+          "rank": 11,
+          "title": "远程品鉴",
+          "author": "杨颖angelababy",
+          "heat": "6628380次播放",
+          "url": "https://www.douyin.com/video/7721732315924648420"
+        },
+        {
+          "rank": 12,
+          "title": "#我的天呐 ‼️",
+          "author": "孙千",
+          "heat": "6188512次播放",
+          "url": "https://www.douyin.com/video/7717153672484679525"
+        },
+        {
+          "rank": 13,
+          "title": "茉莉 在？！～#手势舞 #茉莉 #徐崴罗 #少年感秋冬ootd #ootd手势舞",
+          "author": "徐崴罗",
+          "heat": "5487200次播放",
+          "url": "https://www.douyin.com/video/7715737055754827748"
+        },
+        {
+          "rank": 14,
+          "title": "每一个此刻都有意义❤️#我的追剧日志 #抖音精选追剧日志",
+          "author": "唐嫣",
+          "heat": "5049944次播放",
+          "url": "https://www.douyin.com/video/7721680214221402618"
+        },
+        {
+          "rank": 15,
+          "title": "说你呢，给我顺顺顺发发发～ok ？#说出你的跨年愿望吧 #抖音热点记忆2026",
+          "author": "杨超越",
+          "heat": "4609925次播放",
+          "url": "https://www.douyin.com/video/7721657659012054258"
+        },
+        {
+          "rank": 16,
+          "title": "同一件衣服#李心艾 #蜕变成功",
+          "author": "李心艾",
+          "heat": "4524508次播放",
+          "url": "https://www.douyin.com/video/7720996265236001451"
+        },
+        {
+          "rank": 17,
+          "title": "👉👆👇👈#Elido摇",
+          "author": "李小璐",
+          "heat": "4384139次播放",
+          "url": "https://www.douyin.com/video/7721351158547172623"
+        },
+        {
+          "rank": 18,
+          "title": "我们太倔强#一眼万年 #吉他弹唱 #韩昊霖",
+          "author": "韩昊霖Finn",
+          "heat": "4032340次播放",
+          "url": "https://www.douyin.com/video/7721392141968370545"
+        },
+        {
+          "rank": 19,
+          "title": "#王二妮 二妮和阿宝终于一起合拍视频了，大家准备好过年了吗？#阿宝 #张灯结彩 #过年气氛提前搞起来了 #星动营业中",
+          "author": "王二妮工作室",
+          "heat": "4022276次播放",
+          "url": "https://www.douyin.com/video/7720923579504687587"
+        },
+        {
+          "rank": 20,
+          "title": "给大家整个魔术！祝大家心想事橙！嘿嘿(´∀｀)σ#魔法 #星动营业中 #抖抖好生活 #魔术",
+          "author": "卢昱晓",
+          "heat": "3810815次播放",
+          "url": "https://www.douyin.com/video/7720068183130971859"
+        }
+      ],
+      "error": null,
+      "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:01:22"
+      "update_time": "2026-12-23 06:05:40"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -610,7 +751,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:01:26"
+      "update_time": "2026-12-23 06:05:42"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -693,7 +834,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:01:30"
+      "update_time": "2026-12-23 06:05:44"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1056,7 +1197,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:01:34"
+      "update_time": "2026-12-23 06:05:46"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1419,7 +1560,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:01:38"
+      "update_time": "2026-12-23 06:05:49"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1502,7 +1643,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:01:40"
+      "update_time": "2026-12-23 06:05:51"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1865,7 +2006,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:01:44"
+      "update_time": "2026-12-23 06:05:53"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2228,7 +2369,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-23 06:01:49"
+      "update_time": "2026-12-23 06:05:55"
     }
   }
 }
