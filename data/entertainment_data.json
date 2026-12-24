@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-24 14:55:28",
+  "update_time": "2026-12-24 15:00:57",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:30"
+      "update_time": "2026-12-24 15:01:13"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:32"
+      "update_time": "2026-12-24 15:01:19"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -523,152 +523,11 @@
       "category": "抖音",
       "icon": "⭐",
       "color": "#F59E0B",
-      "items": [
-        {
-          "rank": 1,
-          "title": "一会见👋",
-          "author": "孙千",
-          "heat": "10017525次播放",
-          "url": "https://www.douyin.com/video/7722091868355446115"
-        },
-        {
-          "rank": 2,
-          "title": "当 MJ 遇上 MJ （谁帮我发给MTY ！#抖音玩法合伙人计划 #抖舞玩法模范生 #mejalo #热点趋势策划人",
-          "author": "张萌",
-          "heat": "9063749次播放",
-          "url": "https://www.douyin.com/video/7722371932972638053"
-        },
-        {
-          "rank": 3,
-          "title": "不对，你和我好像是一个班的。😳#就好像你曾在我隔壁的班级",
-          "author": "徐可",
-          "heat": "8396929次播放",
-          "url": "https://www.douyin.com/video/7722352348177849193"
-        },
-        {
-          "rank": 4,
-          "title": "粉发单发一下😏#2026高光时刻",
-          "author": "孟子义",
-          "heat": "7807083次播放",
-          "url": "https://www.douyin.com/video/7722378902794427721"
-        },
-        {
-          "rank": 5,
-          "title": "#游客照",
-          "author": "杨幂",
-          "heat": "7634061次播放",
-          "url": "https://www.douyin.com/video/7722065879563222257"
-        },
-        {
-          "rank": 6,
-          "title": "二龙湖园区开工了！ #二龙湖村暖花开4",
-          "author": "二龙湖浩哥",
-          "heat": "6723248次播放",
-          "url": "https://www.douyin.com/video/7722343882238935545"
-        },
-        {
-          "rank": 7,
-          "title": "没有一个人看过我演的戏吗QWQ #宗峰岩 #王甜心 #致歉一切 #天涯明月刀 #天龙八部",
-          "author": "宗峰岩",
-          "heat": "6637959次播放",
-          "url": "https://www.douyin.com/video/7722370991199964454"
-        },
-        {
-          "rank": 8,
-          "title": "就好像你曾在我隔壁的班级@关晓彤 #关晓彤 #就好像你曾在我隔壁的班级 #热点趋势策划人 #抖音精选",
-          "author": "关晓彤工作室",
-          "heat": "6575195次播放",
-          "url": "https://www.douyin.com/video/7722337788260563107"
-        },
-        {
-          "rank": 9,
-          "title": "把浪漫藏进漫天飞雪里，和喜欢的人一起看雪#雪景 #庐山电影周 #第七届庐山国际爱情电影周 #庐山相信爱",
-          "author": "Christy钟丽缇",
-          "heat": "6416544次播放",
-          "url": "https://www.douyin.com/video/7721259820380402358"
-        },
-        {
-          "rank": 10,
-          "title": "#2026高光时刻 #抖音精选 如果幸运 会在路上遇见你～",
-          "author": "小田",
-          "heat": "5648115次播放",
-          "url": "https://www.douyin.com/video/7721648482746892133"
-        },
-        {
-          "rank": 11,
-          "title": "看！#日落",
-          "author": "张婧仪",
-          "heat": "4676133次播放",
-          "url": "https://www.douyin.com/video/7722057894321092581"
-        },
-        {
-          "rank": 12,
-          "title": "#王二妮 二妮和阿宝终于一起合拍视频了，大家准备好过年了吗？#阿宝 #张灯结彩 #过年气氛提前搞起来了 #星动营业中",
-          "author": "王二妮工作室",
-          "heat": "4644221次播放",
-          "url": "https://www.douyin.com/video/7720923579504687587"
-        },
-        {
-          "rank": 13,
-          "title": "#传承中国功夫传统文化",
-          "author": "曹荣",
-          "heat": "4375235次播放",
-          "url": "https://www.douyin.com/video/7722009617203471217"
-        },
-        {
-          "rank": 14,
-          "title": "40+大叔 进组倒计时之一日食谱 #男演员日常 #一日食谱",
-          "author": "戴向宇DAI",
-          "heat": "4196005次播放",
-          "url": "https://www.douyin.com/video/7722334521743428864"
-        },
-        {
-          "rank": 15,
-          "title": "🌸 我的剧组小小日常#vlog #vlog我的一天#sk2神仙水",
-          "author": "王子璇",
-          "heat": "3844644次播放",
-          "url": "https://www.douyin.com/video/7715638159769794553"
-        },
-        {
-          "rank": 16,
-          "title": "市场调研一下",
-          "author": "贾旭明",
-          "heat": "3828758次播放",
-          "url": "https://www.douyin.com/video/7722365607543429065"
-        },
-        {
-          "rank": 17,
-          "title": "远程品鉴",
-          "author": "杨颖angelababy",
-          "heat": "3515331次播放",
-          "url": "https://www.douyin.com/video/7721732315924648420"
-        },
-        {
-          "rank": 18,
-          "title": "给大家整个魔术！祝大家心想事橙！嘿嘿(´∀｀)σ#魔法 #星动营业中 #抖抖好生活 #魔术",
-          "author": "卢昱晓",
-          "heat": "3412240次播放",
-          "url": "https://www.douyin.com/video/7720068183130971859"
-        },
-        {
-          "rank": 19,
-          "title": "蓝牙已配对，今晚#新聊斋 见～📺 #抖音精选追剧日志",
-          "author": "孙凡清lareina",
-          "heat": "3391895次播放",
-          "url": "https://www.douyin.com/video/7722426112399472502"
-        },
-        {
-          "rank": 20,
-          "title": "我又勇敢的生存下来了，哎嘿！ #记录真实生活#独居日记#夫妻#中年男人",
-          "author": "高鑫",
-          "heat": "3341812次播放",
-          "url": "https://www.douyin.com/video/7722390913086950706"
-        }
-      ],
-      "error": null,
-      "item_count": 20,
+      "items": [],
+      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:34"
+      "update_time": "2026-12-24 15:01:41"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -751,7 +610,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:36"
+      "update_time": "2026-12-24 15:01:44"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -834,7 +693,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:38"
+      "update_time": "2026-12-24 15:01:47"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1197,7 +1056,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:40"
+      "update_time": "2026-12-24 15:01:51"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1560,7 +1419,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:42"
+      "update_time": "2026-12-24 15:01:56"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1643,7 +1502,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:44"
+      "update_time": "2026-12-24 15:01:58"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -2006,7 +1865,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:47"
+      "update_time": "2026-12-24 15:02:03"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2369,7 +2228,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 14:55:49"
+      "update_time": "2026-12-24 15:02:07"
     }
   }
 }
