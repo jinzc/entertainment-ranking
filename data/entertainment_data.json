@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-24 08:00:54",
+  "update_time": "2026-12-24 08:05:37",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 08:01:11"
+      "update_time": "2026-12-24 08:05:39"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-24 08:01:28"
+      "update_time": "2026-12-24 08:05:41"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -668,7 +668,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-24 08:01:34"
+      "update_time": "2026-12-24 08:05:43"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -751,7 +751,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 08:01:36"
+      "update_time": "2026-12-24 08:05:45"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -759,11 +759,82 @@
       "category": "百度",
       "icon": "📺",
       "color": "#3B82F6",
-      "items": [],
-      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
-      "item_count": 0,
+      "items": [
+        {
+          "rank": 1,
+          "title": "九门",
+          "author": "",
+          "heat": "1.",
+          "url": "https://www.baidu.com/s?wd=%E4%B9%9D%E9%97%A8"
+        },
+        {
+          "rank": 2,
+          "title": "非份之罪",
+          "author": "",
+          "heat": "2.",
+          "url": "https://www.baidu.com/s?wd=%E9%9D%9E%E4%BB%BD%E4%B9%8B%E7%BD%AA"
+        },
+        {
+          "rank": 3,
+          "title": "这一秒过火",
+          "author": "",
+          "heat": "3.",
+          "url": "https://www.baidu.com/s?wd=%E8%BF%99%E4%B8%80%E7%A7%92%E8%BF%87%E7%81%AB"
+        },
+        {
+          "rank": 4,
+          "title": "百花杀",
+          "author": "",
+          "heat": "4.",
+          "url": "https://www.baidu.com/s?wd=%E7%99%BE%E8%8A%B1%E6%9D%80"
+        },
+        {
+          "rank": 5,
+          "title": "天才，女友",
+          "author": "",
+          "heat": "5.",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%A9%E6%89%8D%EF%BC%8C%E5%A5%B3%E5%8F%8B"
+        },
+        {
+          "rank": 6,
+          "title": "御廷谣",
+          "author": "",
+          "heat": "6.",
+          "url": "https://www.baidu.com/s?wd=%E5%BE%A1%E5%BB%B7%E8%B0%A3"
+        },
+        {
+          "rank": 7,
+          "title": "小芳",
+          "author": "",
+          "heat": "7.",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E8%8A%B3"
+        },
+        {
+          "rank": 8,
+          "title": "雀骨",
+          "author": "",
+          "heat": "8.",
+          "url": "https://www.baidu.com/s?wd=%E9%9B%80%E9%AA%A8"
+        },
+        {
+          "rank": 9,
+          "title": "悬案",
+          "author": "",
+          "heat": "9.",
+          "url": "https://www.baidu.com/s?wd=%E6%82%AC%E6%A1%88"
+        },
+        {
+          "rank": 10,
+          "title": "人鱼",
+          "author": "",
+          "heat": "10.",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E9%B1%BC"
+        }
+      ],
+      "error": null,
+      "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 08:02:00"
+      "update_time": "2026-12-24 08:05:47"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -771,11 +842,362 @@
       "category": "哔哩哔哩",
       "icon": "📽️",
       "color": "#EC4899",
-      "items": [],
-      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
-      "item_count": 0,
+      "items": [
+        {
+          "rank": 1,
+          "title": "根本没有这样的复联😭【复联5平行宇宙】",
+          "author": "",
+          "heat": "340.2万",
+          "url": "https://www.bilibili.com/video/av117828569138103/"
+        },
+        {
+          "rank": 2,
+          "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
+          "author": "",
+          "heat": "107.2万",
+          "url": "https://www.bilibili.com/video/av117820012627716/"
+        },
+        {
+          "rank": 3,
+          "title": "追不上风的男人",
+          "author": "",
+          "heat": "154.0万",
+          "url": "https://www.bilibili.com/video/av117823770726545/"
+        },
+        {
+          "rank": 4,
+          "title": "当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】",
+          "author": "",
+          "heat": "223.2万",
+          "url": "https://www.bilibili.com/video/av117824072719635/"
+        },
+        {
+          "rank": 5,
+          "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
+          "author": "",
+          "heat": "245.5万",
+          "url": "https://www.bilibili.com/video/av117815499621915/"
+        },
+        {
+          "rank": 6,
+          "title": "我妈结婚那天【AI全民制作人】",
+          "author": "",
+          "heat": "158.2万",
+          "url": "https://www.bilibili.com/video/av117824911574014/"
+        },
+        {
+          "rank": 7,
+          "title": "《反向入侵》第一集",
+          "author": "",
+          "heat": "102.3万",
+          "url": "https://www.bilibili.com/video/av117830263507645/"
+        },
+        {
+          "rank": 8,
+          "title": "日族人和夜族人（续集）【AI全民制作人】",
+          "author": "",
+          "heat": "68.9万",
+          "url": "https://www.bilibili.com/video/av117822344663122/"
+        },
+        {
+          "rank": 9,
+          "title": "如果异种病毒入侵世界，十二星座决定你的专属变身 第一期 （中）",
+          "author": "",
+          "heat": "144.1万",
+          "url": "https://www.bilibili.com/video/av117829542157053/"
+        },
+        {
+          "rank": 10,
+          "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
+          "author": "",
+          "heat": "94.0万",
+          "url": "https://www.bilibili.com/video/av117834659141182/"
+        },
+        {
+          "rank": 11,
+          "title": "【复联5】做实验一定要做好防护！！！【假如...死侍拯救了复联5?】",
+          "author": "",
+          "heat": "86.4万",
+          "url": "https://www.bilibili.com/video/av117817496047849/"
+        },
+        {
+          "rank": 12,
+          "title": "[女友皆反派]与我的邪恶boss女友们同居!其实只是我单纯的喜欢公主切！",
+          "author": "",
+          "heat": "42.5万",
+          "url": "https://www.bilibili.com/video/av117825062575558/"
+        },
+        {
+          "rank": 13,
+          "title": "《复联6》泄露！《复联5》真该出个导剪版！",
+          "author": "",
+          "heat": "131.8万",
+          "url": "https://www.bilibili.com/video/av117823703621241/"
+        },
+        {
+          "rank": 14,
+          "title": "毁灭博士处决复联",
+          "author": "",
+          "heat": "109.7万",
+          "url": "https://www.bilibili.com/video/av117821807859803/"
+        },
+        {
+          "rank": 15,
+          "title": "《锻刀大赛》4次断刀！献祭流杀疯了 卡丁车锻造成吉思汗之剑",
+          "author": "",
+          "heat": "90.8万",
+          "url": "https://www.bilibili.com/video/av117824508989557/"
+        },
+        {
+          "rank": 16,
+          "title": "2026国产烂片爆笑盘点，第十届金菊花颁奖典礼强势来袭！",
+          "author": "",
+          "heat": "90.0万",
+          "url": "https://www.bilibili.com/video/av117823401755817/"
+        },
+        {
+          "rank": 17,
+          "title": "你并不是孤军奋战，彼得 【AI全民制作人】",
+          "author": "",
+          "heat": "266.1万",
+          "url": "https://www.bilibili.com/video/av117815717730594/"
+        },
+        {
+          "rank": 18,
+          "title": "复联校园末日求生之旅大全集（备好饮料零食一起看电影！）【AI全民制作人】",
+          "author": "",
+          "heat": "207.8万",
+          "url": "https://www.bilibili.com/video/av117811103932279/"
+        },
+        {
+          "rank": 19,
+          "title": "3小时搞定8分钟，让AI完全独立完成，这部西游动画短片，当GPT6.3碰上Kling 4.5 Preview，会发生什么呢？【AI全民制作人】",
+          "author": "",
+          "heat": "86.7万",
+          "url": "https://www.bilibili.com/video/av117811657579004/"
+        },
+        {
+          "rank": 20,
+          "title": "【邪修润魂子】第一章 终：道爷回来了！【AI全民制作人】",
+          "author": "",
+          "heat": "61.0万",
+          "url": "https://www.bilibili.com/video/av117823787500857/"
+        },
+        {
+          "rank": 21,
+          "title": "《CLANNAD》如果渚还在，汐的平安夜会是什么样？【AI全民制作人】",
+          "author": "",
+          "heat": "34.7万",
+          "url": "https://www.bilibili.com/video/av117823821054779/"
+        },
+        {
+          "rank": 22,
+          "title": "你 到 底 在 为 谁 等 待",
+          "author": "",
+          "heat": "78.9万",
+          "url": "https://www.bilibili.com/video/av117807110951368/"
+        },
+        {
+          "rank": 23,
+          "title": "告白【AI整活放映厅】",
+          "author": "",
+          "heat": "32.5万",
+          "url": "https://www.bilibili.com/video/av117823384854465/"
+        },
+        {
+          "rank": 24,
+          "title": "有时候，是人赋予了物品意义。",
+          "author": "",
+          "heat": "62.6万",
+          "url": "https://www.bilibili.com/video/av117805533892701/"
+        },
+        {
+          "rank": 25,
+          "title": "《扎啤者联盟6：斗界》 【AI全民制作人】",
+          "author": "",
+          "heat": "47.1万",
+          "url": "https://www.bilibili.com/video/av117813855454885/"
+        },
+        {
+          "rank": 26,
+          "title": "毁灭博士黑化原因belike:",
+          "author": "",
+          "heat": "76.7万",
+          "url": "https://www.bilibili.com/video/av117821589690496/"
+        },
+        {
+          "rank": 27,
+          "title": "封神级别的跨界演员：本以为是玩票，结果人家是奔着拿影帝来的！",
+          "author": "",
+          "heat": "61.0万",
+          "url": "https://www.bilibili.com/video/av117823284184382/"
+        },
+        {
+          "rank": 28,
+          "title": "“百万英镑：30天之约截止，当众归还百万大钞！”",
+          "author": "",
+          "heat": "82.6万",
+          "url": "https://www.bilibili.com/video/av117823921725336/"
+        },
+        {
+          "rank": 29,
+          "title": "什么脑子能想出这样的剧情？",
+          "author": "",
+          "heat": "38.7万",
+          "url": "https://www.bilibili.com/video/av117817110240633/"
+        },
+        {
+          "rank": 30,
+          "title": "新三国up锐评老三国34：这陈琳比华佗英雄十倍！",
+          "author": "",
+          "heat": "49.1万",
+          "url": "https://www.bilibili.com/video/av117826186708197/"
+        },
+        {
+          "rank": 31,
+          "title": "2026，你会记得什么？",
+          "author": "",
+          "heat": "27.8万",
+          "url": "https://www.bilibili.com/video/av117817965942594/"
+        },
+        {
+          "rank": 32,
+          "title": "感谢大家的支持！",
+          "author": "",
+          "heat": "52.1万",
+          "url": "https://www.bilibili.com/video/av117818368459120/"
+        },
+        {
+          "rank": 33,
+          "title": "当你梦见在商场被丧尸包围【第一人称一镜到底】（胆小慎入）【AI全民制作人】",
+          "author": "",
+          "heat": "236.6万",
+          "url": "https://www.bilibili.com/video/av117796256094333/"
+        },
+        {
+          "rank": 34,
+          "title": "《复联5》16个删减剧情！结局完全不同！蚁人蛋糕暗示什么隐藏剧情？",
+          "author": "",
+          "heat": "55.1万",
+          "url": "https://www.bilibili.com/video/av117821958783806/"
+        },
+        {
+          "rank": 35,
+          "title": "历时多日，甘奶奶家旧房改造圆满收官！",
+          "author": "",
+          "heat": "15.8万",
+          "url": "https://www.bilibili.com/video/av117823049303144/"
+        },
+        {
+          "rank": 36,
+          "title": "在这个世界里，精灵能活一千年，而人类最多只有80年【AI全民制作人】",
+          "author": "",
+          "heat": "52.5万",
+          "url": "https://www.bilibili.com/video/av117818284771049/"
+        },
+        {
+          "rank": 37,
+          "title": "有人在等吗？【AI全民制作人】",
+          "author": "",
+          "heat": "40.5万",
+          "url": "https://www.bilibili.com/video/av117817244457217/"
+        },
+        {
+          "rank": 38,
+          "title": "【全网首发!】一个猜想 颠覆你对复联五的认知！",
+          "author": "",
+          "heat": "173.9万",
+          "url": "https://www.bilibili.com/video/av117807379449608/"
+        },
+        {
+          "rank": 39,
+          "title": "假如《复联5》哨兵和雷神一起对付毁灭博士，结局会怎么样？",
+          "author": "",
+          "heat": "92.7万",
+          "url": "https://www.bilibili.com/video/av117813570182475/"
+        },
+        {
+          "rank": 40,
+          "title": "天生纯阳之体",
+          "author": "",
+          "heat": "133.0万",
+          "url": "https://www.bilibili.com/video/av117823955278177/"
+        },
+        {
+          "rank": 41,
+          "title": "除夕夜为父报仇连捅两人，凶手主动投案自首，法院应如何判罚？26年最敢拍的国产律政剧《心诉》",
+          "author": "",
+          "heat": "62.1万",
+          "url": "https://www.bilibili.com/video/av117823854678201/"
+        },
+        {
+          "rank": 42,
+          "title": "【IGN】电影《塞尔达传说》预告",
+          "author": "",
+          "heat": "51.9万",
+          "url": "https://www.bilibili.com/video/av117830397789206/"
+        },
+        {
+          "rank": 43,
+          "title": "【第四期】神入齐聚一堂",
+          "author": "",
+          "heat": "34.0万",
+          "url": "https://www.bilibili.com/video/av117825448448037/"
+        },
+        {
+          "rank": 44,
+          "title": "不行我也得拍一个",
+          "author": "",
+          "heat": "28.2万",
+          "url": "https://www.bilibili.com/video/av117828300572119/"
+        },
+        {
+          "rank": 45,
+          "title": "杜姆都笑了喵",
+          "author": "",
+          "heat": "49.1万",
+          "url": "https://www.bilibili.com/video/av117817714147783/"
+        },
+        {
+          "rank": 46,
+          "title": "“从始至终贯彻的信念，终将铸就我最闪耀的瞬间！”",
+          "author": "",
+          "heat": "49.4万",
+          "url": "https://www.bilibili.com/video/av117816522965982/"
+        },
+        {
+          "rank": 47,
+          "title": "《只有灭建国一个人的世界》1-7话+后日谈.大合集【AI全民制作人】",
+          "author": "",
+          "heat": "78.9万",
+          "url": "https://www.bilibili.com/video/av117800819563984/"
+        },
+        {
+          "rank": 48,
+          "title": "削皮解压",
+          "author": "",
+          "heat": "48.9万",
+          "url": "https://www.bilibili.com/video/av117826287304804/"
+        },
+        {
+          "rank": 49,
+          "title": "复联5到底多烂？反派史上最差？毁灭博士纯实力到底有多弱？",
+          "author": "",
+          "heat": "49.8万",
+          "url": "https://www.bilibili.com/video/av117824257327259/"
+        },
+        {
+          "rank": 50,
+          "title": "【科学修仙】我的痛苦在你之上！！！【up动画】",
+          "author": "",
+          "heat": "46.0万",
+          "url": "https://www.bilibili.com/video/av117817730997763/"
+        }
+      ],
+      "error": null,
+      "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 08:02:23"
+      "update_time": "2026-12-24 08:05:50"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1138,7 +1560,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 08:02:26"
+      "update_time": "2026-12-24 08:05:52"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1149,72 +1571,79 @@
       "items": [
         {
           "rank": 1,
-          "title": "峡湾 / 谁偷走了我的孩子(港) / 完美家庭风暴(台)",
+          "title": "一切如你所见",
           "author": "",
-          "heat": "8.0",
-          "url": "https://movie.douban.com/subject/37168181/"
+          "heat": "1.",
+          "url": "https://movie.douban.com/subject/38643086/"
         },
         {
           "rank": 2,
-          "title": "可能的爱 / 假如爱有如果(台) / 可能的爱情",
+          "title": "峡湾",
           "author": "",
-          "heat": "8.6",
-          "url": "https://movie.douban.com/subject/36847425/"
+          "heat": "2.",
+          "url": "https://movie.douban.com/subject/37168181/"
         },
         {
           "rank": 3,
-          "title": "疯了！我女友是女性主义者 / 我的疯狂女权女友 / 我那疯狂的女权主义女友",
+          "title": "可能的爱",
           "author": "",
-          "heat": "6.8",
-          "url": "https://movie.douban.com/subject/37824195/"
+          "heat": "3.",
+          "url": "https://movie.douban.com/subject/36847425/"
         },
         {
           "rank": 4,
-          "title": "蚊子杯：最后一役 / 蚊子碗 / The Mosquito Bowl: A Game of Life and Death in World War II",
+          "title": "疯了！我女友是女性主义者",
           "author": "",
-          "heat": "7.3",
-          "url": "https://movie.douban.com/subject/37305697/"
+          "heat": "4.",
+          "url": "https://movie.douban.com/subject/37824195/"
         },
         {
           "rank": 5,
-          "title": "童话继姐妹 / 继姐妹 / 童话继姊妹",
+          "title": "蚊子杯：最后一役",
           "author": "",
-          "heat": "7.7",
-          "url": "https://movie.douban.com/subject/37383586/"
+          "heat": "5.",
+          "url": "https://movie.douban.com/subject/37305697/"
         },
         {
           "rank": 6,
-          "title": "黑球 / 禁恋黑名单(港) / The Black Ball",
+          "title": "童话继姐妹",
           "author": "",
-          "heat": "8.7",
-          "url": "https://movie.douban.com/subject/37215318/"
+          "heat": "6.",
+          "url": "https://movie.douban.com/subject/37383586/"
         },
         {
           "rank": 7,
-          "title": "故土 / 冷战离歌(港) / 祖国",
+          "title": "黑球",
           "author": "",
-          "heat": "7.6",
-          "url": "https://movie.douban.com/subject/37487816/"
+          "heat": "7.",
+          "url": "https://movie.douban.com/subject/37215318/"
         },
         {
           "rank": 8,
-          "title": "社交清算 / 社群清算(台) / 社交网络2",
+          "title": "故土",
           "author": "",
-          "heat": "6.4",
-          "url": "https://movie.douban.com/subject/36871702/"
+          "heat": "8.",
+          "url": "https://movie.douban.com/subject/37487816/"
         },
         {
           "rank": 9,
-          "title": "欢迎来龙餐馆 / Once Upon a Time in the Middle East",
+          "title": "社交清算",
           "author": "",
-          "heat": "8.7",
+          "heat": "9.",
+          "url": "https://movie.douban.com/subject/36871702/"
+        },
+        {
+          "rank": 10,
+          "title": "欢迎来龙餐馆",
+          "author": "",
+          "heat": "10.",
           "url": "https://movie.douban.com/subject/35811064/"
         }
       ],
       "error": null,
-      "item_count": 9,
-      "source_used": "original",
-      "update_time": "2026-12-24 08:02:49"
+      "item_count": 10,
+      "source_used": "tophub",
+      "update_time": "2026-12-24 08:05:54"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -1577,7 +2006,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 08:02:52"
+      "update_time": "2026-12-24 08:05:56"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -1940,7 +2369,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 08:02:56"
+      "update_time": "2026-12-24 08:05:59"
     }
   }
 }
