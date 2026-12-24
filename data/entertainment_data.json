@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-24 22:55:31",
+  "update_time": "2026-12-24 23:00:55",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:34"
+      "update_time": "2026-12-24 23:01:00"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:36"
+      "update_time": "2026-12-24 23:01:05"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -668,7 +668,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:38"
+      "update_time": "2026-12-24 23:01:09"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -751,7 +751,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:40"
+      "update_time": "2026-12-24 23:01:13"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -834,7 +834,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:42"
+      "update_time": "2026-12-24 23:01:16"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1197,7 +1197,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:45"
+      "update_time": "2026-12-24 23:01:19"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1560,7 +1560,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:47"
+      "update_time": "2026-12-24 23:01:23"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1571,79 +1571,72 @@
       "items": [
         {
           "rank": 1,
-          "title": "一切如你所见",
+          "title": "峡湾 / 谁偷走了我的孩子(港) / 完美家庭风暴(台)",
           "author": "",
-          "heat": "1.",
-          "url": "https://movie.douban.com/subject/38643086/"
-        },
-        {
-          "rank": 2,
-          "title": "峡湾",
-          "author": "",
-          "heat": "2.",
+          "heat": "8.0",
           "url": "https://movie.douban.com/subject/37168181/"
         },
         {
-          "rank": 3,
-          "title": "可能的爱",
+          "rank": 2,
+          "title": "可能的爱 / 假如爱有如果(台) / 可能的爱情",
           "author": "",
-          "heat": "3.",
+          "heat": "8.6",
           "url": "https://movie.douban.com/subject/36847425/"
         },
         {
-          "rank": 4,
-          "title": "疯了！我女友是女性主义者",
+          "rank": 3,
+          "title": "疯了！我女友是女性主义者 / 我的疯狂女权女友 / 我那疯狂的女权主义女友",
           "author": "",
-          "heat": "4.",
+          "heat": "6.8",
           "url": "https://movie.douban.com/subject/37824195/"
         },
         {
-          "rank": 5,
-          "title": "蚊子杯：最后一役",
+          "rank": 4,
+          "title": "蚊子杯：最后一役 / 蚊子碗 / The Mosquito Bowl: A Game of Life and Death in World War II",
           "author": "",
-          "heat": "5.",
+          "heat": "7.3",
           "url": "https://movie.douban.com/subject/37305697/"
         },
         {
-          "rank": 6,
-          "title": "童话继姐妹",
+          "rank": 5,
+          "title": "童话继姐妹 / 继姐妹 / 童话继姊妹",
           "author": "",
-          "heat": "6.",
+          "heat": "7.7",
           "url": "https://movie.douban.com/subject/37383586/"
         },
         {
-          "rank": 7,
-          "title": "黑球",
+          "rank": 6,
+          "title": "黑球 / 禁恋黑名单(港) / The Black Ball",
           "author": "",
-          "heat": "7.",
+          "heat": "8.7",
           "url": "https://movie.douban.com/subject/37215318/"
         },
         {
-          "rank": 8,
-          "title": "故土",
+          "rank": 7,
+          "title": "故土 / 冷战离歌(港) / 祖国",
           "author": "",
-          "heat": "8.",
+          "heat": "7.6",
           "url": "https://movie.douban.com/subject/37487816/"
         },
         {
-          "rank": 9,
-          "title": "社交清算",
+          "rank": 8,
+          "title": "社交清算 / 社群清算(台) / 社交网络2",
           "author": "",
-          "heat": "9.",
+          "heat": "6.4",
           "url": "https://movie.douban.com/subject/36871702/"
         },
         {
-          "rank": 10,
-          "title": "欢迎来龙餐馆",
+          "rank": 9,
+          "title": "欢迎来龙餐馆 / Once Upon a Time in the Middle East",
           "author": "",
-          "heat": "10.",
+          "heat": "8.7",
           "url": "https://movie.douban.com/subject/35811064/"
         }
       ],
       "error": null,
-      "item_count": 10,
-      "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:49"
+      "item_count": 9,
+      "source_used": "original",
+      "update_time": "2026-12-24 23:01:47"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -2006,7 +1999,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:51"
+      "update_time": "2026-12-24 23:01:50"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2369,7 +2362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 22:55:53"
+      "update_time": "2026-12-24 23:01:53"
     }
   }
 }
