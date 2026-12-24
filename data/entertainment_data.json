@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-24 12:55:34",
+  "update_time": "2026-12-24 13:00:55",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:36"
+      "update_time": "2026-12-24 13:00:59"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -370,152 +370,11 @@
       "category": "抖音",
       "icon": "🎵",
       "color": "#F59E0B",
-      "items": [
-        {
-          "rank": 1,
-          "title": "这位美丽的女士你知不知道她是杨幂啊#杨幂 #山西大同 #游客照 #找好心人拍照找到了杨幂 素材来源：@雪曦cc",
-          "author": "娱圈蒸有料",
-          "heat": "6176750次播放",
-          "url": "https://www.douyin.com/video/7722373532633566500"
-        },
-        {
-          "rank": 2,
-          "title": "你知道你的舌头有多脏吗 #舌头 #长知识",
-          "author": "科普菌",
-          "heat": "5955289次播放",
-          "url": "https://www.douyin.com/video/7722428502238137642"
-        },
-        {
-          "rank": 3,
-          "title": "相当于用中文字正腔圆铿锵有力地说了一句“神马”#爱情公寓3 #鬼灭之刃 #关谷神奇 #鹅滴神片",
-          "author": "星星情报处",
-          "heat": "4824615次播放",
-          "url": "https://www.douyin.com/video/7722096461367282979"
-        },
-        {
-          "rank": 4,
-          "title": "根管治疗一探究竟！",
-          "author": "小深科普",
-          "heat": "4786834次播放",
-          "url": "https://www.douyin.com/video/7722133482595536168"
-        },
-        {
-          "rank": 5,
-          "title": "不知道你喜欢啥，所以我都准备了！爱你体现在每一个细节里！#黄轩新剧送刘浩存一兜口红 #美顺与长生 #黄轩 #刘浩存",
-          "author": "小柒来了",
-          "heat": "4503184次播放",
-          "url": "https://www.douyin.com/video/7722393681906519350"
-        },
-        {
-          "rank": 6,
-          "title": "这特么是李白？？？？？？ #喜人奇妙夜 #喜人奇妙夜3 #趣多多新年礼盒 #鬼畜",
-          "author": "董润祺",
-          "heat": "4028260次播放",
-          "url": "https://www.douyin.com/video/7720176145651469606"
-        },
-        {
-          "rank": 7,
-          "title": "日本百姓饭都快吃不起了，高市却再次豪掷35亿美元援乌 #俄乌冲突 #日本 #上抖音精选零基础看懂全球 #抖音精选APP",
-          "author": "今械解",
-          "heat": "3959680次播放",
-          "url": "https://www.douyin.com/video/7722058110713564467"
-        },
-        {
-          "rank": 8,
-          "title": "20个放在哪一方都是多的吧 #汤圆 #南北方差异 #饮食 #内容过于真实",
-          "author": "一起赵静子",
-          "heat": "3760044次播放",
-          "url": "https://www.douyin.com/video/7722407535369637174"
-        },
-        {
-          "rank": 9,
-          "title": "上学时最害怕的老师类型 全片由即梦AI制作 #即梦AI创作者成长计划 #抖音AI创作者大赛 #AI创作浪潮计划 #高中#学生时代（灵感来源：@七橙汁 ）",
-          "author": "土豆大王",
-          "heat": "3690316次播放",
-          "url": "https://www.douyin.com/video/7722389759636622618"
-        },
-        {
-          "rank": 10,
-          "title": "这届大学生完全赶上了大后果#贵州 #大学生 #期末考试 #万万没想到 #学校",
-          "author": "灵光闪闪",
-          "heat": "3414923次播放",
-          "url": "https://www.douyin.com/video/7722352145781017907"
-        },
-        {
-          "rank": 11,
-          "title": "人教人教不会，事教人一次就会！#街头随拍，城市一角 #危险行为请勿模仿",
-          "author": "淡看浮生",
-          "heat": "3414738次播放",
-          "url": "https://www.douyin.com/video/7722083747335665600"
-        },
-        {
-          "rank": 12,
-          "title": "晚上遇到会站着的狗，千万要离得远远的 #原创动画 #ai漫剧 #民间故事 #ai创作者浪潮计划",
-          "author": "陌燃影视",
-          "heat": "3412245次播放",
-          "url": "https://www.douyin.com/video/7722069319986761000"
-        },
-        {
-          "rank": 13,
-          "title": "教员怎么会有如此富有前瞻性的思想！（来源@41NY #毛选 #认知 #社会百态 #思想 #人生哲理",
-          "author": "明星前线娱乐",
-          "heat": "3210031次播放",
-          "url": "https://www.douyin.com/video/7722308916315628456"
-        },
-        {
-          "rank": 14,
-          "title": "偶遇文轩滑雪（二编：滑雪是博主每年都会去的，和后面事情没关系！刚好这周有空，希望不过多关注情感话题，也祝女孩们生活越来越好追星顺利！@never&ever）#追星 #宋亚轩 #刘耀文 #文轩 #缘分",
-          "author": "追娱大明星",
-          "heat": "3169714次播放",
-          "url": "https://www.douyin.com/video/7722355015590907174"
-        },
-        {
-          "rank": 15,
-          "title": "如果没人教你常识，那你后来懂得的一切都是踩坑换来的 #常识 #生活 #取暖神器 #打工生活",
-          "author": "智能科颜社",
-          "heat": "3104259次播放",
-          "url": "https://www.douyin.com/video/7721992422544117002"
-        },
-        {
-          "rank": 16,
-          "title": "全世界最理解杜姆的人出现了 #蚊子 #显卡 #杜姆 #万万想不到",
-          "author": "娱乐鸭",
-          "heat": "3023645次播放",
-          "url": "https://www.douyin.com/video/7722346630543904009"
-        },
-        {
-          "rank": 17,
-          "title": "各个国家的母亲河be like #黄河 #长江 #亚马逊河 #地理",
-          "author": "会火",
-          "heat": "2896164次播放",
-          "url": "https://www.douyin.com/video/7722135770949094707"
-        },
-        {
-          "rank": 18,
-          "title": "周水：出门在外身份都是自己给的，舍不得面子套不着媳妇~ #值得爱 #王安宇 #王玉雯 #搞笑 #影视解说",
-          "author": "大喜tube",
-          "heat": "2799709次播放",
-          "url": "https://www.douyin.com/video/7721669327044250943"
-        },
-        {
-          "rank": 19,
-          "title": "马斯克能不能莫名其妙也给我们发点钱#马斯克 #股票 #spacex #万万没想到",
-          "author": "娱乐放映室",
-          "heat": "2791776次播放",
-          "url": "https://www.douyin.com/video/7722181742395772201"
-        },
-        {
-          "rank": 20,
-          "title": "路边捡的高跟鞋千万别穿啊！万字拆解《粉红色高跟鞋》P1 #韩恐#抖音午夜放映厅#了不起的精讲团#抖音精选影娱年终大赏 #粉红色高跟鞋",
-          "author": "小鱼陪拉片",
-          "heat": "2680132次播放",
-          "url": "https://www.douyin.com/video/7722119323287833910"
-        }
-      ],
-      "error": null,
-      "item_count": 20,
+      "items": [],
+      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:38"
+      "update_time": "2026-12-24 13:01:22"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -523,152 +382,11 @@
       "category": "抖音",
       "icon": "⭐",
       "color": "#F59E0B",
-      "items": [
-        {
-          "rank": 1,
-          "title": "一会见👋",
-          "author": "孙千",
-          "heat": "10017525次播放",
-          "url": "https://www.douyin.com/video/7722091868355446115"
-        },
-        {
-          "rank": 2,
-          "title": "当 MJ 遇上 MJ （谁帮我发给MTY ！#抖音玩法合伙人计划 #抖舞玩法模范生 #mejalo #热点趋势策划人",
-          "author": "张萌",
-          "heat": "9063749次播放",
-          "url": "https://www.douyin.com/video/7722371932972638053"
-        },
-        {
-          "rank": 3,
-          "title": "不对，你和我好像是一个班的。😳#就好像你曾在我隔壁的班级",
-          "author": "徐可",
-          "heat": "8396929次播放",
-          "url": "https://www.douyin.com/video/7722352348177849193"
-        },
-        {
-          "rank": 4,
-          "title": "粉发单发一下😏#2026高光时刻",
-          "author": "孟子义",
-          "heat": "7807083次播放",
-          "url": "https://www.douyin.com/video/7722378902794427721"
-        },
-        {
-          "rank": 5,
-          "title": "#游客照",
-          "author": "杨幂",
-          "heat": "7634061次播放",
-          "url": "https://www.douyin.com/video/7722065879563222257"
-        },
-        {
-          "rank": 6,
-          "title": "二龙湖园区开工了！ #二龙湖村暖花开4",
-          "author": "二龙湖浩哥",
-          "heat": "6723248次播放",
-          "url": "https://www.douyin.com/video/7722343882238935545"
-        },
-        {
-          "rank": 7,
-          "title": "没有一个人看过我演的戏吗QWQ #宗峰岩 #王甜心 #致歉一切 #天涯明月刀 #天龙八部",
-          "author": "宗峰岩",
-          "heat": "6637959次播放",
-          "url": "https://www.douyin.com/video/7722370991199964454"
-        },
-        {
-          "rank": 8,
-          "title": "就好像你曾在我隔壁的班级@关晓彤 #关晓彤 #就好像你曾在我隔壁的班级 #热点趋势策划人 #抖音精选",
-          "author": "关晓彤工作室",
-          "heat": "6575195次播放",
-          "url": "https://www.douyin.com/video/7722337788260563107"
-        },
-        {
-          "rank": 9,
-          "title": "把浪漫藏进漫天飞雪里，和喜欢的人一起看雪#雪景 #庐山电影周 #第七届庐山国际爱情电影周 #庐山相信爱",
-          "author": "Christy钟丽缇",
-          "heat": "6416544次播放",
-          "url": "https://www.douyin.com/video/7721259820380402358"
-        },
-        {
-          "rank": 10,
-          "title": "#2026高光时刻 #抖音精选 如果幸运 会在路上遇见你～",
-          "author": "小田",
-          "heat": "5648115次播放",
-          "url": "https://www.douyin.com/video/7721648482746892133"
-        },
-        {
-          "rank": 11,
-          "title": "看！#日落",
-          "author": "张婧仪",
-          "heat": "4676133次播放",
-          "url": "https://www.douyin.com/video/7722057894321092581"
-        },
-        {
-          "rank": 12,
-          "title": "#王二妮 二妮和阿宝终于一起合拍视频了，大家准备好过年了吗？#阿宝 #张灯结彩 #过年气氛提前搞起来了 #星动营业中",
-          "author": "王二妮工作室",
-          "heat": "4644221次播放",
-          "url": "https://www.douyin.com/video/7720923579504687587"
-        },
-        {
-          "rank": 13,
-          "title": "#传承中国功夫传统文化",
-          "author": "曹荣",
-          "heat": "4375235次播放",
-          "url": "https://www.douyin.com/video/7722009617203471217"
-        },
-        {
-          "rank": 14,
-          "title": "40+大叔 进组倒计时之一日食谱 #男演员日常 #一日食谱",
-          "author": "戴向宇DAI",
-          "heat": "4196005次播放",
-          "url": "https://www.douyin.com/video/7722334521743428864"
-        },
-        {
-          "rank": 15,
-          "title": "🌸 我的剧组小小日常#vlog #vlog我的一天#sk2神仙水",
-          "author": "王子璇",
-          "heat": "3844644次播放",
-          "url": "https://www.douyin.com/video/7715638159769794553"
-        },
-        {
-          "rank": 16,
-          "title": "市场调研一下",
-          "author": "贾旭明",
-          "heat": "3828758次播放",
-          "url": "https://www.douyin.com/video/7722365607543429065"
-        },
-        {
-          "rank": 17,
-          "title": "远程品鉴",
-          "author": "杨颖angelababy",
-          "heat": "3515331次播放",
-          "url": "https://www.douyin.com/video/7721732315924648420"
-        },
-        {
-          "rank": 18,
-          "title": "给大家整个魔术！祝大家心想事橙！嘿嘿(´∀｀)σ#魔法 #星动营业中 #抖抖好生活 #魔术",
-          "author": "卢昱晓",
-          "heat": "3412240次播放",
-          "url": "https://www.douyin.com/video/7720068183130971859"
-        },
-        {
-          "rank": 19,
-          "title": "蓝牙已配对，今晚#新聊斋 见～📺 #抖音精选追剧日志",
-          "author": "孙凡清lareina",
-          "heat": "3391895次播放",
-          "url": "https://www.douyin.com/video/7722426112399472502"
-        },
-        {
-          "rank": 20,
-          "title": "我又勇敢的生存下来了，哎嘿！ #记录真实生活#独居日记#夫妻#中年男人",
-          "author": "高鑫",
-          "heat": "3341812次播放",
-          "url": "https://www.douyin.com/video/7722390913086950706"
-        }
-      ],
-      "error": null,
-      "item_count": 20,
+      "items": [],
+      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:40"
+      "update_time": "2026-12-24 13:01:45"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -751,7 +469,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:42"
+      "update_time": "2026-12-24 13:01:49"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -834,7 +552,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:44"
+      "update_time": "2026-12-24 13:01:52"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1197,7 +915,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:46"
+      "update_time": "2026-12-24 13:01:56"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1560,7 +1278,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:49"
+      "update_time": "2026-12-24 13:02:02"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1643,7 +1361,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:51"
+      "update_time": "2026-12-24 13:02:06"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -2006,7 +1724,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:53"
+      "update_time": "2026-12-24 13:02:10"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2369,7 +2087,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-24 12:55:55"
+      "update_time": "2026-12-24 13:02:13"
     }
   }
 }
