@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-25 09:55:26",
+  "update_time": "2026-12-25 10:01:10",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -7,362 +7,11 @@
       "category": "微博",
       "icon": "🔥",
       "color": "#DC2626",
-      "items": [
-        {
-          "rank": 1,
-          "title": "金晨团队让她不要再提节目了",
-          "author": "",
-          "heat": "1.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E5%9B%A2%E9%98%9F%E8%AE%A9%E5%A5%B9%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8F%90%E8%8A%82%E7%9B%AE%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 2,
-          "title": "王楚然星光大赏邀请函就是午餐肉",
-          "author": "",
-          "heat": "2.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%82%80%E8%AF%B7%E5%87%BD%E5%B0%B1%E6%98%AF%E5%8D%88%E9%A4%90%E8%82%89%23&t=152&Refer=top"
-        },
-        {
-          "rank": 3,
-          "title": "曝金晨和胡夏谈过",
-          "author": "",
-          "heat": "3.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%87%91%E6%99%A8%E5%92%8C%E8%83%A1%E5%A4%8F%E8%B0%88%E8%BF%87%23&t=152&Refer=top"
-        },
-        {
-          "rank": 4,
-          "title": "金晨说现在综艺不如从前纯粹",
-          "author": "",
-          "heat": "4.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E8%AF%B4%E7%8E%B0%E5%9C%A8%E7%BB%BC%E8%89%BA%E4%B8%8D%E5%A6%82%E4%BB%8E%E5%89%8D%E7%BA%AF%E7%B2%B9%23&t=152&Refer=top"
-        },
-        {
-          "rank": 5,
-          "title": "王楚然无妄之灾",
-          "author": "",
-          "heat": "5.",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%97%A0%E5%A6%84%E4%B9%8B%E7%81%BE&t=152&Refer=top"
-        },
-        {
-          "rank": 6,
-          "title": "金晨 午餐肉怎么这么像假的",
-          "author": "",
-          "heat": "6.",
-          "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%20%E5%8D%88%E9%A4%90%E8%82%89%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%83%8F%E5%81%87%E7%9A%84&t=152&Refer=top"
-        },
-        {
-          "rank": 7,
-          "title": "李乃文方回应言论争议",
-          "author": "",
-          "heat": "7.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E4%B9%83%E6%96%87%E6%96%B9%E5%9B%9E%E5%BA%94%E8%A8%80%E8%AE%BA%E4%BA%89%E8%AE%AE%23&t=152&Refer=top"
-        },
-        {
-          "rank": 8,
-          "title": "沈腾马丽听到热巴杨超越名字的反应",
-          "author": "",
-          "heat": "8.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E9%A9%AC%E4%B8%BD%E5%90%AC%E5%88%B0%E7%83%AD%E5%B7%B4%E6%9D%A8%E8%B6%85%E8%B6%8A%E5%90%8D%E5%AD%97%E7%9A%84%E5%8F%8D%E5%BA%94%23&t=152&Refer=top"
-        },
-        {
-          "rank": 9,
-          "title": "易立竞 青稚",
-          "author": "",
-          "heat": "9.",
-          "url": "https://s.weibo.com/weibo?q=%E6%98%93%E7%AB%8B%E7%AB%9E%20%E9%9D%92%E7%A8%9A&t=152&Refer=top"
-        },
-        {
-          "rank": 10,
-          "title": "难怪女明星无论多瘦脸都是饱满的",
-          "author": "",
-          "heat": "10.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%9A%BE%E6%80%AA%E5%A5%B3%E6%98%8E%E6%98%9F%E6%97%A0%E8%AE%BA%E5%A4%9A%E7%98%A6%E8%84%B8%E9%83%BD%E6%98%AF%E9%A5%B1%E6%BB%A1%E7%9A%84%23&t=152&Refer=top"
-        },
-        {
-          "rank": 11,
-          "title": "金靖谈多位艺人",
-          "author": "",
-          "heat": "11.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E9%9D%96%E8%B0%88%E5%A4%9A%E4%BD%8D%E8%89%BA%E4%BA%BA%23&t=152&Refer=top"
-        },
-        {
-          "rank": 12,
-          "title": "张萌不认识王菲",
-          "author": "",
-          "heat": "12.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E4%B8%8D%E8%AE%A4%E8%AF%86%E7%8E%8B%E8%8F%B2%23&t=152&Refer=top"
-        },
-        {
-          "rank": 13,
-          "title": "沈腾听到马丽喊他老头的反应",
-          "author": "",
-          "heat": "13.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E5%90%AC%E5%88%B0%E9%A9%AC%E4%B8%BD%E5%96%8A%E4%BB%96%E8%80%81%E5%A4%B4%E7%9A%84%E5%8F%8D%E5%BA%94%23&t=152&Refer=top"
-        },
-        {
-          "rank": 14,
-          "title": "辛芷蕾认出自己车急喊别刮",
-          "author": "",
-          "heat": "14.",
-          "url": "https://s.weibo.com/weibo?q=%E8%BE%9B%E8%8A%B7%E8%95%BE%E8%AE%A4%E5%87%BA%E8%87%AA%E5%B7%B1%E8%BD%A6%E6%80%A5%E5%96%8A%E5%88%AB%E5%88%AE&t=152&Refer=top"
-        },
-        {
-          "rank": 15,
-          "title": "后会友期",
-          "author": "",
-          "heat": "15.",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F&t=152&Refer=top"
-        },
-        {
-          "rank": 16,
-          "title": "午餐肉是王楚然在现发的代称",
-          "author": "",
-          "heat": "16.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8D%88%E9%A4%90%E8%82%89%E6%98%AF%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%9C%A8%E7%8E%B0%E5%8F%91%E7%9A%84%E4%BB%A3%E7%A7%B0%23&t=152&Refer=top"
-        },
-        {
-          "rank": 17,
-          "title": "张昊玥维权被指闹得难看",
-          "author": "",
-          "heat": "17.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%98%8A%E7%8E%A5%E7%BB%B4%E6%9D%83%E8%A2%AB%E6%8C%87%E9%97%B9%E5%BE%97%E9%9A%BE%E7%9C%8B%23&t=152&Refer=top"
-        },
-        {
-          "rank": 18,
-          "title": "肖战点赞自己获奖内容",
-          "author": "",
-          "heat": "18.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E7%82%B9%E8%B5%9E%E8%87%AA%E5%B7%B1%E8%8E%B7%E5%A5%96%E5%86%85%E5%AE%B9%23&t=152&Refer=top"
-        },
-        {
-          "rank": 19,
-          "title": "赵粤拿柚子叶猛抽自己",
-          "author": "",
-          "heat": "19.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E7%B2%A4%E6%8B%BF%E6%9F%9A%E5%AD%90%E5%8F%B6%E7%8C%9B%E6%8A%BD%E8%87%AA%E5%B7%B1%23&t=152&Refer=top"
-        },
-        {
-          "rank": 20,
-          "title": "江苏卫视跨年第三波阵容",
-          "author": "",
-          "heat": "20.",
-          "url": "https://s.weibo.com/weibo?q=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E7%AC%AC%E4%B8%89%E6%B3%A2%E9%98%B5%E5%AE%B9&t=152&Refer=top"
-        },
-        {
-          "rank": 21,
-          "title": "王楚然午餐肉进行曲",
-          "author": "",
-          "heat": "21.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%8D%88%E9%A4%90%E8%82%89%E8%BF%9B%E8%A1%8C%E6%9B%B2%23&t=152&Refer=top"
-        },
-        {
-          "rank": 22,
-          "title": "金晨直播弹幕",
-          "author": "",
-          "heat": "22.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E7%9B%B4%E6%92%AD%E5%BC%B9%E5%B9%95%23&t=152&Refer=top"
-        },
-        {
-          "rank": 23,
-          "title": "后会友期 文吉儿",
-          "author": "",
-          "heat": "23.",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E6%96%87%E5%90%89%E5%84%BF&t=152&Refer=top"
-        },
-        {
-          "rank": 24,
-          "title": "圣诞",
-          "author": "",
-          "heat": "24.",
-          "url": "https://s.weibo.com/weibo?q=%E5%9C%A3%E8%AF%9E&t=152&Refer=top"
-        },
-        {
-          "rank": 25,
-          "title": "金晨转圈喷好运喷雾",
-          "author": "",
-          "heat": "25.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E8%BD%AC%E5%9C%88%E5%96%B7%E5%A5%BD%E8%BF%90%E5%96%B7%E9%9B%BE%23&t=152&Refer=top"
-        },
-        {
-          "rank": 26,
-          "title": "后会友期大结局提前",
-          "author": "",
-          "heat": "26.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80%E6%8F%90%E5%89%8D%23&t=152&Refer=top"
-        },
-        {
-          "rank": 27,
-          "title": "王一楠搬家光打包都得用600多个袋子",
-          "author": "",
-          "heat": "27.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E6%A5%A0%E6%90%AC%E5%AE%B6%E5%85%89%E6%89%93%E5%8C%85%E9%83%BD%E5%BE%97%E7%94%A8600%E5%A4%9A%E4%B8%AA%E8%A2%8B%E5%AD%90%23&t=152&Refer=top"
-        },
-        {
-          "rank": 28,
-          "title": "白鹿秋衣暴露现代人身份了",
-          "author": "",
-          "heat": "28.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E7%A7%8B%E8%A1%A3%E6%9A%B4%E9%9C%B2%E7%8E%B0%E4%BB%A3%E4%BA%BA%E8%BA%AB%E4%BB%BD%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 29,
-          "title": "辛芷蕾发现节目组用自己车的反应",
-          "author": "",
-          "heat": "29.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%BE%9B%E8%8A%B7%E8%95%BE%E5%8F%91%E7%8E%B0%E8%8A%82%E7%9B%AE%E7%BB%84%E7%94%A8%E8%87%AA%E5%B7%B1%E8%BD%A6%E7%9A%84%E5%8F%8D%E5%BA%94%23&t=152&Refer=top"
-        },
-        {
-          "rank": 30,
-          "title": "郭正亮夸肖战藏海传",
-          "author": "",
-          "heat": "30.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%83%AD%E6%AD%A3%E4%BA%AE%E5%A4%B8%E8%82%96%E6%88%98%E8%97%8F%E6%B5%B7%E4%BC%A0%23&t=152&Refer=top"
-        },
-        {
-          "rank": 31,
-          "title": "白鹿不语只一味跟粉丝告状",
-          "author": "",
-          "heat": "31.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E4%B8%8D%E8%AF%AD%E5%8F%AA%E4%B8%80%E5%91%B3%E8%B7%9F%E7%B2%89%E4%B8%9D%E5%91%8A%E7%8A%B6%23&t=152&Refer=top"
-        },
-        {
-          "rank": 32,
-          "title": "白鹿一看就是在爱里长大的小孩",
-          "author": "",
-          "heat": "32.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E4%B8%80%E7%9C%8B%E5%B0%B1%E6%98%AF%E5%9C%A8%E7%88%B1%E9%87%8C%E9%95%BF%E5%A4%A7%E7%9A%84%E5%B0%8F%E5%AD%A9%23&t=152&Refer=top"
-        },
-        {
-          "rank": 33,
-          "title": "金晨 王楚然",
-          "author": "",
-          "heat": "33.",
-          "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%20%E7%8E%8B%E6%A5%9A%E7%84%B6&t=152&Refer=top"
-        },
-        {
-          "rank": 34,
-          "title": "23岁正是成为天后的年纪",
-          "author": "",
-          "heat": "34.",
-          "url": "https://s.weibo.com/weibo?q=23%E5%B2%81%E6%AD%A3%E6%98%AF%E6%88%90%E4%B8%BA%E5%A4%A9%E5%90%8E%E7%9A%84%E5%B9%B4%E7%BA%AA&t=152&Refer=top"
-        },
-        {
-          "rank": 35,
-          "title": "张元英SBS红毯露脐装",
-          "author": "",
-          "heat": "35.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%85%83%E8%8B%B1SBS%E7%BA%A2%E6%AF%AF%E9%9C%B2%E8%84%90%E8%A3%85%23&t=152&Refer=top"
-        },
-        {
-          "rank": 36,
-          "title": "许飞你媚粉媚成这样有没有天理了",
-          "author": "",
-          "heat": "36.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E4%BD%A0%E5%AA%9A%E7%B2%89%E5%AA%9A%E6%88%90%E8%BF%99%E6%A0%B7%E6%9C%89%E6%B2%A1%E6%9C%89%E5%A4%A9%E7%90%86%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 37,
-          "title": "给阿嬷的情书豆瓣华语第一",
-          "author": "",
-          "heat": "37.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%BB%99%E9%98%BF%E5%AC%B7%E7%9A%84%E6%83%85%E4%B9%A6%E8%B1%86%E7%93%A3%E5%8D%8E%E8%AF%AD%E7%AC%AC%E4%B8%80%23&t=152&Refer=top"
-        },
-        {
-          "rank": 38,
-          "title": "让韩网友感到帅气的中国女演员们",
-          "author": "",
-          "heat": "38.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%AE%A9%E9%9F%A9%E7%BD%91%E5%8F%8B%E6%84%9F%E5%88%B0%E5%B8%85%E6%B0%94%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%BC%94%E5%91%98%E4%BB%AC%23&t=152&Refer=top"
-        },
-        {
-          "rank": 39,
-          "title": "春娘贪心用蚕粉变妖怪",
-          "author": "",
-          "heat": "39.",
-          "url": "https://s.weibo.com/weibo?q=%E6%98%A5%E5%A8%98%E8%B4%AA%E5%BF%83%E7%94%A8%E8%9A%95%E7%B2%89%E5%8F%98%E5%A6%96%E6%80%AA&t=152&Refer=top"
-        },
-        {
-          "rank": 40,
-          "title": "肖战回复了钟楚曦",
-          "author": "",
-          "heat": "40.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%9B%9E%E5%A4%8D%E4%BA%86%E9%92%9F%E6%A5%9A%E6%9B%A6%23&t=152&Refer=top"
-        },
-        {
-          "rank": 41,
-          "title": "现发4怎么能做到这么不体面",
-          "author": "",
-          "heat": "41.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%8F%914%E6%80%8E%E4%B9%88%E8%83%BD%E5%81%9A%E5%88%B0%E8%BF%99%E4%B9%88%E4%B8%8D%E4%BD%93%E9%9D%A2%23&t=152&Refer=top"
-        },
-        {
-          "rank": 42,
-          "title": "网传杨超越董思成跨年一个花车",
-          "author": "",
-          "heat": "42.",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E4%BC%A0%E6%9D%A8%E8%B6%85%E8%B6%8A%E8%91%A3%E6%80%9D%E6%88%90%E8%B7%A8%E5%B9%B4%E4%B8%80%E4%B8%AA%E8%8A%B1%E8%BD%A6%23&t=152&Refer=top"
-        },
-        {
-          "rank": 43,
-          "title": "原来麦琳不只是瘦了会化妆了",
-          "author": "",
-          "heat": "43.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E9%BA%A6%E7%90%B3%E4%B8%8D%E5%8F%AA%E6%98%AF%E7%98%A6%E4%BA%86%E4%BC%9A%E5%8C%96%E5%A6%86%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 44,
-          "title": "肖战的新地广",
-          "author": "",
-          "heat": "44.",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E7%9A%84%E6%96%B0%E5%9C%B0%E5%B9%BF%23&t=152&Refer=top"
-        },
-        {
-          "rank": 45,
-          "title": "厉娜经纪人曾要求记者改掉搞事情",
-          "author": "",
-          "heat": "45.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E7%BB%8F%E7%BA%AA%E4%BA%BA%E6%9B%BE%E8%A6%81%E6%B1%82%E8%AE%B0%E8%80%85%E6%94%B9%E6%8E%89%E6%90%9E%E4%BA%8B%E6%83%85%23&t=152&Refer=top"
-        },
-        {
-          "rank": 46,
-          "title": "金晨回应现发4争议",
-          "author": "",
-          "heat": "46.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E5%9B%9E%E5%BA%94%E7%8E%B0%E5%8F%914%E4%BA%89%E8%AE%AE%23&t=152&Refer=top"
-        },
-        {
-          "rank": 47,
-          "title": "女星穿短裙防走光意识有多强",
-          "author": "",
-          "heat": "47.",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%98%9F%E7%A9%BF%E7%9F%AD%E8%A3%99%E9%98%B2%E8%B5%B0%E5%85%89%E6%84%8F%E8%AF%86%E6%9C%89%E5%A4%9A%E5%BC%BA%23&t=152&Refer=top"
-        },
-        {
-          "rank": 48,
-          "title": "高迪称离婚是被做局了",
-          "author": "",
-          "heat": "48.",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E8%BF%AA%E7%A7%B0%E7%A6%BB%E5%A9%9A%E6%98%AF%E8%A2%AB%E5%81%9A%E5%B1%80%E4%BA%86%23&t=152&Refer=top"
-        },
-        {
-          "rank": 49,
-          "title": "刘宇宁为赢根本不站起来",
-          "author": "",
-          "heat": "49.",
-          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%AE%87%E5%AE%81%E4%B8%BA%E8%B5%A2%E6%A0%B9%E6%9C%AC%E4%B8%8D%E7%AB%99%E8%B5%B7%E6%9D%A5&t=152&Refer=top"
-        },
-        {
-          "rank": 50,
-          "title": "李宇春被辛芷蕾夸得膝盖要抠烂了",
-          "author": "",
-          "heat": "50.",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%AE%87%E6%98%A5%E8%A2%AB%E8%BE%9B%E8%8A%B7%E8%95%BE%E5%A4%B8%E5%BE%97%E8%86%9D%E7%9B%96%E8%A6%81%E6%8A%A0%E7%83%82%E4%BA%86%23&t=152&Refer=top"
-        }
-      ],
-      "error": null,
-      "item_count": 50,
+      "items": [],
+      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:28"
+      "update_time": "2026-12-25 10:01:35"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +164,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:30"
+      "update_time": "2026-12-25 10:01:41"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -668,7 +317,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:32"
+      "update_time": "2026-12-25 10:01:46"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -676,82 +325,11 @@
       "category": "百度",
       "icon": "🎬",
       "color": "#3B82F6",
-      "items": [
-        {
-          "rank": 1,
-          "title": "功夫女足",
-          "author": "",
-          "heat": "1.",
-          "url": "https://www.baidu.com/s?wd=%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3"
-        },
-        {
-          "rank": 2,
-          "title": "欢迎来龙餐馆",
-          "author": "",
-          "heat": "2.",
-          "url": "https://www.baidu.com/s?wd=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86"
-        },
-        {
-          "rank": 3,
-          "title": "蜘蛛侠：崭新之日",
-          "author": "",
-          "heat": "3.",
-          "url": "https://www.baidu.com/s?wd=%E8%9C%98%E8%9B%9B%E4%BE%A0%EF%BC%9A%E5%B4%AD%E6%96%B0%E4%B9%8B%E6%97%A5"
-        },
-        {
-          "rank": 4,
-          "title": "奥德赛",
-          "author": "",
-          "heat": "4.",
-          "url": "https://www.baidu.com/s?wd=%E5%A5%A5%E5%BE%B7%E8%B5%9B"
-        },
-        {
-          "rank": 5,
-          "title": "八仙！",
-          "author": "",
-          "heat": "5.",
-          "url": "https://www.baidu.com/s?wd=%E5%85%AB%E4%BB%99%EF%BC%81"
-        },
-        {
-          "rank": 6,
-          "title": "年会不能停2！",
-          "author": "",
-          "heat": "6.",
-          "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E4%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9C2%EF%BC%81"
-        },
-        {
-          "rank": 7,
-          "title": "逃出绝命街",
-          "author": "",
-          "heat": "7.",
-          "url": "https://www.baidu.com/s?wd=%E9%80%83%E5%87%BA%E7%BB%9D%E5%91%BD%E8%A1%97"
-        },
-        {
-          "rank": 8,
-          "title": "大唐妖探",
-          "author": "",
-          "heat": "8.",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%94%90%E5%A6%96%E6%8E%A2"
-        },
-        {
-          "rank": 9,
-          "title": "去你的岛",
-          "author": "",
-          "heat": "9.",
-          "url": "https://www.baidu.com/s?wd=%E5%8E%BB%E4%BD%A0%E7%9A%84%E5%B2%9B"
-        },
-        {
-          "rank": 10,
-          "title": "想你了",
-          "author": "",
-          "heat": "10.",
-          "url": "https://www.baidu.com/s?wd=%E6%83%B3%E4%BD%A0%E4%BA%86"
-        }
-      ],
-      "error": null,
-      "item_count": 10,
+      "items": [],
+      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:34"
+      "update_time": "2026-12-25 10:02:09"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -834,7 +412,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:37"
+      "update_time": "2026-12-25 10:02:13"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -1197,7 +775,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:39"
+      "update_time": "2026-12-25 10:02:17"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1205,362 +783,11 @@
       "category": "哔哩哔哩",
       "icon": "🎮",
       "color": "#EC4899",
-      "items": [
-        {
-          "rank": 1,
-          "title": "【撒谎合集1】盘点厉娜的谎言，发现她的内核是耻文化！",
-          "author": "",
-          "heat": "85.0万",
-          "url": "https://www.bilibili.com/video/av117829139432867/"
-        },
-        {
-          "rank": 2,
-          "title": "只因一顿能吃5碗米饭3碗面条就被父母送去农村参加变形记",
-          "author": "",
-          "heat": "90.3万",
-          "url": "https://www.bilibili.com/video/av117824508921233/"
-        },
-        {
-          "rank": 3,
-          "title": "阴阳张萌，拥（jing）抱（xia）许飞，请娜娜子独立爬行！",
-          "author": "",
-          "heat": "37.8万",
-          "url": "https://www.bilibili.com/video/av117828770340252/"
-        },
-        {
-          "rank": 4,
-          "title": "今天你生长出美好的部分了吗？一条视频教你如何光芒万丈！",
-          "author": "",
-          "heat": "40.9万",
-          "url": "https://www.bilibili.com/video/av117828736780130/"
-        },
-        {
-          "rank": 5,
-          "title": "26年尾声，我的第一次被娜娜拿下，她不爱我了，事件总结思考",
-          "author": "",
-          "heat": "15.8万",
-          "url": "https://www.bilibili.com/video/av117833954629181/"
-        },
-        {
-          "rank": 6,
-          "title": "文王站队？王子璇问题揭秘！比原片更好看",
-          "author": "",
-          "heat": "30.1万",
-          "url": "https://www.bilibili.com/video/av117830733272626/"
-        },
-        {
-          "rank": 7,
-          "title": "戏里戏外这盘饺子都包不下去了",
-          "author": "",
-          "heat": "97.0万",
-          "url": "https://www.bilibili.com/video/av117817965813572/"
-        },
-        {
-          "rank": 8,
-          "title": "纯稚，欢迎来到情感世界",
-          "author": "",
-          "heat": "30.0万",
-          "url": "https://www.bilibili.com/video/av117817848436954/"
-        },
-        {
-          "rank": 9,
-          "title": "纯稚真心话震撼美味！青稚顶级白描！结冰期白小纯靠过青稚肩膀？【后会友期纯稚】",
-          "author": "",
-          "heat": "16.9万",
-          "url": "https://www.bilibili.com/video/av117831387586189/"
-        },
-        {
-          "rank": 10,
-          "title": "黄霄雲这玩梗也太可爱了扒一个人都不会唱吗",
-          "author": "",
-          "heat": "30.5万",
-          "url": "https://www.bilibili.com/video/av117822797644177/"
-        },
-        {
-          "rank": 11,
-          "title": "狼人厉娜发律师函？你有事嘛？",
-          "author": "",
-          "heat": "9.1万",
-          "url": "https://www.bilibili.com/video/av117841470687629/"
-        },
-        {
-          "rank": 12,
-          "title": "【杨西】他们正在像疯子一样试探KPOP的底线",
-          "author": "",
-          "heat": "32.5万",
-          "url": "https://www.bilibili.com/video/av117795417235183/"
-        },
-        {
-          "rank": 13,
-          "title": "【看❤公寓S4-10-11】笑疯了张伟结巴娘娘腔，欧皓辰我喜欢你~Reaction",
-          "author": "",
-          "heat": "21.8万",
-          "url": "https://www.bilibili.com/video/av117827126166331/"
-        },
-        {
-          "rank": 14,
-          "title": "真的很感谢你们 MAMA",
-          "author": "",
-          "heat": "22.2万",
-          "url": "https://www.bilibili.com/video/av117822512502795/"
-        },
-        {
-          "rank": 15,
-          "title": "re《后会友期》纯稚——【真心话局】：",
-          "author": "",
-          "heat": "10.6万",
-          "url": "https://www.bilibili.com/video/av117834592032259/"
-        },
-        {
-          "rank": 16,
-          "title": "2026年度娱乐盛典，今年的内娱还是一如既往地精彩啊！",
-          "author": "",
-          "heat": "16.9万",
-          "url": "https://www.bilibili.com/video/av117830246732255/"
-        },
-        {
-          "rank": 17,
-          "title": "2026男团年度总结！",
-          "author": "",
-          "heat": "13.3万",
-          "url": "https://www.bilibili.com/video/av117823938494912/"
-        },
-        {
-          "rank": 18,
-          "title": "需要与以往不同的团结 (Drive is...) | TXT (TOMORROW X TOGETHER)",
-          "author": "",
-          "heat": "21.5万",
-          "url": "https://www.bilibili.com/video/av117821992344008/"
-        },
-        {
-          "rank": 19,
-          "title": "网络人物志第280期，文王",
-          "author": "",
-          "heat": "27.5万",
-          "url": "https://www.bilibili.com/video/av117818704004436/"
-        },
-        {
-          "rank": 20,
-          "title": "这才是真正的man",
-          "author": "",
-          "heat": "124.8万",
-          "url": "https://www.bilibili.com/video/av117790233137539/"
-        },
-        {
-          "rank": 21,
-          "title": "狂删327条博文！共沉沦式营销迎来反噬？",
-          "author": "",
-          "heat": "21.7万",
-          "url": "https://www.bilibili.com/video/av117821707196185/"
-        },
-        {
-          "rank": 22,
-          "title": "【登陆少年】《ō、ó、ǒ、ò、o！》EP46 50元的幸福瞬间",
-          "author": "",
-          "heat": "37.9万",
-          "url": "https://www.bilibili.com/video/av117817915540921/"
-        },
-        {
-          "rank": 23,
-          "title": "[Random Play🕹] 用中文猜美食 | TWS",
-          "author": "",
-          "heat": "9.4万",
-          "url": "https://www.bilibili.com/video/av117823066081245/"
-        },
-        {
-          "rank": 24,
-          "title": "被下架的国产传奇相亲，十年前的赛级嘉豪！堂堂登场",
-          "author": "",
-          "heat": "98.3万",
-          "url": "https://www.bilibili.com/video/av117799712333616/"
-        },
-        {
-          "rank": 25,
-          "title": "【吃瓜报告】荣梓杉被刑拘、成毅文盲采访、周震南被曝恋情、谢娜AI营业被打脸……近期内娱吃瓜盘点",
-          "author": "",
-          "heat": "135.5万",
-          "url": "https://www.bilibili.com/video/av117806624479562/"
-        },
-        {
-          "rank": 26,
-          "title": "【小五陪看】喜三第二期（下），我跃跃欲试要让《越冤狱大师》越过《柏林之家》赢第一",
-          "author": "",
-          "heat": "11.5万",
-          "url": "https://www.bilibili.com/video/av117828837443181/"
-        },
-        {
-          "rank": 27,
-          "title": "【98W补档】发言没格局，拉踩所有人凸显自己；水爆白玉兰，下坡路根本走不完!",
-          "author": "",
-          "heat": "10.6万",
-          "url": "https://www.bilibili.com/video/av117829206546190/"
-        },
-        {
-          "rank": 28,
-          "title": "【2026星光大赏】红毯乱战、尴尬领奖、分猪肉奖……乐子好多！",
-          "author": "",
-          "heat": "41.0万",
-          "url": "https://www.bilibili.com/video/av117822613100430/"
-        },
-        {
-          "rank": 29,
-          "title": "【群像补档】整逆反了，那就单独发吧，为什么suk说纯稚必须上节目和好？(禁止搬运)",
-          "author": "",
-          "heat": "15.0万",
-          "url": "https://www.bilibili.com/video/av117823066144816/"
-        },
-        {
-          "rank": 30,
-          "title": "厉娜为何始终前后矛盾左右脑互搏？事事归过于许飞，只会作茧自缚终成空【后会友期深度复盘拆解】",
-          "author": "",
-          "heat": "6.2万",
-          "url": "https://www.bilibili.com/video/av117833484731400/"
-        },
-        {
-          "rank": 31,
-          "title": "【吃瓜】荣梓杉被制片人痛骂！回顾他的黑历史，不只是巨婴…毫无尊重，自私空心男…最好的资源，最差的人品！",
-          "author": "",
-          "heat": "33.7万",
-          "url": "https://www.bilibili.com/video/av117810332178562/"
-        },
-        {
-          "rank": 32,
-          "title": "【后会友期】Reaction19！纯稚回归！“欢迎来到我和根子的农场~”其乐融融的一期！",
-          "author": "",
-          "heat": "7.6万",
-          "url": "https://www.bilibili.com/video/av117836034868181/"
-        },
-        {
-          "rank": 33,
-          "title": "醍醐灌顶!!“释放善意是我忠于本心的选择，如何处置我的真心是别人的修行”",
-          "author": "",
-          "heat": "4.1万",
-          "url": "https://www.bilibili.com/video/av117832662646800/"
-        },
-        {
-          "rank": 34,
-          "title": "完全相反特质的两个人：许飞在告别。厉娜继续生长。承担责任，反思内省，修心改过VS逃避责任，甩锅他人，沉溺受害者叙事势必要拿大结果。后会友期第10期re。",
-          "author": "",
-          "heat": "38.5万",
-          "url": "https://www.bilibili.com/video/av117814325157842/"
-        },
-        {
-          "rank": 35,
-          "title": "【智人大冲浪】无敌肉鸳鸯·夫妻乱斗？",
-          "author": "",
-          "heat": "5.6万",
-          "url": "https://www.bilibili.com/video/av117833434405822/"
-        },
-        {
-          "rank": 36,
-          "title": "嘘! ONEDOOR的房间里来了精灵🤫🪽| Silent Night Silent Room",
-          "author": "",
-          "heat": "3.5万",
-          "url": "https://www.bilibili.com/video/av117827897984452/"
-        },
-        {
-          "rank": 37,
-          "title": "恭喜吴签喜提新狱友，监狱里来了个弟弟",
-          "author": "",
-          "heat": "26.8万",
-          "url": "https://www.bilibili.com/video/av117802061078448/"
-        },
-        {
-          "rank": 38,
-          "title": "网络人物志第141期：负债者联盟",
-          "author": "",
-          "heat": "72.9万",
-          "url": "https://www.bilibili.com/video/av117692807779625/"
-        },
-        {
-          "rank": 39,
-          "title": "第一次看《明侦》reaction S2-《花田醉》醉~怎么会喝醉~美~因为你的...(点赞过万啦)",
-          "author": "",
-          "heat": "36.5万",
-          "url": "https://www.bilibili.com/video/av117817428935818/"
-        },
-        {
-          "rank": 40,
-          "title": "【美依礼芽】圣诞变身！",
-          "author": "",
-          "heat": "4.4万",
-          "url": "https://www.bilibili.com/video/av117840430502371/"
-        },
-        {
-          "rank": 41,
-          "title": "再看隐秘的角落发现原来全是本色演出啊",
-          "author": "",
-          "heat": "121.1万",
-          "url": "https://www.bilibili.com/video/av117799292765975/"
-        },
-        {
-          "rank": 42,
-          "title": "互联网减速带，每次刷到必逐帧欣赏！【神级名场面考古】",
-          "author": "",
-          "heat": "100.6万",
-          "url": "https://www.bilibili.com/video/av117743021982796/"
-        },
-        {
-          "rank": 43,
-          "title": "为侏儒症群体发声，却引来一场巨大的争议（下）",
-          "author": "",
-          "heat": "127.0万",
-          "url": "https://www.bilibili.com/video/av117794746211741/"
-        },
-        {
-          "rank": 44,
-          "title": "2026内娱年度乐子大赏！【年终爆笑名场面盘点】",
-          "author": "",
-          "heat": "41.3万",
-          "url": "https://www.bilibili.com/video/av117806993508673/"
-        },
-        {
-          "rank": 45,
-          "title": "盘点青稚语录：原来不是文盲是文豪啊！！！",
-          "author": "",
-          "heat": "4.7万",
-          "url": "https://www.bilibili.com/video/av117824039291183/"
-        },
-        {
-          "rank": 46,
-          "title": "《喜人 3》问题出在哪里？从《黑枪》《人生交换处》谈起",
-          "author": "",
-          "heat": "6.4万",
-          "url": "https://www.bilibili.com/video/av117834877245570/"
-        },
-        {
-          "rank": 47,
-          "title": "所有人 讨论我吧",
-          "author": "",
-          "heat": "108.7万",
-          "url": "https://www.bilibili.com/video/av117687556578042/"
-        },
-        {
-          "rank": 48,
-          "title": "【后会友期18】许飞工作室告黑？全网最全证据线索提交指南请查收！",
-          "author": "",
-          "heat": "2.1万",
-          "url": "https://www.bilibili.com/video/av117829374314771/"
-        },
-        {
-          "rank": 49,
-          "title": "我在思考，赵露思为什么会变呢？？？",
-          "author": "",
-          "heat": "8.2万",
-          "url": "https://www.bilibili.com/video/av117824592873223/"
-        },
-        {
-          "rank": 50,
-          "title": "穷到打工？全程爆梗！张晚意快下奶了！对抗路姐弟把我笑撅过去了！《先出发再说》",
-          "author": "",
-          "heat": "39.8万",
-          "url": "https://www.bilibili.com/video/av117812630652587/"
-        }
-      ],
-      "error": null,
-      "item_count": 50,
+      "items": [],
+      "error": "tophub请求失败: HTTPSConnectionPool(host='tophub.today', port=443): Read timed out. (read timeout=20)",
+      "item_count": 0,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:41"
+      "update_time": "2026-12-25 10:02:39"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1643,7 +870,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:43"
+      "update_time": "2026-12-25 10:02:42"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -2006,7 +1233,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:45"
+      "update_time": "2026-12-25 10:02:45"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2369,7 +1596,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2026-12-25 09:55:47"
+      "update_time": "2026-12-25 10:02:48"
     }
   }
 }
