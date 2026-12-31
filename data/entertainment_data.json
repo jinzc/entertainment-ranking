@@ -1,5 +1,5 @@
 {
-  "update_time": "2027-01-01 07:20:50",
+  "update_time": "2027-01-01 07:25:25",
   "sources": {
     "weibo_entertainment": {
       "source_key": "weibo_entertainment",
@@ -362,7 +362,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:20:52"
+      "update_time": "2027-01-01 07:25:27"
     },
     "douyin_entertainment": {
       "source_key": "douyin_entertainment",
@@ -515,7 +515,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:20:54"
+      "update_time": "2027-01-01 07:25:29"
     },
     "douyin_star": {
       "source_key": "douyin_star",
@@ -668,7 +668,7 @@
       "error": null,
       "item_count": 20,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:20:56"
+      "update_time": "2027-01-01 07:25:32"
     },
     "baidu_movie": {
       "source_key": "baidu_movie",
@@ -751,7 +751,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:20:58"
+      "update_time": "2027-01-01 07:25:34"
     },
     "baidu_tv": {
       "source_key": "baidu_tv",
@@ -834,7 +834,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:21:00"
+      "update_time": "2027-01-01 07:25:36"
     },
     "bilibili_movie": {
       "source_key": "bilibili_movie",
@@ -847,43 +847,43 @@
           "rank": 1,
           "title": "2026,你会如何描述这一年？",
           "author": "",
-          "heat": "121.5万",
+          "heat": "121.7万",
           "url": "https://www.bilibili.com/video/av117863281069904/"
         },
         {
           "rank": 2,
           "title": "复联5这么拍！影院炸了我都夸它响！",
           "author": "",
-          "heat": "652.0万",
+          "heat": "652.6万",
           "url": "https://www.bilibili.com/video/av117857996245708/"
         },
         {
           "rank": 3,
           "title": "异世界万族风情录-绯角魔族·下【AI全民制作人】",
           "author": "",
-          "heat": "79.7万",
+          "heat": "79.9万",
           "url": "https://www.bilibili.com/video/av117866166753756/"
         },
         {
           "rank": 4,
           "title": "一部温暖又治愈的法国佳作，我们总以为自己看懂了世界，却常常看不清身边最亲近的人",
           "author": "",
-          "heat": "140.5万",
+          "heat": "141.5万",
           "url": "https://www.bilibili.com/video/av117875008341632/"
         },
         {
           "rank": 5,
-          "title": "番外篇：Lucius",
+          "title": "一口气看完貔柴解说的《人民的名义》（这一口气其实也不短）",
           "author": "",
-          "heat": "186.8万",
-          "url": "https://www.bilibili.com/video/av117862828218122/"
+          "heat": "109.3万",
+          "url": "https://www.bilibili.com/video/av117867374710891/"
         },
         {
           "rank": 6,
-          "title": "一口气看完貔柴解说的《人民的名义》（这一口气其实也不短）",
+          "title": "番外篇：Lucius",
           "author": "",
-          "heat": "107.6万",
-          "url": "https://www.bilibili.com/video/av117867374710891/"
+          "heat": "187.0万",
+          "url": "https://www.bilibili.com/video/av117862828218122/"
         },
         {
           "rank": 7,
@@ -903,14 +903,14 @@
           "rank": 9,
           "title": "刘巳道重拍《娑婆诃》：若神明作恶，谁来监督神明？谁来定义善恶？",
           "author": "",
-          "heat": "39.5万",
+          "heat": "39.7万",
           "url": "https://www.bilibili.com/video/av117873716561617/"
         },
         {
           "rank": 10,
           "title": "悬疑神剧，高分完结！两季剧情无缝衔接，10年伏笔回收续写！韩剧《信号》续作《第二个信号》第四期",
           "author": "",
-          "heat": "82.5万",
+          "heat": "82.7万",
           "url": "https://www.bilibili.com/video/av117874790303863/"
         },
         {
@@ -922,170 +922,170 @@
         },
         {
           "rank": 12,
-          "title": "冬季末日1~20集【42分钟超大合集】",
+          "title": "《锻刀大赛》勾魂夺魄死神镰刀！狗哥执刃 真神亲临",
           "author": "",
-          "heat": "57.4万",
-          "url": "https://www.bilibili.com/video/av117861804673563/"
+          "heat": "60.4万",
+          "url": "https://www.bilibili.com/video/av117874521808203/"
         },
         {
           "rank": 13,
-          "title": "《锻刀大赛》勾魂夺魄死神镰刀！狗哥执刃 真神亲临",
+          "title": "冬季末日1~20集【42分钟超大合集】",
           "author": "",
-          "heat": "60.2万",
-          "url": "https://www.bilibili.com/video/av117874521808203/"
+          "heat": "57.5万",
+          "url": "https://www.bilibili.com/video/av117861804673563/"
         },
         {
           "rank": 14,
           "title": "「第一人称」真 · 西游 | 九幽除名 【AI全民制作人】",
           "author": "",
-          "heat": "106.9万",
+          "heat": "107.0万",
           "url": "https://www.bilibili.com/video/av117869471866314/"
         },
         {
           "rank": 15,
-          "title": "【HP剧版】疾风知劲草：牵动人心的主角塑造，层次丰富，细节动人，未来可期",
-          "author": "",
-          "heat": "75.3万",
-          "url": "https://www.bilibili.com/video/av117863264355985/"
-        },
-        {
-          "rank": 16,
           "title": "为了保住第10个U盘，我和同桌给黑板修了座三层立交桥！",
           "author": "",
-          "heat": "123.5万",
+          "heat": "123.7万",
           "url": "https://www.bilibili.com/video/av117868431671655/"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "title": "拒绝比烂！一口气盘点2026年度十大好片！你都看过哪一部？",
           "author": "",
-          "heat": "81.3万",
+          "heat": "81.4万",
           "url": "https://www.bilibili.com/video/av117873464843785/"
+        },
+        {
+          "rank": 17,
+          "title": "【HP剧版】疾风知劲草：牵动人心的主角塑造，层次丰富，细节动人，未来可期",
+          "author": "",
+          "heat": "75.4万",
+          "url": "https://www.bilibili.com/video/av117863264355985/"
         },
         {
           "rank": 18,
           "title": "大学老师期末捞人belike:",
           "author": "",
-          "heat": "98.5万",
+          "heat": "98.7万",
           "url": "https://www.bilibili.com/video/av117870965031193/"
         },
         {
           "rank": 19,
-          "title": "《美顺与长生》美化拐卖？男主家骗婚？女主怀孕合家欢…这剧情什么价值观啊？怎么改都是别扭的！",
-          "author": "",
-          "heat": "74.2万",
-          "url": "https://www.bilibili.com/video/av117867794143174/"
-        },
-        {
-          "rank": 20,
           "title": "元旦快乐",
           "author": "",
-          "heat": "38.8万",
+          "heat": "40.1万",
           "url": "https://www.bilibili.com/video/av117879655633312/"
         },
         {
-          "rank": 21,
-          "title": "灭霸尽然有“高级定制版饭盒！！！”",
+          "rank": 20,
+          "title": "《美顺与长生》美化拐卖？男主家骗婚？女主怀孕合家欢…这剧情什么价值观啊？怎么改都是别扭的！",
           "author": "",
-          "heat": "45.7万",
-          "url": "https://www.bilibili.com/video/av117861234250162/"
+          "heat": "74.3万",
+          "url": "https://www.bilibili.com/video/av117867794143174/"
+        },
+        {
+          "rank": 21,
+          "title": "今年杜王町的冬天格外的冷呢！",
+          "author": "",
+          "heat": "45.8万",
+          "url": "https://www.bilibili.com/video/av117874186257172/"
         },
         {
           "rank": 22,
-          "title": "今年杜王町的冬天格外的冷呢！",
+          "title": "灭霸尽然有“高级定制版饭盒！！！”",
           "author": "",
-          "heat": "45.7万",
-          "url": "https://www.bilibili.com/video/av117874186257172/"
+          "heat": "45.8万",
+          "url": "https://www.bilibili.com/video/av117861234250162/"
         },
         {
           "rank": 23,
           "title": "新三国up锐评神探狄仁杰34：对付皇帝，我还是有心得的！",
           "author": "",
-          "heat": "46.4万",
+          "heat": "46.5万",
           "url": "https://www.bilibili.com/video/av117870881145818/"
         },
         {
           "rank": 24,
           "title": "【沈月】能想到要举办vlog跨年午会的人难道是个天才",
           "author": "",
-          "heat": "23.4万",
+          "heat": "23.5万",
           "url": "https://www.bilibili.com/video/av117878598664996/"
         },
         {
           "rank": 25,
           "title": "假如你成了古偶剧里被连累的九族【AI全民制作人】",
           "author": "",
-          "heat": "294.5万",
+          "heat": "294.6万",
           "url": "https://www.bilibili.com/video/av117858214349311/"
         },
         {
           "rank": 26,
           "title": "【兄弟】“你能不能去死？爸爸”",
           "author": "",
-          "heat": "67.1万",
+          "heat": "67.2万",
           "url": "https://www.bilibili.com/video/av117863348246828/"
         },
         {
           "rank": 27,
-          "title": "《天师且慢》第一回 | 红线，鬼都怕的人，今天被鬼找上了门，中式志怪短片红线，用GPT6.3配合可灵4.5preview，3小时独立生成【UP动画剧场】",
+          "title": "假如四大名著买了合订本是一种什么体验",
           "author": "",
-          "heat": "258.2万",
-          "url": "https://www.bilibili.com/video/av117845514001154/"
+          "heat": "183.3万",
+          "url": "https://www.bilibili.com/video/av117850866058194/"
         },
         {
           "rank": 28,
-          "title": "假如四大名著买了合订本是一种什么体验",
+          "title": "《天师且慢》第一回 | 红线，鬼都怕的人，今天被鬼找上了门，中式志怪短片红线，用GPT6.3配合可灵4.5preview，3小时独立生成【UP动画剧场】",
           "author": "",
-          "heat": "182.8万",
-          "url": "https://www.bilibili.com/video/av117850866058194/"
+          "heat": "258.3万",
+          "url": "https://www.bilibili.com/video/av117845514001154/"
         },
         {
           "rank": 29,
           "title": "俺的世界很小，小到只装得下一个哥哥",
           "author": "",
-          "heat": "64.8万",
+          "heat": "65.0万",
           "url": "https://www.bilibili.com/video/av117867257338493/"
         },
         {
           "rank": 30,
           "title": "人生不过三万天",
           "author": "",
-          "heat": "126.2万",
+          "heat": "126.3万",
           "url": "https://www.bilibili.com/video/av117858214353405/"
         },
         {
           "rank": 31,
           "title": "【影Sir】男尸画廊！网红摔倒被雕塑扎穿，老板将计就计将死人一起展出，黑色幽默惊悚片《画廊主》",
           "author": "",
-          "heat": "78.0万",
+          "heat": "78.1万",
           "url": "https://www.bilibili.com/video/av117861636898928/"
         },
         {
           "rank": 32,
           "title": "她走那天（第 1 集）",
           "author": "",
-          "heat": "25.0万",
+          "heat": "25.1万",
           "url": "https://www.bilibili.com/video/av117862643604784/"
         },
         {
           "rank": 33,
           "title": "舌尖上的中庭【森林妖精篇】【AI全民制作人】",
           "author": "",
-          "heat": "40.0万",
+          "heat": "40.2万",
           "url": "https://www.bilibili.com/video/av117859103541796/"
         },
         {
           "rank": 34,
           "title": "流氓终成台湾王晶 黑帮逼死一代笑星【中国娱乐·台湾篇02】",
           "author": "",
-          "heat": "40.9万",
+          "heat": "41.0万",
           "url": "https://www.bilibili.com/video/av117867257270502/"
         },
         {
           "rank": 35,
           "title": "“祖国会记得我们，亲人会感激我们！\"",
           "author": "",
-          "heat": "312.2万",
+          "heat": "312.3万",
           "url": "https://www.bilibili.com/video/av117836756288396/"
         },
         {
@@ -1099,36 +1099,36 @@
           "rank": 37,
           "title": "来感受王勃笔下的滕王阁",
           "author": "",
-          "heat": "69.2万",
+          "heat": "69.3万",
           "url": "https://www.bilibili.com/video/av117841722347720/"
         },
         {
           "rank": 38,
           "title": "这节体育课，咱们上体育！！！",
           "author": "",
-          "heat": "696.3万",
+          "heat": "696.6万",
           "url": "https://www.bilibili.com/video/av117845195231250/"
         },
         {
           "rank": 39,
           "title": "《美人当铺》不劫财，只劫色！【AI全民制作人】",
           "author": "",
-          "heat": "76.4万",
+          "heat": "77.0万",
           "url": "https://www.bilibili.com/video/av117873246804147/"
         },
         {
           "rank": 40,
-          "title": "【邪修润魂子】第一季 纯享版！【AI全民制作人】",
+          "title": "全剧透式解说，百看不厌的故事，魔法世界大重启，开冲！",
           "author": "",
-          "heat": "51.4万",
-          "url": "https://www.bilibili.com/video/av117852963078272/"
+          "heat": "30.2万",
+          "url": "https://www.bilibili.com/video/av117868263899456/"
         },
         {
           "rank": 41,
-          "title": "全剧透式解说，百看不厌的故事，魔法世界大重启，开冲！",
+          "title": "【邪修润魂子】第一季 纯享版！【AI全民制作人】",
           "author": "",
-          "heat": "30.1万",
-          "url": "https://www.bilibili.com/video/av117868263899456/"
+          "heat": "51.6万",
+          "url": "https://www.bilibili.com/video/av117852963078272/"
         },
         {
           "rank": 42,
@@ -1139,30 +1139,30 @@
         },
         {
           "rank": 43,
-          "title": "没错，是你赢了，老师...（五宿对决下部分）",
+          "title": "大赦！大赦！东欧剧变下最大规模监狱暴动！评分人数不足的犯罪佳作《铁窗风暴》【墨菲】",
           "author": "",
-          "heat": "79.3万",
-          "url": "https://www.bilibili.com/video/av117853332184557/"
+          "heat": "25.4万",
+          "url": "https://www.bilibili.com/video/av117875343957380/"
         },
         {
           "rank": 44,
           "title": "【导剪完整版】灭建国，一起去吃午饭！！！",
           "author": "",
-          "heat": "131.2万",
+          "heat": "131.3万",
           "url": "https://www.bilibili.com/video/av117846873015375/"
         },
         {
           "rank": 45,
-          "title": "大赦！大赦！东欧剧变下最大规模监狱暴动！评分人数不足的犯罪佳作《铁窗风暴》【墨菲】",
+          "title": "没错，是你赢了，老师...（五宿对决下部分）",
           "author": "",
-          "heat": "25.0万",
-          "url": "https://www.bilibili.com/video/av117875343957380/"
+          "heat": "79.5万",
+          "url": "https://www.bilibili.com/video/av117853332184557/"
         },
         {
           "rank": 46,
           "title": "我反复梦到Ta，这样就会重逢吗？9.1分《机器人之梦》",
           "author": "",
-          "heat": "45.5万",
+          "heat": "45.7万",
           "url": "https://www.bilibili.com/video/av117868163308999/"
         },
         {
@@ -1183,21 +1183,21 @@
           "rank": 49,
           "title": "一口蘑菇一场梦荒诞录像带【AI全民制作人】",
           "author": "",
-          "heat": "46.7万",
+          "heat": "46.8万",
           "url": "https://www.bilibili.com/video/av117866753954015/"
         },
         {
           "rank": 50,
           "title": "假如玛奇玛是电次养大的？【AI全民制作人】",
           "author": "",
-          "heat": "122.2万",
+          "heat": "122.3万",
           "url": "https://www.bilibili.com/video/av117851973223663/"
         }
       ],
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:21:02"
+      "update_time": "2027-01-01 07:25:38"
     },
     "bilibili_entertainment": {
       "source_key": "bilibili_entertainment",
@@ -1210,14 +1210,14 @@
           "rank": 1,
           "title": "【登陆少年】《ō、ó、ǒ、ò、o！》EP48 爱我你就抱抱我",
           "author": "",
-          "heat": "18.0万",
+          "heat": "18.3万",
           "url": "https://www.bilibili.com/video/av117879504634089/"
         },
         {
           "rank": 2,
           "title": "2026最强收官爽文！从楚门的世界全身而退 复盘许飞的【鸿门宴】之旅",
           "author": "",
-          "heat": "114.1万",
+          "heat": "114.2万",
           "url": "https://www.bilibili.com/video/av117853080521004/"
         },
         {
@@ -1231,14 +1231,14 @@
           "rank": 4,
           "title": "第一次看《明侦》reaction S2-《疯狂马戏团》啊？？？？啊啊？？？？(点赞过万啦)",
           "author": "",
-          "heat": "38.6万",
+          "heat": "38.7万",
           "url": "https://www.bilibili.com/video/av117874840640429/"
         },
         {
           "rank": 5,
           "title": "【吃瓜报告】金晨直播内涵王楚然、《后会友期》完结厉娜又起争议、张昊玥直播整活虞书欣不回应、成毅躺枪粉丝破防……",
           "author": "",
-          "heat": "27.3万",
+          "heat": "27.4万",
           "url": "https://www.bilibili.com/video/av117869069209928/"
         },
         {
@@ -1266,7 +1266,7 @@
           "rank": 9,
           "title": "【杨西】KPOP爱豆退圈后为什么不做伴舞？",
           "author": "",
-          "heat": "41.3万",
+          "heat": "41.4万",
           "url": "https://www.bilibili.com/video/av117834189444672/"
         },
         {
@@ -1278,38 +1278,38 @@
         },
         {
           "rank": 11,
-          "title": "这才是真正的man",
+          "title": "有的人朋友可以让郑渊洁出镜背书，有的人朋友只存在热搜里",
           "author": "",
-          "heat": "179.8万",
-          "url": "https://www.bilibili.com/video/av117790233137539/"
+          "heat": "9.6万",
+          "url": "https://www.bilibili.com/video/av117880461007329/"
         },
         {
           "rank": 12,
-          "title": "有的人朋友可以让郑渊洁出镜背书，有的人朋友只存在热搜里",
+          "title": "这才是真正的man",
           "author": "",
-          "heat": "9.4万",
-          "url": "https://www.bilibili.com/video/av117880461007329/"
+          "heat": "179.9万",
+          "url": "https://www.bilibili.com/video/av117790233137539/"
         },
         {
           "rank": 13,
           "title": "「万字盘点」2026年可能改变娱乐圈的大事件，一口气吃完26年的各种大瓜",
           "author": "",
-          "heat": "11.1万",
+          "heat": "11.2万",
           "url": "https://www.bilibili.com/video/av117875998201974/"
         },
         {
           "rank": 14,
+          "title": "【大结局reaction】最爽的一集来啦！以后别在黑暗中爬行了",
+          "author": "",
+          "heat": "8.3万",
+          "url": "https://www.bilibili.com/video/av117880460935270/"
+        },
+        {
+          "rank": 15,
           "title": "【贾老师】丢人大会，还一年一度？",
           "author": "",
           "heat": "17.3万",
           "url": "https://www.bilibili.com/video/av117872978303129/"
-        },
-        {
-          "rank": 15,
-          "title": "【大结局reaction】最爽的一集来啦！以后别在黑暗中爬行了",
-          "author": "",
-          "heat": "8.1万",
-          "url": "https://www.bilibili.com/video/av117880460935270/"
         },
         {
           "rank": 16,
@@ -1322,7 +1322,7 @@
           "rank": 17,
           "title": "【TF家族练习生】《YES！SIR》11:《不哭不哭娃》（下）",
           "author": "",
-          "heat": "10.8万",
+          "heat": "10.9万",
           "url": "https://www.bilibili.com/video/av117880293229383/"
         },
         {
@@ -1334,52 +1334,52 @@
         },
         {
           "rank": 19,
+          "title": "【深扒】预制祥瑞—谷爱凌，两头吃怎么突然不香了？",
+          "author": "",
+          "heat": "10.4万",
+          "url": "https://www.bilibili.com/video/av117869169870383/"
+        },
+        {
+          "rank": 20,
           "title": "看国旗猜国家，输的变成落汤鸡[吃瓜]",
           "author": "",
           "heat": "195.0万",
           "url": "https://www.bilibili.com/video/av117850379456305/"
         },
         {
-          "rank": 20,
-          "title": "【深扒】预制祥瑞—谷爱凌，两头吃怎么突然不香了？",
-          "author": "",
-          "heat": "10.3万",
-          "url": "https://www.bilibili.com/video/av117869169870383/"
-        },
-        {
           "rank": 21,
           "title": "吐槽金晨，就算是她的黑子吗？",
           "author": "",
-          "heat": "12.4万",
+          "heat": "12.5万",
           "url": "https://www.bilibili.com/video/av117869069277999/"
         },
         {
           "rank": 22,
-          "title": "杨坤：告晚了",
+          "title": "哈哈哈哈哈哈哈哈哈疯狂三亚之旅【看❤公寓S4-17-18】Reaction",
           "author": "",
-          "heat": "73.3万",
-          "url": "https://www.bilibili.com/video/av117846302530328/"
+          "heat": "12.9万",
+          "url": "https://www.bilibili.com/video/av117875645875693/"
         },
         {
           "rank": 23,
           "title": "断联，闪婚，恋爱脑！一对比一对精彩啊！《请原地结婚》",
           "author": "",
-          "heat": "15.8万",
+          "heat": "15.9万",
           "url": "https://www.bilibili.com/video/av117863029474351/"
         },
         {
           "rank": 24,
-          "title": "哈哈哈哈哈哈哈哈哈疯狂三亚之旅【看❤公寓S4-17-18】Reaction",
+          "title": "许飞终于独美，大女主结局我爽了！最感动我的是飞萌！【后会友期01】",
           "author": "",
-          "heat": "12.8万",
-          "url": "https://www.bilibili.com/video/av117875645875693/"
+          "heat": "133.1万",
+          "url": "https://www.bilibili.com/video/av117847762211122/"
         },
         {
           "rank": 25,
-          "title": "许飞终于独美，大女主结局我爽了！最感动我的是飞萌！【后会友期01】",
+          "title": "杨坤：告晚了",
           "author": "",
-          "heat": "133.0万",
-          "url": "https://www.bilibili.com/video/av117847762211122/"
+          "heat": "73.3万",
+          "url": "https://www.bilibili.com/video/av117846302530328/"
         },
         {
           "rank": 26,
@@ -1406,7 +1406,7 @@
           "rank": 29,
           "title": "【喜夜3｜刘旸教主Reaction】今天来看看《爱神丘比特》",
           "author": "",
-          "heat": "7.6万",
+          "heat": "7.7万",
           "url": "https://www.bilibili.com/video/av117874723134413/"
         },
         {
@@ -1420,7 +1420,7 @@
           "rank": 31,
           "title": "国服第一炼金！无差别释放毒气",
           "author": "",
-          "heat": "9.6万",
+          "heat": "9.8万",
           "url": "https://www.bilibili.com/video/av117870226840541/"
         },
         {
@@ -1441,7 +1441,7 @@
           "rank": 34,
           "title": "【纯稚】两横一竖就是干，四横五竖就是串！",
           "author": "",
-          "heat": "6.5万",
+          "heat": "6.6万",
           "url": "https://www.bilibili.com/video/av117864388363166/"
         },
         {
@@ -1476,28 +1476,28 @@
           "rank": 39,
           "title": "当年的“珠樱之战”到底是怎么回事？松井珠理奈为什么会精神失控？一口气讲完akb48当年的次世代之争！",
           "author": "",
-          "heat": "6.0万",
+          "heat": "6.1万",
           "url": "https://www.bilibili.com/video/av117874521868018/"
         },
         {
           "rank": 40,
+          "title": "被EXO“开除”！给CBX算三笔最扎心的后悔账",
+          "author": "",
+          "heat": "7.5万",
+          "url": "https://www.bilibili.com/video/av117875041901953/"
+        },
+        {
+          "rank": 41,
           "title": "【吃瓜】金晨直播diss王楚然事件？虞书欣视频被举报下架？赵丽颖一级演员职称被打假！",
           "author": "",
           "heat": "64.5万",
           "url": "https://www.bilibili.com/video/av117843450403372/"
         },
         {
-          "rank": 41,
-          "title": "被EXO“开除”！给CBX算三笔最扎心的后悔账",
-          "author": "",
-          "heat": "7.4万",
-          "url": "https://www.bilibili.com/video/av117875041901953/"
-        },
-        {
           "rank": 42,
           "title": "今年也一起寻宝藏吧｜喜人特辑之“王王队”王男&王广【当面哔哔专访季EP10】",
           "author": "",
-          "heat": "28.7万",
+          "heat": "28.8万",
           "url": "https://www.bilibili.com/video/av117852577274097/"
         },
         {
@@ -1516,51 +1516,51 @@
         },
         {
           "rank": 45,
-          "title": "2026年度塌房大赏：顶流撩骚，当三藏娇，代y封杀！肇事进局，2026连环大塌房元年！",
-          "author": "",
-          "heat": "40.0万",
-          "url": "https://www.bilibili.com/video/av117844843044491/"
-        },
-        {
-          "rank": 46,
           "title": "缘尽！重逢亦是误触！珍爱生命，远离空心人！《后会友期》",
           "author": "",
           "heat": "6.1万",
           "url": "https://www.bilibili.com/video/av117870931478760/"
         },
         {
-          "rank": 47,
-          "title": "伪人清算终局之战，大预制时代落幕，火力全开吐槽后会友期结局（上）",
+          "rank": 46,
+          "title": "2026年度塌房大赏：顶流撩骚，当三藏娇，代y封杀！肇事进局，2026连环大塌房元年！",
           "author": "",
-          "heat": "23.4万",
-          "url": "https://www.bilibili.com/video/av117854070380387/"
+          "heat": "40.0万",
+          "url": "https://www.bilibili.com/video/av117844843044491/"
         },
         {
-          "rank": 48,
+          "rank": 47,
           "title": "网络人物志第280期，文王",
           "author": "",
-          "heat": "95.9万",
+          "heat": "96.0万",
           "url": "https://www.bilibili.com/video/av117818704004436/"
         },
         {
-          "rank": 49,
+          "rank": 48,
           "title": "WORLD TOUR ‘STEAL THE WIND IN SEOUL’ Behind | EPISODE | TXT",
           "author": "",
           "heat": "3.8万",
           "url": "https://www.bilibili.com/video/av117874404431704/"
         },
         {
+          "rank": 49,
+          "title": "伪人清算终局之战，大预制时代落幕，火力全开吐槽后会友期结局（上）",
+          "author": "",
+          "heat": "23.4万",
+          "url": "https://www.bilibili.com/video/av117854070380387/"
+        },
+        {
           "rank": 50,
           "title": "男团成员牵手去陪酒，女艺人老公做牛郎，2026年最颠瓜田大盘点上",
           "author": "",
-          "heat": "20.7万",
+          "heat": "20.8万",
           "url": "https://www.bilibili.com/video/av117862811508693/"
         }
       ],
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:21:05"
+      "update_time": "2027-01-01 07:25:40"
     },
     "douban_new": {
       "source_key": "douban_new",
@@ -1643,7 +1643,7 @@
       "error": null,
       "item_count": 10,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:21:07"
+      "update_time": "2027-01-01 07:25:42"
     },
     "douban_nowplaying": {
       "source_key": "douban_nowplaying",
@@ -2006,7 +2006,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:21:09"
+      "update_time": "2027-01-01 07:25:44"
     },
     "douban_hot_tv": {
       "source_key": "douban_hot_tv",
@@ -2369,7 +2369,7 @@
       "error": null,
       "item_count": 50,
       "source_used": "tophub",
-      "update_time": "2027-01-01 07:21:11"
+      "update_time": "2027-01-01 07:25:46"
     }
   }
 }
